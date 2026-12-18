@@ -1,12 +1,51 @@
 # **BRIDGE SZABÁLYOK**
 
 *(2/1 Game Forcing, SAYC-alapokon)*
-**Szerzők:** Jánoki Imre és Uhrin Ákos
-**Verzió:** r3.1
-**Eredeti:** 2023.07.03. (r1.0)
-**Utolsó revízió (r1.8)** 2025.09.17.
-**Átszerkesztve, bővítve (r3.0):** 2026.05.12.
-**Konvenció-bővítések (r3.1):** 2026.05.12.
+
+**Szerzők:** Jánoki Imre és Uhrin Ákos\
+**Verzió:** r4.0 (2026.12.18.)\
+**Korábbi verziók:** r1.0 (2023.07.03.) · r1.8 (2025.09.17.) · r3.0 és r3.1 (2026.05.12.)
+
+## Mi változott az r3.1 → r4.0 között?
+
+Az r3.1 teljes konvenció-átnézése alapján ([átnézés](Atnezesek/Bridge_r3_1_konvencio_atnezes.md)) javítottuk az ellentmondásokat, döntöttünk a nyitott kérdésekben, és pótoltuk a hiányokat.
+
+> ✎ **Jelmagyarázat:** a szövegben a <sup>✎</sup> jel azt mutatja, hogy az adott szabály az r4.0-ban lényegében megváltozott vagy új. (A számolási hibák és elírások javítása nincs jelölve.)
+
+**A legfontosabb szabályváltozások:**
+
+- **1NT-re közbeszólás:** 2♣ után a kontra Stayman; **2♦ / 2♥ / 2♠ után a kontra büntető**, és a Stayman a cuebid (szabványos Lebensohl). → [Kontra 1NT-re közbeszólás után](#az-ellenfél-kettes-szinten-szólt-közbe--kontra), [Lebensohl](#lebensohl-1nt-közbeszólás-ellen)
+- **Stayman 8+ ponttal bármilyen erővel** (volt: 8–9); a Puppet 1NT után csak gémerővel, 4-es nemes nélkül. → [Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2), [Puppet](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3)
+- **A transzfereknek nincs pontigénye** (volt: 8+), gyenge kézzel ez a menekülés; szuperelfogadás csak a 3M. → [Jacoby transzfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre)
+- **Crawling Stayman a szabványos változat:** 1NT – 2♣ – 2♦ – 2♥ = gyenge, mindkét nemes; a Garbage Stayman után a nyitó bármelyik válaszát passzoljuk. → [Crawling Stayman](#crawling-creeping-stayman-konvenció)
+- **Egységes emelési séma közbeszólás után:** sima emelés 6–9, ugró emelés gyenge, 10+ fittel cuebid (színes közbeszólás után) vagy Jordan 2NT (kontra után). Volt: overcall után 2M = 10–12, 3M = 6–9. → [Emelés színes közbeszólás után](#kevert-emelés-mixed-raise)
+- **1M – (X) után** 10+ ponttal mindig XX, Jordan 2NT vagy splinter; az új szín 6–9, NF (volt: 10+, F); az ugró új szín gyenge (volt: splinter); a **Jordan 2NT nem GF**. → [Az ellenfél kontrázott](#ellenfél-kontrázott--ez-is-közbeszólás)
+- **Szan-sávok:** 2♣ után 2NT = 22–24 (volt: 22–23), a 3NT nyitás 25–27 (volt: 24–26). → [Induló licitek](#induló-licitek--részletes-táblázat)
+- **Erős 2♣ folytatása:** 2♦ (4–7) után a nyitó színes viszontválasza GF, 2♥ (0–3) után csak egy körig forcing. → [Erős 2♣](#erős-2-treff-indulás)
+- **Gyenge 2-es és 3-as legfeljebb 10 HCP** (volt: 11); ha a Rule of 20 teljesül, 1-es nyitás. → [Induló licitek](#induló-licitek--részletes-táblázat)
+- **Overcall 8–15 HCP** (volt: 8–17), 16+ ponttal Power double; a Michaels 10+ (a táblában volt: 16+). → [Overcall](#szín-bemondása-overcall)
+- **Takeout kontrára gyengeség miatt nem passzolunk** (volt: „passz 0–6”); büntető passz csak hosszú, erős aduval. → [Take-out Double](#take-out-double)
+- **Unusual 2NT ellen** a felső cuebid limit+ kéz a negyedik színnel (volt: GF emelés a mi nemesünkben). → [Unusual vs Unusual](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual)
+- **Jacoby 2NT** után a nyitó 4M = 12–14, 3NT = 15–16, 3M = 17+; a **splinter** mindenhol 12–15 HCP. → [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra), [Splinter](#splinter-bids)
+- **Kickback** csak megegyezett adu után; a Kickback-szín kontrollja a 4NT; a „4-es szintű ugrás = ászkérdés” szabály törölve. A **DEPO kulcslapokat** számol, kontrára **ROPI**. → [Kickback](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430), [DEPO](#ha-közbeszóltak-az-ászkérdésre--depo)
+- **Support double** bármilyen 1-es nyitás után, pontosan 3 lap bármilyen erővel. → [Support Double](#support-double)
+- **A saját gyenge 2-esünk kontrája után** ugyanaz a rendszer, mint közbeszólás nélkül (a 2NT Lebensohl-relé helyett Ogust). → [Ha a gyenge 2-esünkre közbeszólnak](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay)
+- **A nyitó második licitje:** 1NT = 12–14, ugró 2NT = 18–19 (volt: stopperkérés); 12–16 ponttal nincs reverse; 2/1 mindenhol 13+ GF, az 1♠ – 2♥ is (5+ kőr). → [Viszontválasz](#az-induló-viszontválasza-miután-a-partner-válaszolt--nem-passzal), [2/1](#21-game-forcing-kettő-az-egyre-game-force)
+- **Licitszintek:** nemes gém és 3NT 25+, alsó gém 28+ (volt: 24+ / 26+); a Rule of 44 helyett határeset a 2♣-nál. → [Licitszintek](#licitálási-szintek-a-partnerség-két-kezében-összesen)
+- **Értékelés és pontozás:** az LTC-számolás és a Zar-képlet javítva (nagy slem: 11 vesztő); az insult bonus sebezhetőségtől független (50 / 100). → [LTC és Zar](#lapérték-finomítás--ltc-és-zar-points), [Kontra hatása](#kontra-hatása)
+
+**Új részek:**
+
+- [Válaszok a partner overcalljára (advancer)](#advancer) és [overcall pont-táblázat](#áttekintő-pont-diagram) (az ábra helyett)
+- Ellenjáték: [indulókártya](#indulokartya), [első dobás](#elso-dobas), [jelzési prioritás](#jelzesi-prioritas)
+- [Válaszok 2NT nyitásra](#valaszok-2nt-nyitasra); [a nyitó második licitje 2/1 után, fast arrival](#nyito-2-1-utan)
+- Válaszok: 3 lapos limit emelés, 1M – 4M ([áttekintő tábla](#áttekintő-táblázat)); 1m – 1NT / 2NT / 3NT ([inverted minor](#inverted-minor-csak-nem-nemes-nyitásra)); 1NT – 3♦ / 3♥ / 3♠ ([1NT válaszok](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül))
+- Nyitás: felső határ 21, 3. kéz, 4. kéz (Rule of 15) → [Első licit](#első-licit); passzolt kéz → [Drury](#drury-konvenció-passzolt-segítő)
+- Versenylicit: [negatív kontra 3♠-ig, free bid](#negatív-kontra-a-standard-sayc-b-konvenció); [ha az 1NT-nket kontrázzák](#1nt-kontra-utan); [védekezés preempt és erős 2♣ ellen](#vedekezes-preempt-ellen); [mikor takeout és mikor büntető a kontra (responsive, indulásjelző)](#kontra-altalanos-szabaly)
+- [Sebezhetőség BBO-hoz és Into Bridge-hez (táblaszám szerint)](#sebezhetőség-vulnerability--licitkezdő-szerint); [többletütések](#tobbletutesek)
+
+<details>
+<summary><b>Korábbi változások (r1.8 → r3.1)</b></summary>
 
 > 💡 **Mi változott a r1.8 → r2.0 között?**
 Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen markdownnak.
@@ -31,9 +70,12 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
 > - Új: [Az ellenfél kontrázott — ez **is** közbeszólás](#ellenfél-kontrázott--ez-is-közbeszólás) — explicit struktúra (direct raise / jump raise / Jordan 2NT / XX) takeout double után.
 > - Bergen Raises vs. Mixed Raise distinkció kifejtve a Mixed Raise szekcióban.
 
+</details>
+
 ## Tartalomjegyzék
 
 - [**BRIDGE SZABÁLYOK**](#bridge-szabályok)
+  - [Mi változott az r3.1 → r4.0 között?](#mi-változott-az-r31--r40-között)
   - [Tartalomjegyzék](#tartalomjegyzék)
   - [Bridge alapok](#bridge-alapok)
     - [Pontok (HCP – High Card Points)](#pontok-hcp--high-card-points)

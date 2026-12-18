@@ -60,7 +60,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
       - [Bergen Raises](#bergen-raises)
     - [B) Első válasz – ha az ellenfél KÖZBESZÓLT](#b-első-válasz--ha-az-ellenfél-közbeszólt)
       - [Az ellenfél kontrázott — ez **is** közbeszólás](#ellenfél-kontrázott--ez-is-közbeszólás)
-      - [Negatív kontra – a Standard SAYC (B konvenció)](#negatív-kontra--a-standard-sayc-b-konvenció)
+      - [Negatív kontra](#negatív-kontra-a-standard-sayc-b-konvenció)
       - [Emelés színes közbeszólás után (cuebid-emelés)](#kevert-emelés-mixed-raise)
       - [Jordan 2NT (4+ fit + 10+ HCP take-out double után)](#jordan-2nt-4-fit--10-hcp-take-out-double-után)
   - [Válaszok az 1NT vagy 2NT indulásra](#válaszok-az-1nt-vagy-2nt-indulásra)
@@ -77,7 +77,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
   - [Válasz a gyenge 2-esre](#válasz-a-gyenge-2-esre)
     - [A) Válaszok közbeszólás nélkül](#a-válaszok-közbeszólás-nélkül)
       - [OGUST – válaszok az induló kérdésére (2♥ → 2NT → ?)](#ogust--válaszok-az-induló-kérdésére-2--2nt--)
-    - [B) Válaszok közbeszólás esetén – Lebensohl gyenge 2-es ellen](#b-válaszok-közbeszólás-esetén--lebensohl-gyenge-2-es-ellen)
+    - [B) Ha a gyenge 2-esünkre közbeszólnak](#b-ha-a-gyenge-2-esünkre-közbeszólnak)
   - [Erős 2 treff indulás](#erős-2-treff-indulás)
     - [Válaszok a 2♣ indulásra (2♣ → ?)](#válaszok-a-2-indulásra-2--)
     - [Az induló viszontválaszai a 2♦ negatív válaszra (2♣ → 2♦ → ?)](#az-induló-viszontválaszai-a-2-negatív-válaszra-2--2--)
@@ -104,14 +104,15 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [Power Double (Erős Kontra, 16+ HCP)](#power-double-erős-kontra-16-hcp)
     - [Take-out Double 4-es magasan](#take-out-double-4-es-magasan)
     - [Védekezés az ellenfél preemptje és erős 2♣-ja ellen](#vedekezes-preempt-ellen)
+      - [Ha a partner kontrázta a gyenge 2-esüket – Lebensohl](#b-válaszok-közbeszólás-esetén--lebensohl-gyenge-2-es-ellen)
     - [Mikor takeout és mikor büntető a kontra?](#kontra-altalanos-szabaly)
     - [Újranyitó kontra (Reopening Double)](#újranyitó-kontra-reopening-double)
     - [Support Double](#support-double)
-    - [Two-suited Double](#two-suited-double)
-    - [Negatív kontra (overcaller partnereként)](#negatív-kontra-overcaller-partnereként)
+    - [Kontra az ellenfél kétszínű licitje ellen](#two-suited-double)
+    - [Negatív kontra (a nyitó partnereként)](#negatív-kontra-overcaller-partnereként)
     - [Rekontra (erős)](#rekontra-erős)
     - [Ha a saját gyenge 2-esünkre közbeszólnak](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay)
-    - [Michael's Cue bid + Unusual 2NT vs. Védekezés (Unusual vs Unusual)](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual)
+    - [Michaels cuebid, Unusual 2NT és a védekezés ellenük](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual)
     - [Védekezés 1NT indulás ellen – Cappelletti](#védekezés-1nt-indulás-ellen--cappelletti)
   - [Egyebek – egyéb konvenciók](#egyebek--egyéb-konvenciók)
   - [Ellenjáték (jelzések)](#ellenjáték-jelzések)
@@ -183,6 +184,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
   - [Segítőként – Partner 1-szintű színes nyitására (közbeszólás nélkül)](#segítőként--partner-1-szintű-színes-nyitására-közbeszólás-nélkül)
   - [Segítőként – Partner 1♣ / 1♦ nyitására (közbeszólás nélkül)](#segítőként--partner-1--1-nyitására-közbeszólás-nélkül)
   - [Segítőként – Partner 1NT nyitására (közbeszólás nélkül)](#segítőként--partner-1nt-nyitására-közbeszólás-nélkül)
+  - [Segítőként – Partner 1♥/1♠ nyitására, ellenfél X-elt](#segítőként--partner-11-nyitására-ellenfél-x-elt-takeout-double)
   - [Partner overcallozott – mit mondok?](#gyors-advancer)
   - [Ellenfél közbeszólt – mit jelent a kontrám?](#ellenfél-közbeszólt--mit-jelent-a-kontrám)
   - [Slamkereső szekvenciák – gyorsmenü](#slamkereső-szekvenciák--gyorsmenü)
@@ -436,13 +438,11 @@ Az „inverted" lényege, hogy a sima emelés **erős**, az ugró emelés **gyen
 
 **1♣ → 2♣ után:**
 
-![Induló viszontválaszai 1♣ – 2♣ után (inverted minor folytatás)](https://github.com/imre-nicowl/Bridge/blob/main/Pics/strong_clubs_raise_responses.png)
-<!-- IMAGE PLACEHOLDER: 3. ábra – Induló viszontválaszai 1♣ – 2♣ után (inverted minor folytatás). -->
+![Induló viszontválaszai 1♣ – 2♣ után (inverted minor folytatás)](Pics/strong_clubs_raise_responses.png)
 
 **1♦ → 2♦ után:**
 
-![Induló viszontválaszai 1♣ – 2♣ után (inverted minor folytatás)](https://github.com/imre-nicowl/Bridge/blob/main/Pics/strong_diamonds_raise_responses.png)
-<!-- IMAGE PLACEHOLDER: 4. ábra – Induló viszontválaszai 1♦ – 2♦ után (inverted minor folytatás). -->
+![Induló viszontválaszai 1♦ – 2♦ után (inverted minor folytatás)](Pics/strong_diamonds_raise_responses.png)
 
 #### Jacoby 2NT (segítőként, csak nemes nyitásra)
 
@@ -539,7 +539,7 @@ Marty Bergen rendszere a **pontosan 4 lapos** nemes-supportot (fittet) fejezi ki
 > Vagyis a 4 lapos fit **AKÁR gyenge, AKÁR erős** kézzel rögtön kiderül — ami információs előnyt jelent a partnerünknek a kompetitív kontra-átmenetekben.
 
 <a id="negatív-kontra-a-standard-sayc-b-konvenció"></a>
-#### Negatív kontra – a Standard SAYC (B konvenció)
+#### Negatív kontra
 
 A negatív kontra 6+ pontot ígér, és kifejezetten a be nem mondott nemes szín(ek)et mutatja:
 
@@ -799,7 +799,7 @@ A kontra jelentése attól függ, milyen színnel szóltak közbe:<sup>✎</sup>
 **Példa:**
 ```
 1NT – (2♣) – X (Stayman, 8+ HCP, van 4-es nemes) – Passz
-2♥ (nyitó: "van 4 köröm") – Passz – 4♥ (gém)
+2♥ (nyitó: "van 4 kőröm") – Passz – 4♥ (gém)
 ```
 
 #### Lebensohl 1NT közbeszólás ellen
@@ -904,28 +904,9 @@ A gyenge 2-es 5–10 pontot (sebezhetőségtől függően)<sup>✎</sup> és pon
 | 3♠ | Jó kéz (8–10 pont), kettő a top 3 honor közül. |
 | 3NT | Jó kéz (8–10 pont), mindhárom top honor. |
 
-### B) Válaszok közbeszólás esetén – Lebensohl gyenge 2-es ellen
+### B) Ha a gyenge 2-esünkre közbeszólnak
 
-Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a Lebensohl relay-t használjuk.
-
-**Helyzet:** **Ellenfél** gyenge 2-es nyitott → **partner** takeout-X → **ellenfél** passz → **te** válaszolsz, és pl. 8+ HCP-d van.
-
-**Példa:** (2♥) – X – (Passz) – ?
-
-| Te licited | Erő | Forcing? | Stopper? | Jelentése |
-|---|---|---|---|---|
-| **Passz** | – | – | – | Penalty pass (jó kőr-tartás) |
-| **2♠** | 0–7 | NF | – | 4+ pikk, gyenge |
-| **3♣ / 3♦** (közvetlen) | 8+ | F | – | 4+ lap, **konstruktív/inv+** |
-| **2NT** | 0–7 | F | – | Lebensohl relay → 3♣ → kérdés/lezárás |
-| **3♣ után gyenge folytatás** (passz / 3♦ lezárás) | 0–7 | NF | – | Gyenge kéz, menekülés |
-| **3♥ (cue, közvetlen)** | 10+ | GF | Kérdez | "Stayman jellegű" — kérdezi a másik nemest / stoppert |
-| **3♥ (cue, Lebensohl után)** | 10+ | GF | Kérdez | Ugyanaz, de van stopper-implikáció |
-| **3NT** (közvetlen) | 10+ | – | NINCS | GF, nincs stopper |
-| **3NT** (Lebensohl után) | 10+ | – | VAN | GF, van stopper |
-| **3♠** | 10+ | GF | – | 5+ pikk, GF |
-
-**Memorizálási szabály:** *„Cheap and fast = no stopper, slow via 2NT = stopper."*
+Lásd: [Ha a saját gyenge 2-esünkre közbeszólnak](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay).
 
 ---
 
@@ -1089,8 +1070,7 @@ Mi **Kickback**-et játszunk (a Minorwood helyett is ezt alkalmazzuk egységesen
 
 Ha a *segítőnek* van színhiánya (nem a kérdezőnek), az alábbi módon jelezheti a Kickbackre:
 
-![Void-válaszok lépcsőszerkezete az RKC 1430-ra](https://github.com/imre-nicowl/Bridge/blob/main/Pics/void_RKCB.png)
-<!-- IMAGE PLACEHOLDER: 12. ábra – Void-válaszok lépcsőszerkezete az RKC 1430-ra (5NT = páros void számú kulcslap, 6 új szín = void abban a színben, 6 adu = páratlan void). -->
+![Void-válaszok lépcsőszerkezete az RKC 1430-ra](Pics/void_RKCB.png)
 
 ### 5NT Specific King Ask (Királykérdés Kickback után)
 
@@ -1317,6 +1297,30 @@ Ha az ellenfél 4♥-t (vagy 4♣-t, 4♦-t) nyit, a kontra **takeout** (12+ HCP
 | **3♥** (cuebid) | Michaels: 5-5 pikk + egy alsó, erős kéz |
 | **3NT** | Lezáró: hosszú futó szín, vagy erős balanced kéz fogással |
 
+<a id="b-válaszok-közbeszólás-esetén--lebensohl-gyenge-2-es-ellen"></a>
+#### Ha a partner kontrázta a gyenge 2-esüket – Lebensohl
+
+Ha az ellenfél gyenge 2-est nyitott, és a partner takeout kontrát mondott, a Lebensohl relét használjuk.
+
+**Helyzet:** **Ellenfél** gyenge 2-es nyitott → **partner** takeout-X → **ellenfél** passz → **te** válaszolsz, és pl. 8+ HCP-d van.
+
+**Példa:** (2♥) – X – (Passz) – ?
+
+| Te licited | Erő | Forcing? | Stopper? | Jelentése |
+|---|---|---|---|---|
+| **Passz** | – | – | – | Penalty pass (jó kőr-tartás) |
+| **2♠** | 0–7 | NF | – | 4+ pikk, gyenge |
+| **3♣ / 3♦** (közvetlen) | 8+ | F | – | 4+ lap, **konstruktív/inv+** |
+| **2NT** | 0–7 | F | – | Lebensohl relay → 3♣ → kérdés/lezárás |
+| **3♣ után gyenge folytatás** (passz / 3♦ lezárás) | 0–7 | NF | – | Gyenge kéz, menekülés |
+| **3♥ (cue, közvetlen)** | 10+ | GF | Kérdez | "Stayman jellegű" — kérdezi a másik nemest / stoppert |
+| **3♥ (cue, Lebensohl után)** | 10+ | GF | Kérdez | Ugyanaz, de van stopper-implikáció |
+| **3NT** (közvetlen) | 10+ | – | NINCS | GF, nincs stopper |
+| **3NT** (Lebensohl után) | 10+ | – | VAN | GF, van stopper |
+| **3♠** | 10+ | GF | – | 5+ pikk, GF |
+
+**Memorizálási szabály:** *„Cheap and fast = no stopper, slow via 2NT = stopper."*
+
 **Gyenge 3-as ellen:** X = takeout (13+), szín = természetes, 3NT = lezáró. **4♥-ig a kontra takeout**, [4♠ ellen büntető](#take-out-double-4-es-magasan).
 
 **Az ellenfél erős 2♣-ja ellen:** X = treff indulást kér (jó treff); színlicit = természetes, gyenge, zavaró (preemptív). A mesterséges válaszuk (pl. 2♦) kontrája az adott színben kér indulást.
@@ -1381,7 +1385,8 @@ Akkor jön szóba, ha:
 - **XX** = pontosan 3 lapos fit a partner színében
 - **Raise (2♥)** = 4 lapos fit
 
-### Two-suited Double
+<a id="two-suited-double"></a>
+### Kontra az ellenfél kétszínű licitje ellen (Two-suited Double)
 
 Olyan kontra, ami **két konkrét színt** ígér. Általában csak speciálisan megbeszélt szekvenciákban van értelme — pl. ellenfél [Cappelletti](#védekezés-1nt-indulás-ellen--cappelletti) 2♥ overcall-jára (kőr + alsó) a kontra büntető, vagy a Cappelletti 2♦ (nemesek) kontrázása nemes-bizonytalanságot jelez.
 
@@ -1395,13 +1400,14 @@ Olyan kontra, ami **két konkrét színt** ígér. Általában csak speciálisan
 | **(1NT) – (2♥ Cappelletti, kőr+alsó) – X** | **Penalty kőrre** (4+ jó kőr: a közbeszólónak 5 kőre van, de mi is tartjuk a színt) |
 | **(1NT) – (2♠ Cappelletti, pikk+alsó) – X** | **Penalty pikkre** (4+ pikk) |
 | **1♥ – (2♥ Michaels, pikk+alsó) – X** | **Erőt mutat** (10+ HCP): büntetni szeretnék legalább az egyik színükben (pikk vagy az alsó)<sup>✎</sup> |
-| **1♣ – (2♣ Michaels, nemesek) – X** | **"Karták"**, általában a kőr+pikk *ellen* |
+| **1♣ – (2♣ Michaels, nemesek) – X** | **"Kártyák"**, általában a kőr+pikk *ellen* |
 | **1♥ – (X takeout) – XX** | Saját **erős XX**: 10+, nincs fit |
 | **(1♥) – 1♠ – (2♥) – X** | **Cooperative / responsive** (8+, nem tudja mit, kérdezi a partnert) |
 
 **A Two-suited double általános elve:** ha az ellenfél *kétszínű* konvenciót használ (Cappelletti, Michaels, DONT, Unusual NT), akkor a saját **X** kártyákat / büntetési szándékot mutat legalább az egyik színükre. A cuebidek jelentését Unusual 2NT ellen lásd: [Unusual vs Unusual](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual).<sup>✎</sup>
 
-### Negatív kontra (overcaller partnereként)
+<a id="negatív-kontra-overcaller-partnereként"></a>
+### Negatív kontra (a nyitó partnereként)
 
 Lásd: [A Segítő szabályai – Negatív kontra](#negatív-kontra-a-standard-sayc-b-konvenció). Pontosan 4 lapos másik nemest ígér.
 
@@ -1491,9 +1497,10 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
 | **Új szín** | 10–14 HCP, 5+ lap, egy körig forcing |
 | **2NT** (ha van rá hely) | [Ogust](#ogust--válaszok-az-induló-kérdésére-2--2nt--), 15+ |
 
-### Michael's Cue bid + Unusual 2NT vs. Védekezés (Unusual vs Unusual)
+<a id="michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual"></a>
+### Michaels cuebid, Unusual 2NT és a védekezés ellenük (Unusual vs Unusual)
 
-**Michael's Cue bid (pl. 1♣ – 2♣):** 5-5 a nemesekben (ha minor volt a nyitás), vagy 5-ös a másik nemes és 5-ös az egyik minor (ha nemes volt a nyitás). 10+ pont.
+**Michaels cuebid (pl. 1♣ – 2♣):** 5-5 a nemesekben (ha minor volt a nyitás), vagy 5-ös a másik nemes és 5-ös az egyik minor (ha nemes volt a nyitás). 10+ pont.
 
 **Unusual 2NT (pl. 1♠ – 2NT):** A két leggyengébb be nem mondott szín (jellemzően a két minor) 5-5 lapos fittje. 10+ pont.
 
@@ -1624,7 +1631,7 @@ Mikor a licit során egyértelmű, hogy **3NT** a célunk, de van egy „veszél
 - **Példa:** Észak 1♠ – Kelet 2♣ – Dél 2♦ – Nyugat Passz – Észak **3♣!**
 - **Jelentés:** *„Partner, a te káróddal és az én pikkemmel 3NT a gémünk, de NINCS treff stopperem. Neked van?"*
 - **Válasz:** Ha van stoppere, mond 3NT-t. Ha nincs, folytatja a licitet (pl. bemondja Észak pikkjét).
-- **Fontos különbségtétel:** A Western Cue mindig egy *későbbi, reagáló* fázisban történik. Ha *azonnal*, az első adandó alkalommal licitálod rá az ellenfél színére a saját licitjét (pl. 1♥ – 2♥), az a [Michael's Cue bid](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) (két színű 5-5).
+- **Fontos különbségtétel:** A Western Cue mindig egy *későbbi, reagáló* fázisban történik. Ha *azonnal*, az első adandó alkalommal licitálod rá az ellenfél színére a saját licitjét (pl. 1♥ – 2♥), az a [Michaels cuebid](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) (két színű 5-5).
 
 ### Splinter bids
 
@@ -2025,7 +2032,7 @@ Klasszikusan a [trump coup](#trump-coup) egy enyhébb változata. „Passzban" =
 
 - **Endplay előkészítése:** a „rossz" ellenfelet kiválasztjuk, ki üssön; a kezét megfosztjuk biztonságos exit-kártyától.
 - **Adusplit elkerülése:** ha a partner aduvágna ránk, és ezt elkerülnénk, kiadóval „helyettesítve" elveszítjük az ütést, de az adusort megtartjuk.
-- **Communication megőrzése:** az ellenfél által nyitott színben elsült ütésünket nem akarjuk üríteni, mert utánna nem tudnánk visszamenni a saját kezünkre.
+- **Communication megőrzése:** az ellenfél által nyitott színben elsült ütésünket nem akarjuk üríteni, mert utána nem tudnánk visszamenni a saját kezünkre.
 
 ### Példa loser-on-loser
 
@@ -2058,7 +2065,7 @@ Az **„okos"** módja, hogy MINDIG ugyanazt a (veszélyes) ellenfelet tartsuk �
 
 - Fineszelési irányokat választunk meg úgy, hogy a veszélyes ellenfél ne kerüljön be.
 - Néha: szándékosan kiengedünk egy ütést a NEM veszélyes ellenfélnek, hogy a veszélyeshez ne kerüljön rá.
-- **Példa:** ♣ AQx vs xx hosszú szín, a balszélen lévő ellenfél a veszélyes – fineszelést NEM finiseljük, hanem ász-kis felé játszunk és a kis lapot bedobjuk.
+- **Példa:** ♣ AQx vs xx hosszú szín, a balszélen lévő ellenfél a veszélyes – fineszelést NEM játsszuk meg, hanem ász-kis felé játszunk és a kis lapot bedobjuk.
 
 ### Tipikus avoidance helyzet
 
@@ -2081,7 +2088,7 @@ Ha 4 ütésből biztosan kell, a **kis lap mindkét kézből** (és kis-felé j�
 
 ### Példa: AQTx vs xxx (3 ütésért)
 
-Ha 3 ütés kell, a kétszeres fineszt elkerülve **az ásszal indulunk, majd kicsi-felé játszunk a Q felé**. Ha a király bal felől jön, az nem kell — már megvan a 3 (A + Q + T = 3 valószínűleg). Sokkal biztosabb, mint a tisztaza kétszeres fineszre menni.
+Ha 3 ütés kell, a kétszeres fineszt elkerülve **az ásszal indulunk, majd kicsi-felé játszunk a Q felé**. Ha a király bal felől jön, az nem kell — már megvan a 3 (A + Q + T = 3 valószínűleg). Sokkal biztosabb, mint a tiszta kétszeres fineszre menni.
 
 > 💡 **Általános elv:** Minden lehetséges színeloszlást vegyünk számba, és válasszuk azt a sorrendet, ami a LEGROSSZABB esetben is teljesít.
 
@@ -2108,7 +2115,7 @@ Dummy: ♥ AKxxx
 Felvevő: ♥ Q2
 ```
 
-Ha a felvevő ♥Q-t és ♥2-t hagyja a végére, akkor a dummy 4. és 5. kőre nem érhető el (mert a felvevő kőr-ütései elfogytak). **Megoldás:** Mihelyt a dummyban ♥A-t és ♥K-t húzol, a kezedből **♥Q-t alaeresztsd** az ♥A vagy ♥K alá! Ezzel a 4. kőr nyer (♥xx), és a kommunikáció megmarad.
+Ha a felvevő ♥Q-t és ♥2-t hagyja a végére, akkor a dummy 4. és 5. kőre nem érhető el (mert a felvevő kőr-ütései elfogytak). **Megoldás:** Mihelyt a dummyban ♥A-t és ♥K-t húzol, a kezedből **♥Q-t dobd alá** az ♥A vagy ♥K alá! Ezzel a 4. kőr nyer (♥xx), és a kommunikáció megmarad.
 
 ### Entries számolása indulás után
 
@@ -2432,9 +2439,6 @@ Az alábbi témák további elmélyítése javasolt; a hivatkozott források min
 
 ### Még kidolgozandó témák a következő iterációhoz
 
-- Minorwood (a Kickback alternatívája alsóknál) — döntés a csapatban
-- Részletes „2♣ → 2♦ → ?" nyitói viszontválasz táblázat (most csak placeholder)
-- Részletes „2♣ → 2♥ → ?" dupla negatív utáni folytatás (most csak placeholder)
 - További squeeze családok: backwash squeeze, ekvivalens-stripping, suicide squeeze
 - Defenzív coup-ok: Merrimac coup, Deschapelles coup, Crocodile coup
 - Kvantitatív 4NT további szekvenciák (slem-tapogatózás után)

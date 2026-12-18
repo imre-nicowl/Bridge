@@ -1,5 +1,7 @@
 # Bridge szabályzat r3.1 – konvenció-átnézés
 
+> ✅ **Állapot:** feldolgozva az r4.0 verzióban (2026.12.18.). A sorszámok a régi, `4abda37` állapotra vonatkoznak. Csak archívum.
+
 *Átnézett állapot: `README.md` r3.1 (commit `4abda37`). A zárójeles számok a README sorszámai ebben a verzióban.*
 
 **Jelmagyarázat:**

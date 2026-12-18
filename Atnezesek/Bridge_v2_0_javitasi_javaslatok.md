@@ -1,4 +1,7 @@
 # Bridge szabályzat
+
+> ✅ **Állapot:** feldolgozva — a javaslatok az r2.1–r3.1 verziókba kerültek be. Csak archívum.
+
 ## Javítási javaslatok és kidolgozandó témák
 *Kísérő dokumentum a Bridge 2.0 szabályzathoz*
 

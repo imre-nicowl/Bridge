@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bridge szabályok – {{VERSION}}</title>
+<meta name="description" content="2/1 Game Forcing, SAYC-alapokon – Jánoki Imre és Uhrin Ákos bridzs-szabályzata">
+<meta name="theme-color" content="#0b5d45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+<!-- Generálva a README.md-ből: python3 site/build.py. Ne szerkeszd kézzel! -->
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header class="topbar" id="top">
+  <button class="ib" id="btn-toc" type="button" aria-label="Tartalomjegyzék" aria-controls="toc" aria-expanded="false">☰</button>
+  <a class="brand" href="#" id="brand"><span class="s-b">♠</span><span class="s-r">♥</span> <b>Bridge</b> <small>{{VERSION}}</small></a>
+  <div class="search" role="search">
+    <input id="q" type="search" placeholder="Keresés…" autocomplete="off" spellcheck="false" aria-label="Keresés a szabályzatban" aria-controls="results">
+  </div>
+  <button class="ib quick-btn" id="btn-quick" type="button" aria-label="Játék közben – gyors navigáció" title="Gyors navigáció">⚡</button>
+  <div class="menu-wrap">
+    <button class="ib" id="btn-menu" type="button" aria-label="Beállítások" aria-haspopup="true" aria-expanded="false">⋮</button>
+    <div class="menu" id="menu" hidden>
+      <button type="button" data-act="open-all">⊕ Minden fejezet kinyitása</button>
+      <button type="button" data-act="close-all">⊖ Minden fejezet becsukása</button>
+      <button type="button" data-act="chg" role="menuitemcheckbox" aria-checked="false"><sup class="chg">✎&#xFE0E;</sup> r4.0 változások kiemelése</button>
+      <button type="button" data-act="theme">◐ Sötét / világos mód</button>
+      <a href="{{REPO}}" target="_blank" rel="noopener">↗ A szabályzat a GitHubon</a>
+    </div>
+  </div>
+  <div class="results" id="results" hidden>
+    <div class="suitbar" aria-label="Színjel beszúrása">
+      <button type="button" data-ins="♣" class="s-b">♣</button><button type="button" data-ins="♦" class="s-r">♦</button><button type="button" data-ins="♥" class="s-r">♥</button><button type="button" data-ins="♠" class="s-b">♠</button><button type="button" data-ins="NT">NT</button>
+      <span class="hint">Tipp: <code>2c</code> = 2♣, <code>1h</code> = 1♥</span>
+    </div>
+    <ol id="rlist"></ol>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" id="toc" aria-label="Tartalomjegyzék">
+    <div class="toc-head">Tartalom <button class="ib" id="btn-toc-close" type="button" aria-label="Bezárás">✕</button></div>
+    {{TOC}}
+  </nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div class="hero-suits" aria-hidden="true"><span class="s-b">♠</span><span class="s-r">♥</span><span class="s-r">♦</span><span class="s-b">♣</span></div>
+      <h1 class="title" id="{{TITLE_ID}}">{{TITLE}}</h1>
+      {{HERO}}
+      <p class="legend"><sup class="chg">✎&#xFE0E;</sup> = az r4.0-ban változott vagy új szabály · a fejezetcímre kattintva nyílik és csukódik</p>
+    </div>
+    {{MAIN}}
+    <footer class="foot">
+      <p>Generálva a <a href="{{REPO}}" target="_blank" rel="noopener">README.md</a>-ből · {{VERSION}} · offline is működik</p>
+    </footer>
+  </main>
+</div>
+
+<dialog id="quickdlg" aria-label="Játék közben – gyors navigáció">
+  <div class="dlg-head"><b>⚡ Játék közben</b><button class="ib" type="button" id="quick-close" aria-label="Bezárás">✕</button></div>
+  <div id="quickbody"></div>
+</dialog>
+<button class="fab" id="fab-quick" type="button" aria-label="Gyors navigáció">⚡</button>
+<button class="fab fab-top" id="fab-top" type="button" aria-label="Vissza a tetejére" hidden>↑</button>
+
+<script>
+{{JS}}
+</script>
+</body>
+</html>

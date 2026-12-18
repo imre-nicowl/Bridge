@@ -33,18 +33,6 @@ INLINE = {
 | 3NT | Kiegyensúlyozott, 18–19 HCP. |
 """,
     },
-    "void_RKCB": {
-        "cim": "Void-válaszok az 1430 ászkérdésre",
-        "md": """
-| A segítő licitje | Jelentés |
-| :---- | :---- |
-| 5NT | Páros számú kulcslap, és valahol egy színhiány. |
-| 6♣ | Páratlan számú kulcslap, és:<br>• treff-void, ha nem treff az adu, vagy<br>• void bármely más színben, ha treff az adu. |
-| 6♦ | Páratlan számú kulcslap, és:<br>• káró-void, ha kőr vagy pikk az adu, vagy<br>• kőr- vagy pikk-void, ha káró az adu. |
-| 6♥ | Páratlan számú kulcslap, és:<br>• kőr-void, ha pikk az adu, vagy<br>• pikk-void, ha kőr az adu. |
-""",
-        "forras": "Az eredeti (angol) ábra a 4NT-vel kérdezett RKC 1430-ra készült.",
-    },
 }
 
 # Képek, amelyeket a README nem hivatkoz: a Függelékbe kerülnek.
@@ -88,16 +76,16 @@ A 4NT-t licitáló általában (!) ki tudja következtetni, hogy 0/3, 1/4 vagy 2
         "cim": "Exclusion Blackwood (az eredeti ábra)",
         "hol": ("exclusion-blackwood", "Exclusion Blackwood"),
         "md": """
-Megegyezett adu után egy másik színben a 4-es vagy 5-ös szintre ugrás jelentése: *„Partner, ebben a színben színhiányom van. Érdekel a slem, és nem számít, nálad van-e ennek a színnek az ásza. Mondd meg, hány kulcslapod van, ezt az ászt nem számítva.”*
+Megegyezett adu után egy másik színben az **5-ös szintre ugrás** jelentése: *„Partner, ebben a színben színhiányom van. Érdekel a slem, és nem számít, nálad van-e ennek a színnek az ásza. Mondd meg, hány kulcslapod van, ezt az ászt nem számítva.”*
 
 | Nyitó | Segítő |
 | :---- | :---- |
-| 1♥ | 3♥ |
-| **4♠** | |
+| 1♠ | 3♦ (Bergen limit emelés, 4 pikk) |
+| **5♣** | |
 
-Itt a 4♠ pikk-voidot mutat, és a pikk ász nélkül kérdezi a kulcslapokat.
+Itt az 5♣ treff-voidot mutat, és a treff ász nélkül kérdezi a kulcslapokat. A válaszok a szokásos 1430 lépcsők, az 5♣-tól számolva.
 """,
-        "megjegyzes": "A szabályzat szövege az irányadó: nálunk csak az **5-ös szintű** ugrás Exclusion. A példa nálunk nem érvényes: az 1♥ → 3♥ preemptív emelés (0–5 pont), kőr adunál pedig a 4♠ a Kickback-kérdés.",
+        "megjegyzes": "Az eredeti (angol) ábra a 4-es szintű ugrást is Exclusionnek veszi; nálunk a 4-es szintű dupla ugrás splinter, ezért csak az 5-ös szintű ugrás Exclusion.",
     },
     "strong_minor_raise": {
         "cim": "Erős és gyenge alsószín-emelés (inverted minor)",

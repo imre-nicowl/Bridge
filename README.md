@@ -53,7 +53,7 @@ Az r3.1 teljes konvenció-átnézése alapján ([átnézés](Atnezesek/Bridge_r3
 - **Takeout kontrára gyengeség miatt nem passzolunk** (volt: „passz 0–6”); büntető passz csak hosszú, erős aduval. → [Take-out Double](#take-out-double)
 - **Unusual 2NT ellen** a felső cuebid limit+ kéz a negyedik színnel (volt: GF emelés a mi nemesünkben). → [Unusual vs Unusual](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual)
 - **Jacoby 2NT** után a nyitó 4M = 12–14, 3NT = 15–16, 3M = 17+; a **splinter** mindenhol 12–15 HCP. → [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra), [Splinter](#splinter-bids)
-- **Kickback** csak megegyezett adu után; a Kickback-szín kontrollja a 4NT; a „4-es szintű ugrás = ászkérdés” szabály törölve. A **DEPO kulcslapokat** számol, kontrára **ROPI**. → [Kickback](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430), [DEPO](#ha-közbeszóltak-az-ászkérdésre--depo)
+- **Kickback** csak megegyezett adu után; a Kickback-szín kontrollja a 4NT; a „4-es szintű ugrás = ászkérdés” szabály törölve. A **DEPO kulcslapokat** számol, kontrára **ROPI**. A void-válaszok is a Kickback-kérdéstől számolt lépcsőkben ([Void válaszok](#void-válaszok-1430-ban)). → [Kickback](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430), [DEPO](#ha-közbeszóltak-az-ászkérdésre--depo)
 - **Support double** bármilyen 1-es nyitás után, pontosan 3 lap bármilyen erővel. → [Support Double](#support-double)
 - **A saját gyenge 2-esünk kontrája után** ugyanaz a rendszer, mint közbeszólás nélkül (a 2NT Lebensohl-relé helyett Ogust). → [Ha a gyenge 2-esünkre közbeszólnak](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay)
 - **A nyitó második licitje:** 1NT = 12–14, ugró 2NT = 18–19 (volt: stopperkérés); 12–16 ponttal nincs reverse; 2/1 mindenhol 13+ GF, az 1♠ – 2♥ is (5+ kőr). → [Viszontválasz](#az-induló-viszontválasza-miután-a-partner-válaszolt--nem-passzal), [2/1](#21-game-forcing-kettő-az-egyre-game-force)
@@ -1138,9 +1138,16 @@ Mi **Kickback**-et játszunk (a Minorwood helyett is ezt alkalmazzuk egységesen
 
 ### Void válaszok 1430-ban
 
-Ha a *segítőnek* van színhiánya (nem a kérdezőnek), az alábbi módon jelezheti a Kickbackre:
+Ha a *segítőnek* van színhiánya (nem a kérdezőnek), és a voidot hasznosnak tartja, a Kickbackre a szokásos 1430-as lépcsők **fölött** jelezheti. A lépcsőket itt is a kérdő licittől számoljuk:<sup>✎</sup>
 
-![Void-válaszok lépcsőszerkezete az RKC 1430-ra](Pics/void_RKCB.png)
+| Válasz | Jelentés |
+| :---- | :---- |
+| 1–4. lépcső | A szokásos [1430 válaszok](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430) (void nélkül, vagy ha a void nem érdekes) |
+| 5. lépcső | Páros számú kulcslap (2 vagy 4) + egy void valahol |
+| 6-os szinten egy, az adunál alacsonyabb szín | Páratlan számú kulcslap (1 vagy 3) + void **ebben** a színben |
+| 6 az adu színében | Páratlan számú kulcslap + void az adunál **magasabb** színben |
+
+**Példa (kőr adu, Kickback = 4♠):** 4NT / 5♣ / 5♦ / 5♥ = a szokásos 1430; **5♠** = 2 vagy 4 kulcslap + void; **6♣ / 6♦** = 1 vagy 3 kulcslap + treff- / káró-void; **6♥** = 1 vagy 3 kulcslap + pikk-void. Pikk adunál (Kickback = 4NT) ugyanez: 5NT = páros + void, 6♣ / 6♦ / 6♥ = páratlan + void abban a színben.
 
 ### 5NT Specific King Ask (Királykérdés Kickback után)
 

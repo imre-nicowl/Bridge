@@ -6,6 +6,32 @@
 **Verzió:** r4.0 (2026.12.18.)\
 **Korábbi verziók:** r1.0 (2023.07.03.) · r1.8 (2025.09.17.) · r3.0 és r3.1 (2026.05.12.)
 
+<a id="jatek-kozben"></a>
+## ⚡ Játék közben – gyors navigáció
+
+**Alap pontsávok** (HCP):
+
+| 1 szín | 1NT | 2NT | Erős 2♣ | Gyenge 2 / 3 | Overcall | Takeout X | 1NT overcall | Power X |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 12–21 | 15–17 | 20–21 | 22+ bal. / 19+ és 9 ütés | 6–10 (kedvezőben 5–10) | 8–15 (2-es szint: 11–15) | 12–15 | 15–18 | 16+ |
+
+**Hol a válasz?** Keresd meg a helyzetet, és kattints:
+
+| Helyzet | Ugrás ide |
+| :---- | :---- |
+| **Én nyitok** | [Első licit](#indulóként--első-licit) · [Rule of 20](#the-rule-of-20) · [3. / 4. kéz](#első-licit) · [a második licitem](#az-induló-viszontválasza-miután-a-partner-válaszolt--nem-passzal) · [2/1 után](#nyito-2-1-utan) · [reverse](#reverse-bidding-fordított-licit) |
+| **Partner nyitott, az ellenfél csendes** | [1♣ / 1♦](#segítőként--partner-1--1-nyitására-közbeszólás-nélkül) · [1♥ / 1♠](#segítőként--partner-1-szintű-színes-nyitására-közbeszólás-nélkül) · [1NT](#segítőként--partner-1nt-nyitására-közbeszólás-nélkül) · [2NT](#valaszok-2nt-nyitasra) · [erős 2♣](#válaszok-a-2-indulásra-2--) · [gyenge 2-es](#a-válaszok-közbeszólás-nélkül) · [passzolt kézzel: Drury](#drury-konvenció-passzolt-segítő) |
+| **Partner nyitott, az ellenfél beszólt** | [kontrával (1M – X)](#segítőként--partner-11-nyitására-ellenfél-x-elt-takeout-double) · [színnel: negatív kontra](#negatív-kontra-a-standard-sayc-b-konvenció) · [színnel: emelés](#kevert-emelés-mixed-raise) · [1NT-re](#az-ellenfél-kettes-szinten-szólt-közbe--kontra) · [1NT-nket kontrázták](#1nt-kontra-utan) · [gyenge 2-esre](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay) · [Michaels / Unusual 2NT ellen](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) · [Cappelletti ellen](#two-suited-double) |
+| **Én nyitottam, az ellenfél beszólt** | [a nyitásomat kontrázták](#rekontra-erős) · [support double](#support-double) |
+| **Az ellenfél nyitott, én következem** | [pont-táblázat](#áttekintő-pont-diagram) · [overcall](#szín-bemondása-overcall) · [takeout kontra](#take-out-double) · [1NT overcall](#1nt-és-2nt-overcall) · [Michaels / Unusual 2NT](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) · [preempt ellen](#vedekezes-preempt-ellen) · [1NT ellen: Cappelletti](#védekezés-1nt-indulás-ellen--cappelletti) · [újranyitás 4. helyen](#újranyitó-kontra-reopening-double) |
+| **Az ellenfél nyitott, partner beszólt** | [overcall után](#gyors-advancer) · [takeout kontra után](#take-out-double) · [gyenge 2-esük kontrája után: Lebensohl](#b-válaszok-közbeszólás-esetén--lebensohl-gyenge-2-es-ellen) · [4-es szintű kontra után](#take-out-double-4-es-magasan) · [Power double](#power-double-erős-kontra-16-hcp) |
+| **Mit jelent a kontra / rekontra?** | [kontra-táblázat](#ellenfél-közbeszólt--mit-jelent-a-kontrám) · [általános szabály](#kontra-altalanos-szabaly) · [rekontrák](#rekontra-erős) · [kétszínű licit ellen](#two-suited-double) |
+| **Slem** | [gyorsmenü](#slamkereső-szekvenciák--gyorsmenü) · [Kickback](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430) · [5NT királykérdés](#5nt-specific-king-ask-királykérdés-kickback-után) · [Exclusion](#exclusion-blackwood) · [Gerber](#gerber-szanra-adott-ász--és-királykérdés) · [DEPO / ROPI](#ha-közbeszóltak-az-ászkérdésre--depo) · [cuebid](#cuebid--első--és-másodkörös-kontrollok) · [splinter](#splinter-bids) |
+| **Ellenjáték** | [indulókártya](#indulokartya) · [jelzések](#védekezés--jelzések) · [első dobás](#elso-dobas) · [jelzési prioritás](#jelzesi-prioritas) |
+| **Pontozás** | [sebezhetőség (Chicago, BBO, Into Bridge)](#sebezhetőség-vulnerability--licitkezdő-szerint) · [ütésenkénti pontok](#ütésenkénti-pontok) · [bónuszok](#bónuszok-teljesítésért-mans--bell) · [bukás](#bukás-ütésenként) · [többletütések](#tobbletutesek) |
+
+---
+
 ## Mi változott az r3.1 → r4.0 között?
 
 Az r3.1 teljes konvenció-átnézése alapján ([átnézés](Atnezesek/Bridge_r3_1_konvencio_atnezes.md)) javítottuk az ellentmondásokat, döntöttünk a nyitott kérdésekben, és pótoltuk a hiányokat.
@@ -75,6 +101,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
 ## Tartalomjegyzék
 
 - [**BRIDGE SZABÁLYOK**](#bridge-szabályok)
+  - [⚡ Játék közben – gyors navigáció](#jatek-kozben)
   - [Mi változott az r3.1 → r4.0 között?](#mi-változott-az-r31--r40-között)
   - [Tartalomjegyzék](#tartalomjegyzék)
   - [Bridge alapok](#bridge-alapok)

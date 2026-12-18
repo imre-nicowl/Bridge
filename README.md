@@ -70,6 +70,8 @@ Az r3.1 teljes konvenció-átnézése alapján ([átnézés](Atnezesek/Bridge_r3
 - Versenylicit: [negatív kontra 3♠-ig, free bid](#negatív-kontra-a-standard-sayc-b-konvenció); [ha az 1NT-nket kontrázzák](#1nt-kontra-utan); [védekezés preempt és erős 2♣ ellen](#vedekezes-preempt-ellen); [mikor takeout és mikor büntető a kontra (responsive, indulásjelző)](#kontra-altalanos-szabaly)
 - [Sebezhetőség BBO-hoz és Into Bridge-hez (táblaszám szerint)](#sebezhetőség-vulnerability--licitkezdő-szerint); [többletütések](#tobbletutesek)
 
+**Lejátszási taktikák:** a hibás példák javítva vagy újraírva — [endplay](#példa-endplay-elimináció-és-beadás), [simple](#példa-pozicionális-squeeze), [double](#double-squeeze) és [strip squeeze](#strip-squeeze), [Vienna coup](#vienna-coup), [trump coup](#trump-coup), [loser-on-loser](#loser-on-loser-play), [dummy reversal](#dummy-reversal), [avoidance](#avoidance-play), [safety play](#safety-play), [Rule of 7](#hold-up-play-várakozás). A végállásokat double-dummy számítással ellenőriztük; a criss-cross, a trump és a guard squeeze ábra nélkül, szövegesen szerepel.
+
 <details>
 <summary><b>Korábbi változások (r1.8 → r3.1)</b></summary>
 
@@ -211,37 +213,36 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [Osztás és lejátszás](#osztás-és-lejátszás)
 - [🎴 Lejátszási taktikák](#-lejátszási-taktikák)
   - [Endplay (kényszerkijátszás)](#endplay-kényszerkijátszás)
-    - [Példa endplay (egyszerű, klasszikus)](#példa-endplay-egyszerű-klasszikus)
+    - [Példa endplay (elimináció és beadás)](#példa-endplay-elimináció-és-beadás)
   - [Squeeze – általános alapelvek](#squeeze--általános-alapelvek)
     - [Alapfeltételek (BLUE-CASH-szerű mnemonika)](#alapfeltételek-blue-cash-szerű-mnemonika)
   - [Simple squeeze](#simple-squeeze)
-    - [Példa (positional squeeze – csak ha a védő a felvevő ELŐTT van)](#példa-positional-squeeze--csak-ha-a-védő-a-felvevő-előtt-van)
+    - [Példa (pozicionális squeeze)](#példa-pozicionális-squeeze)
     - [Pozicionális vs. automatikus squeeze](#pozicionális-vs-automatikus-squeeze)
   - [Vienna coup](#vienna-coup)
-    - [Klasszikus Vienna pozíció](#klasszikus-vienna-pozíció)
+    - [Klasszikus Vienna pozíció (csak a kőr szín)](#klasszikus-vienna-pozíció-csak-a-kőr-szín)
   - [Double squeeze](#double-squeeze)
-    - [Pozíció (vázlatosan)](#pozíció-vázlatosan)
+    - [Példa](#példa)
   - [Criss-cross squeeze](#criss-cross-squeeze)
   - [Trump squeeze](#trump-squeeze)
-    - [Példa](#példa)
-  - [Strip squeeze](#strip-squeeze)
     - [Lényeg](#lényeg)
+  - [Strip squeeze](#strip-squeeze)
+    - [Lényeg](#lényeg-1)
     - [Példa](#példa-1)
   - [Compound squeeze](#compound-squeeze)
   - [Guard squeeze](#guard-squeeze)
-    - [Példa](#példa-2)
+    - [Lényeg](#lényeg-2)
   - [Trump coup](#trump-coup)
-    - [Klasszikus példa](#klasszikus-példa)
+    - [Klasszikus példa (adu: pikk, 2 lap van hátra)](#klasszikus-példa-adu-pikk-2-lap-van-hátra)
   - [Coup en passant](#coup-en-passant)
   - [Loser-on-loser play](#loser-on-loser-play)
     - [Példa loser-on-loser](#példa-loser-on-loser)
   - [Dummy reversal](#dummy-reversal)
-    - [Példa](#példa-3)
+    - [Példa (csak a lényeges színek)](#példa-csak-a-lényeges-színek)
   - [Avoidance play](#avoidance-play)
     - [Tipikus avoidance helyzet](#tipikus-avoidance-helyzet)
   - [Safety play](#safety-play)
-    - [Példa: AKxxx vs xxx (4 ütésért)](#példa-akxxx-vs-xxx-4-ütésért)
-    - [Példa: AQTx vs xxx (3 ütésért)](#példa-aqtx-vs-xxx-3-ütésért)
+    - [Példa: AKxxx az asztalon, belépő nélkül (4 ütésért)](#példa-akxxx-az-asztalon-belépő-nélkül-4-ütésért)
   - [Hold-up play (várakozás)](#hold-up-play-várakozás)
   - [Communication play (átmenetek)](#communication-play-átmenetek)
     - [Klasszikus unblocking példa](#klasszikus-unblocking-példa)
@@ -1842,33 +1843,33 @@ A partnered színnel indul a királyod felé. A közöttetek lévő ellenfél va
 - **Endplay-állás:** az ellenfélnek csak olyan színe maradt, amelyikbe vezetni neki *rossz*.
 - **Eliminációs lejátszás:** a „semleges" színek (pl. dupla-dupla) kihúzása, hogy ne tudjon mibe „menekülni".
 
-### Példa endplay (egyszerű, klasszikus)
+### Példa endplay (elimináció és beadás)
 
-**Szerződés:** 4♠ (mans), kiadó káró királya.
+**Szerződés:** 6♠ Dél. **Indulás:** ♣Q.
 
 ```
-                  ♠ AKQJ          ← dummy
-                  ♥ A4
-                  ♦ AQ32
-                  ♣ 432
-
-♠ x          ♠ x
-♥ KJxx       ♥ Qxxx
-♦ Kxxx       ♦ Jxx
-♣ Jxxx       ♣ Q98x
-
-                  ♠ xxxxx         ← felvevő
-                  ♥ xx
-                  ♦ xx
-                  ♣ AKx
+                  ♠ K J 10 5      ← asztal (Észak)
+                  ♥ A 4 3
+                  ♦ K J 4
+                  ♣ K 3 2
+♠ 6 4                             ♠ 3 2
+♥ Q J 10 9                        ♥ 8 7 2
+♦ Q 8 7                           ♦ 9 6 5 2
+♣ Q J 10 9                        ♣ 8 7 6 5
+                  ♠ A Q 9 8 7     ← felvevő (Dél)
+                  ♥ K 6 5
+                  ♦ A 10 3
+                  ♣ A 4
 ```
 
-Ha simán fineszelünk a káró dámával nyugat felé, a király alulról elviszi, és bukhatunk. Helyette **endplay**:
+11 biztos ütésünk van (5 pikk, 2 kőr, 2 káró, 2 treff). A 12. a ♦Q-n múlik: kétirányú impassz (a ♦J-vel Kelet, a ♦10-zel Nyugat ellen) — ez csak 50%. Endplay-jel 100%:
 
-1. **Adut húzunk:** ♠AKQJ — minden ellenfél követ, 4 ütés.
-2. **Eliminációs treff:** ♣ A, K, és a 3. treffet a kezünkben **bemegyünk a dummyhoz** (de itt nincs treff a dummyban — pontosabban: ruff-oljuk a dummy harmadik treffjét? Itt csak 3 treffes a dummy, 3 kis lap; a kezünkben 3 treff: AKx. Tehát: ♣A, ♣K, harmadik kis lap kiadása → de ezt az ellenfél viszi.)
-3. **Második iteráció:** Inkább a kőrt elimináljuk: ♥A, majd kiadunk egy kőrt. A nyugat felüt a ♥K-val.
-4. **Most jön az endplay:** Nyugatnak már csak ♦Kxxx és ♣J marad (mondjuk). Ha treffet játszik, ruff-and-discard (a dummyban egyik káró eldobható). Ha kárót játszik kicsivel, **mi finesszelünk a 2-es lap fölé** és a 9 helyett a dámát tesszük be, ami nyer (mert a király bal felől jön).
+1. A ♣A-val ütünk, aztán két kör adu (♠A, ♠K): az ellenfél adui elfogynak.
+2. **Elimináció:** ♣4 a ♣K-hoz, a harmadik treffet (♣3) Délen lopjuk. Most egyik kézben sincs treff, de mindkettőben van még adu.
+3. ♥A, ♥K, majd a harmadik kőrrel **beadjuk** a védőt (itt Nyugat üt).
+4. Nyugat bármit hív, nekünk jó:
+   - **kárót:** kicsit teszünk, és a végén a lehető legkisebb nyerő lappal ütünk — a ♦Q-t nem kell kitalálni, 3 káróütés;
+   - **kőrt vagy treffet:** *ruff-and-discard* — az egyik kézben lopunk, a másikból eldobunk egy kárót, a harmadik kárót pedig lophatjuk.<sup>✎</sup>
 
 **Tanulság:** Az endplay azt csinálja, hogy az ellenfél *kényszer-fineszt játszik magától*, így a finesz nem 50%-os, hanem 100%-os lesz.
 
@@ -1889,96 +1890,77 @@ Squeeze játéknál egy ellenfél két (vagy több) színt egyszerre nem tud vé
 
 **Egy ellenfél, két szín, egy fenyegetés mindkét színben.** A legalapvetőbb squeeze típus.
 
-### Példa (positional squeeze – csak ha a védő a felvevő ELŐTT van)
+### Példa (pozicionális squeeze)
 
-**Cél:** Az utolsó ütés. Te 12 ütést akarsz, már 11 megvan.
+Szan szerződés, 3 lap van hátra, Dél hív, és mindhárom ütés kell (biztos ütés csak kettő: ♣A, ♥A).
 
 ```
-              ♥ Q
-              ♦ K              ← dummy (fenyegetések)
-
-♥ Kx       
-♦ Ax        ← a kritikus védő (West)
-
+              ♥ A 4
+              ♦ J              ← asztal: mindkét fenyegetés itt (♥4, ♦J)
+♥ K Q                     ♦ 9 8
+♦ Q                       ♣ 10
               ♣ A              ← squeeze card (felvevő)
-              ♥ 4
-              ♦ 2              ← cső-fenyegetések „bezárva"
+              ♥ 3
+              ♦ 2
 ```
 
-A ♣A lejátszásánál nyugat választani kénytelen:
+A ♣A-ra Nyugat dob, és csak utána az asztal:<sup>✎</sup>
 
-- Ha **♥K-t** dob, a dummy ♥Q üt (és az utolsó ütésen mi visszük: 12. ütés).
-- Ha **♦A-t** dob, a dummy ♦K üt (12. ütés).
+- Ha **kárót** dob (♦Q), az asztal a ♥4-et dobja, és a ♦J nyerő lett: ♥3 az ♥A-hoz, majd a ♦J — mindhárom ütés a miénk.
+- Ha **kőrt** dob (♥Q), az asztal a ♦J-t dobja; ♥3 az ♥A-hoz, a ♥K leesik, és a ♥4 nyer.
 - Bármit dob, **squeezed!**
 
 ### Pozicionális vs. automatikus squeeze
 
-- **Positional:** Csak akkor működik, ha a védő egy konkrét irányból ül (általában a fenyegetés-szín kéz ELŐTT). A fenti példa is positional.
-- **Automatikus:** Akármelyik védőnél van a stopper, működik. Ehhez két oldalon kell fenyegetés (mindkét védőre alkalmazható).
+- **Pozicionális:** csak az egyik védő ellen működik. A fenti példa csak Nyugat ellen jó, mert az asztal Nyugat dobása *után* dönt. Ha ugyanezek a lapok Keletnél lennének, az asztalnak előbb kellene dobnia, és egy ütés elveszne.
+- **Automatikus:** bármelyik védő ellen működik — pl. ha az egyik fenyegetés a squeeze card kezében van, és az asztalnak van egy fölösleges (eldobható) lapja.
 
 ## Vienna coup
 
-A Vienna coup **ELŐKÉSZÍTŐ technika**: amikor a fenyegetés-szín fő ütése (általában ász) a felvevő kezében van, és „blokkolja" a saját fenyegetését, kihúzzuk az ászt SZÁNDÉKOSAN, hogy a partner kezében (dummy) maradó kis lap legyen az igazi fenyegetés.
+A Vienna coup **előkészítő technika**: a squeeze előtt szándékosan lehívunk egy ászt, és ezzel *magassá tesszük* a védő királyát. Erre akkor van szükség, ha a felvevő kezében álló ász **blokkolja** a fenyegetést: a squeeze után nem tudnánk egyszerre lehívni az ászt és átjutni a fenyegetést tartó kézbe.<sup>✎</sup>
 
-### Klasszikus Vienna pozíció
+### Klasszikus Vienna pozíció (csak a kőr szín)
 
 ```
-                  ♥ Q         ← fenyegetés (dummy)
-
-♥ K (védő)
-              
-                  ♥ A 4       ← felvevő – Az ász "blokkolja" a Q-t!
+                  ♥ Q x       ← fenyegetés (asztal)
+♥ K x (Nyugat)
+                  ♥ A         ← felvevő: az ász blokkol
 ```
 
-Anélkül, hogy lehúzzuk az ♥A-t, a ♥Q soha nem üthet (mert a védő ♥K-val felülütheti). **Megoldás:**
+1. A squeeze card előtt **lehívjuk a ♥A-t** (Vienna coup). Nyugat ♥K-ja ezzel magas lesz.
+2. Nyugatnak a végéig őriznie kell a ♥K-t a ♥Q ellen — a ♥K „foglalt lap" lett, és a blokk is megszűnt.
+3. A squeeze card (másik színből) lejátszásakor Nyugat nem tudja egyszerre megtartani a ♥K-t és a másik szín őrét.
 
-1. Mielőtt a squeeze card-ot játsszuk, **lehívjuk a ♥A-t** (Vienna coup).
-2. Most a ♥Q a dummyban a tényleges fenyegetés (a védőnek ♥K-t kell tartania, hogy védje).
-3. **Ezután a squeeze card** (más színből) lejátszása már működik: az ellenfél nem tudja a ♥K-t megtartani úgy, hogy a másik szín fenyegetését is védje.
-
-> 💡 **Mnemonika:** „**Cash the ace, blow the threat, then squeeze.**" Az ász kihúzása **„felszabadítja"** a fenyegetést, mert a védőnek immár nincs „önmagát védő" módja arra a színre.
+> 💡 **Mnemonika:** „**Cash the ace, then squeeze.**" Az ász lehívása nem ütést ad fel, hanem a védő királyát teszi szorítható, foglalt lappá.
 
 ## Double squeeze
 
 **Mindkét ellenfél squeeze-elve.** Van egy közös szín, amelyet csak az egyik ellenfél tud védeni, és két másik szín, amelyek külön-külön a másik ellenfelet érintik.
 
-### Pozíció (vázlatosan)
+### Példa
+
+Szan szerződés, 3 lap van hátra, Dél hív, mindhárom ütés kell (biztos ütés: ♣A, ♦A).
 
 ```
-                  ♠ x         ← West-fenyegetés
-                  ♦ x         ← közös fenyegetés (mindkét ellenfél védi)
-                  ♣ —
-
-♠ K              ♥ K          
-♦ Q              ♦ J          
-♣ —              ♣ —          
-
-                  ♥ x         ← East-fenyegetés
-                  ♦ x         
-                  ♣ A         ← squeeze card
+              ♠ J              ← fenyegetés Nyugat ellen
+              ♦ A 3            ← közös fenyegetés (♦3) a belépővel (♦A)
+♠ K                       ♥ K
+♦ Q 5                     ♦ K 4
+              ♣ A              ← squeeze card
+              ♥ J              ← fenyegetés Kelet ellen
+              ♦ 2
 ```
 
-- A ♣A-t játsszuk.
-- **Nyugat** kénytelen választani: ha ♠K-t dob, dummy ♠ ütés; ha ♦Q-t dob, dummy ♦ ütés ÉS ezzel keletet is „kibírja". Tegyük fel ♠K-t dobott (a saját ♠ fenyegetést védte).
-- **Kelet** közben látta a nyugati dobást. Nyugat már nem védi a ♦-t, így keletnek kell. Tehát keletnek ♦J-t kell tartania. → Eldobja a ♥K-t.
-- Felvevő ♥ ütését lehívja.
-
-Tipikus 13 ütésért: 12 már „be van zsebelve", a dummyben + felvevő kézben pontosan 1+1+1 lap az utolsó ütésre + fenyegetések.
+- A ♣A-t játsszuk. **Nyugat** dob először:
+  - ha a ♠K-t dobja, az asztal ♠J-je nyerő lett (az asztal a ♦3-at dobja): ♦2 az ♦A-hoz, ♠J;
+  - ha kárót dob, az asztal a már értéktelen ♠J-t dobja, és most **Kelet** szorul.
+- **Kelet** a ♥K-t és a ♦K4-et nem tarthatja meg egyszerre: ha a ♥K-t dobja, a ♥J nyer; ha kárót dob, a ♦A után (mindkét védő királya / dámája leesik) a ♦3 lesz nyerő.<sup>✎</sup>
 
 ## Criss-cross squeeze
 
 **Egyazon ellenfél, két fenyegetés, mindkét fenyegetés A-x-szel a felvevőnél vagy dummyban (azaz „blokkolt").** Mindkét oldalon szükség van [Vienna coup](#vienna-coup)-szerű előkészítésre, de **átlósan**: a kezünkben lévő ász a dummy fenyegetését szabadítja fel, és fordítva.
 
-```
-                  ♥ Ax
-                  ♦ x
-
-♥ K? (vagy ♦K?)  ← Az egyik védő mindkét stoppert tartja
-                  
-                  ♥ x
-                  ♦ Ax
-                  ♣ A     ← squeeze card
-```
+Tipikus kép: mindkét kézben van egy ász az egyik színben és egy fenyegetés (pl. dáma) a másikban, az egyik védő pedig mindkét királyt tartja. A squeeze card után a felvevő a védő dobásától függően hívja le a megfelelő ászt, és jut át a nyerővé vált dámához.<sup>✎</sup>
 
 A nehézség a kommunikáció: meg kell tartanunk az átmenetet *mindkét* oldalra ahhoz a kézhez, ahol épp a felszabadított fenyegetés van. Néha ez a squeeze card kezében lévő alacsony lapnyi átmenet.
 
@@ -1991,34 +1973,13 @@ A nehézség a kommunikáció: meg kell tartanunk az átmenetet *mindkét* oldal
 - A felvevő kéz vagy dummy aduja még el tud venni egy oldalszínű ütést (ruff fenyegetés).
 - Az ellenfél vagy az adut őrzi (nem dobja), vagy az oldalszín fenyegetést – egyszerre nem mehet.
 
-### Példa
+### Lényeg
 
-A felvevő szerződése 6♠. Az utolsó 4 ütés állása:
+A trump squeeze-ben az egyik fenyegetés **lopással** valósul meg: a védőnek egy színben annyi lapot (vagy olyan magas lapot) kell tartania, hogy azt a színt egy lopással ne lehessen magasra hozni, és közben egy másik színt is őriznie kell. Az utolsó aduk lehívásakor (ezek a squeeze card-ok) valamelyiket fel kell adnia: vagy a másik szín fenyegetése nyer, vagy egy lopással magasra hozzuk a színét.<sup>✎</sup>
 
-```
-                  ♠ —
-                  ♥ Q3
-                  ♦ —
-                  ♣ x
-
-♠ —                
-♥ KJx          ♥ xx
-♦ —             ♦ Qx
-                  
-                  ♠ J             ← utolsó adu
-                  ♥ A
-                  ♦ x
-                  ♣ —
-```
-
-A felvevő lehívja a ♥A-t (♥K eldobható csak Westnél, mert ezzel megmaradna a ♥Q a dummyban; ha West a ♥K-t tartja, akkor a ♥J kell hogy menjen → akkor a ♥Q üt). De ha West a ♥K-t megtartja, és ♦Q-t dob, akkor:
-
-- Felvevő ♥A → ♥3 → ♦x → utolsó ♠J: a ♥Q üt vagy a ♠J ruff-ot ad.
-- Squeeze: a védő kétfelé húzva nem tud sem ♥K-t, sem ♦Q-t megtartani, **mert az adu még ruff-fenyegetést jelent.**
+> 💡 Ezért a trump squeeze-hez a végállásban **kell még adunk** a lopáshoz, és át kell tudnunk jutni a magasra hozott laphoz.
 
 ## Strip squeeze
-
-> 🆕 Új technika, korábban nem volt a dokumentumban.
 
 A strip squeeze (más néven **squeeze-without-the-count**) az endplay és a squeeze hibridje. Akkor használjuk, amikor a count *nincs igazítva* (nem 1 ütés híján vagyunk), és nem tudunk count-rectification-t csinálni (pl. az ellenfél már mindenét lehívta volna), de a védő egyik tartózkodó lapja olyan, hogy ha eldobjuk neki, akkor neki kell beadnia magát egy endplay-jel.
 
@@ -2033,31 +1994,23 @@ Ha eldob 1-et → simán üt a fenyegetés. Ha megtart 1-et → endplay-be hajtj
 
 ### Példa
 
-Szerződés: 6NT. Az utolsó 4 ütés:
+Szan szerződés, 4 lap van hátra, Dél hív, és 3 ütés kell (biztos ütés: ♥A, ♠A). A pikk-impassz nem megy: a ♠K Nyugatnál ül, a ♠AQ *után*.
 
 ```
-                  ♠ AQ
-                  ♥ —
-                  ♦ —
-                  ♣ x
-
-♠ Kx           ♠ J?
-♥ —             ♥ —
-♦ —             ♦ —
-♣ Kx           ♣ Jx
-
-                  ♠ x
-                  ♥ A
-                  ♦ —
-                  ♣ A
+              ♠ 3 2
+              ♣ 4 3            ← asztal
+♠ K 5                     ♦ 9 8 7 6
+♣ A K
+              ♥ A              ← squeeze card
+              ♠ A Q
+              ♣ 2              ← beadó lap
 ```
 
-Mi 11 ütést szereztünk, és a 12. kell. A ♥A-t játsszuk **squeeze card**-ként. Most:
+A ♥A-ra Nyugat dob:<sup>✎</sup>
 
-- **Nyugatnak** tartania kell mind ♠K-t (a ♠AQ-val nézve), mind ♣K-t (a kezünkben lévő ♣A miatt).
-- Ha eldobja a ♣K-t → a kezében lévő ♣A üt, és a 13. ütésért ♠ ász vagy ♠Q (50%-os finesz nyugat felé). Tippeljük szerencsésen.
-- Ha eldobja a ♠K-t → ♠A → ♠Q a végén üt, viszont nincs is finesz.
-- **Strip squeeze trükk:** ha mind ♠K-t, mind ♣K-t megtartja, akkor most a ♣A-t lehívva endplay-be hajtjuk: nyugatnak ♣K-val be kell ütnie, és aztán ♠K-ba kell kárózni → ♠A üti! Vagyis **3 forgatókönyv mindegyike vesztes** a nyugatnak — ezért „strip" + „squeeze".
+- Ha **pikket** dob (♠5), a ♠K egyedül maradt: a ♠A leejti, a ♠Q is nyer.
+- Ha **treffet** dob (♣K), a ♣2-vel beadjuk: Nyugat a ♣A-val üt, és pikket kell hívnia a ♠AQ-ba.
+- Mindkét esetben 3 ütés. Ha a ♥A előtt adnánk be, Nyugat lehívná mindkét treffet, és Délnek egy nyerőjét kellene eldobnia — ezért kell előbb a squeeze card: az „lecsupaszítja" (strip) Nyugat kijátszható lapjait.
 
 > 💡 A strip squeeze rendkívül elegáns, mert nem kell elkölteni az „1 trick short" pozíciót — viszont az ellenfél tartózkodó kártyáit pontosan kell ismernünk.
 
@@ -2071,23 +2024,29 @@ Praktikusan: az első squeeze card lejátszása után a védő szorult helyzetbe
 
 **Egy védő egyszerre kénytelen védeni egy fenyegetést ÉS megtartani egy „őr" lapot** (general-purpose guard), ami a partnerét óvja egy finesztől. Mindkettő nem fér el a kezében — squeeze!
 
-### Példa
+### Lényeg
 
-A felvevőnek szüksége van egy ♥ K-impasszra, de csak akkor merné megjátszani, ha biztosan tudná, hogy a ♥K nyugatnál van. Egy másik színben (♣) viszont fenyegetést képes építeni nyugatra. Ha nyugat dobja a ♣ stopperét → ♣ ütésünk lesz. Ha tartja → nem mer ♥K-t tartani „őrként" — és ♠ vagy ♦ finesz révén bukik.
+Nyugatnak egyszerre kell őriznie egy fenyegetést (pl. a treffben) és egy kis „őr" lapot egy másik színben, amely nélkül **Kelet** királya impasszba kerülne. A squeeze card-ra valamelyiket el kell dobnia: ha a treff-őrt dobja, a treff fenyegetés nyer; ha az őr lapot, a felvevő sikeresen impasszolja Kelet királyát.<sup>✎</sup>
 
 ## Trump coup
 
-**A felvevőnek elfogyott az aduja, de az ellenfélnél még van magas adu.** A trump coup célja: az utolsó ütések olyan állásban érjék az ellenfelet, hogy az adu-ütését „át kelljen lépnie" oldalszínű lehívásra (mert ha be is üt, a felvevő alól lép).
+**A felvevőnek adu-villája van (pl. ♠AQ) a védő ♠K-ja mögött, de az asztalon nincs adu, amivel impasszolhatna.** A trump coup lényege: a felvevő a saját aduit lopásokkal lerövidíti, hogy a végén pontosan a villája maradjon, és az asztalról hív — a védőnek a felvevő *előtt* kell adut tennie.<sup>✎</sup>
 
 **Tipikus elemek:**
 
-- **Adusor egyenlőtlenné tétele:** a felvevőnek pontosan annyi adut kell hagynia magán + dummyban, ahány az ellenfélnek.
-- **Megfelelő mennyiségű ruff előtt:** szándékosan ruff-olunk az adu-rövidülés érdekében (azaz „fogyatjuk" magunkat le).
-- **Pozícionálás:** az ellenfelet úgy érje az utolsó adu-vezetés, hogy a felvevő mögötte üljön (második kéz a végén).
+- **Adurövidítés:** a felvevő kezében pontosan annyi adu maradjon, ahány a mögötte ülő védőnél — ehhez szándékosan lopunk a hosszú kézben.
+- **Belépők:** az utolsó ütések előtt az asztalon kell lennünk.
+- **Pozíció:** a védő az asztal után, de a felvevő előtt üljön (itt Kelet).
 
-### Klasszikus példa
+### Klasszikus példa (adu: pikk, 2 lap van hátra)
 
-Az ellenfélnél (jobboldali védő) ♠J9 marad, a felvevőnél ♠KQ. Ha simán ♠K-t vagy ♠Q-t játszunk, a védő ♠J-t alá teszi, és a ♠9 az utolsó adu — büntetlenül vihet ütést. Trump coup: a felvevő úgy alakítja a kezét, hogy az utolsó 2 ütésben *csak adu marad mindkét kézben*, és a védőnek elsőként KELL adut húzni → a ♠J alulról jön, és ♠K + ♠Q végigviszi.
+```
+              ♥ 4 3            ← asztal hív (nincs adu)
+♦ 8 7                     ♠ K 9
+              ♠ A Q            ← felvevő
+```
+
+Ha Délről kellene pikket hívni, Kelet ♠K-ja ütést kapna. Az asztalról kőrt hívunk: ha Kelet a ♠9-cel lop, a ♠Q-val felülütünk, és a ♠A is nyer; ha a ♠K-val, az ♠A üti, és a ♠Q nyer. Mindkét ütés a miénk.
 
 ## Coup en passant
 
@@ -2105,28 +2064,24 @@ Klasszikusan a [trump coup](#trump-coup) egy enyhébb változata. „Passzban" =
 
 ### Példa loser-on-loser
 
-Szerződés 4♠. Felvevő kezében ♣KQx, dummyban ♣Axx. A védő ♣A-val indul (rossz hír!), majd ♣2-vel folytat. A felvevő nyilvánvalóan elveszítette a ♣A-t. Helyette **dummyban beüt** ♣K-val, és a kezében nem tesz be egy harmadik treffet: helyette egy ♥-kiadót dob el!
-
-Most a felvevő látja: később, ha kiad egy kőrt, az endplay-be hajthatja a védőt, mert ♣Q csak addig fenyegetés, amíg lapot tud rajta levenni — és az áthelyezett ♥ kiadó már nem ott van, ahol baj lenne belőle.
+Szerződés 4♠. Nyugat lehívja a ♥A-t és a ♥K-t, majd harmadik kőrt hív. Az asztalnak már nincs kőrje; ha kis aduval lopnánk, Kelet felülüthetne. Helyette **az asztalról egy treff-kiadót dobunk**: a harmadik kőrütést úgyis elvesztettük volna, a treff-kiadó pedig elment vele — egy vesztőt cseréltünk egy vesztőre, és nem adtunk felülütést.<sup>✎</sup>
 
 ## Dummy reversal
 
-Az alap-stratégia szerint a HOSSZABB adu-kéz húzza az adut. A **dummy reversal** ellentétes: a hosszú adu-kéznél RUFF-olunk, és a rövid adu-kézzel lapátoljuk az aduslagot:
+Az alap-stratégia szerint a rövid adu-kézben lopunk (az a többletütés), és a hosszú adu-kézzel húzzuk ki az adut. A **dummy reversal** fordított: **a hosszú adu-kézben lopunk** többször, és a rövid adu-kéz (jellemzően az asztal) erős aduival húzzuk ki az ellenfél aduit.<sup>✎</sup>
 
-- Akkor érdemes, ha a hosszú kézben kevés a melléküt, és a rövid kéznél hosszú szín lehívható.
-- A ruff-ok megnövelik az ütésszámot 1-2-vel a természetes „adu-húz, oldal lehív" képest.
-- **Tipikus felállás:** 5-3 vagy 6-3-as adu, dummyban a hosszabb, és a felvevőnél hosszú oldalszín.
+- Akkor érdemes, ha a rövid adu-kézben jók az aduk (pl. KQJ), és a hosszú adu-kéz rövid egy mellékszínben, amiből a másik kézben sok van.
+- A többletütés abból jön, hogy a hosszú kéz aduit külön-külön lopásra használjuk.
 
-### Példa
+### Példa (csak a lényeges színek)
 
 ```
-              Dummy: ♠ AQJxx ♥ Axx ♦ xx ♣ xxx     ← hosszú adu
-              Felvevő: ♠ Kx ♥ Kxx ♦ AKQJxx ♣ Ax   ← rövid adu, hosszú káró
+              Asztal:   ♠ K Q J        ♥ A 6 5 4
+              Felvevő:  ♠ A 10 9 8 7   ♥ 2
 ```
 
-Szerződés 6♠. Klasszikus: ♠AKQJxx után 5 pikk + ♦AKQJ + ♥A + 2 belevágás = problematikus.
-
-**Dummy reversal:** A felvevő úgy döntsön, hogy a *kezében* a rövid pikkkel adutartást ad, és **a dummy hosszú pikkjeivel ruff-olja** a kezében lévő 3 kőrt + 1 treffet. Így a dummy aduja „kéznél" elfogy, viszont a kezében marad az aduszín – és a 6 lapos káró lefuthat 6 ütésért. Eredmény: 6+5+1 = 12 ütés. ✅
+- **Normál játék:** a felvevő öt aduja 5 aduütés.
+- **Dummy reversal:** ♥A, majd az asztal három kis kőrjét a felvevő lopja (3 lopás a hosszú kézben), aztán az asztal ♠K, ♠Q, ♠J-je kihúzza az ellenfél aduit (3-2 elosztásnál) = **6 aduütés** 5 helyett. Ehhez az asztalra többször kell belépni (pl. mellékszín-ászokkal), és a kőröket az ellenfeleknek követniük kell.
 
 ## Avoidance play
 
@@ -2134,7 +2089,7 @@ Az **„okos"** módja, hogy MINDIG ugyanazt a (veszélyes) ellenfelet tartsuk �
 
 - Fineszelési irányokat választunk meg úgy, hogy a veszélyes ellenfél ne kerüljön be.
 - Néha: szándékosan kiengedünk egy ütést a NEM veszélyes ellenfélnek, hogy a veszélyeshez ne kerüljön rá.
-- **Példa:** ♣ AQx vs xx hosszú szín, a balszélen lévő ellenfél a veszélyes – fineszelést NEM játsszuk meg, hanem ász-kis felé játszunk és a kis lapot bedobjuk.
+- Az impasszt úgy irányítjuk, hogy ha nem sikerül, a **nem veszélyes** ellenfél kerüljön ütésre.
 
 ### Tipikus avoidance helyzet
 
@@ -2142,22 +2097,19 @@ A felvevő 3NT-ben, Nyugat indult ♥5-vel (negyedikkel), a felvevőnek ♥Axx v
 
 Most a felvevő tudja: **nyugat a veszélyes**, mert még 2 magas kőrje van. Bármilyen finesz, ami nyugatot beengedi, halálos. Ezért:
 
-- Ha ♦ KQJxx van a kezében és ♦ Axx a dummyban, a ♦ A-t (dummy) lehívja először (avoidance), és csak utána játszik kicsit. Ha a ♦ K nyugatnál van, ő üt — viszont a kőrt már nem tudja lehívni, mert nincs belépő.
+- Ha az asztalon ♦ A J 10 x x, a kezében ♦ x x van (hiányzik a ♦K és a ♦Q), a kezéből hív az asztal felé, és impasszol (a ♦10-zel, majd a ♦J-vel). Ha az impassz nem sikerül, **Kelet** üt — akinek a hold-up miatt már nincs kőrje. Nyugat sosem kerül ütésre.<sup>✎</sup>
 
 ## Safety play
 
 **A maximális ütésszám helyett a SZERZŐDÉS biztosítása.** Lemondunk az „extra" ütésről egy rosszabb állásban a játékvitel garantálásáért:
 
-### Példa: AKxxx vs xxx (4 ütésért)
+### Példa: AKxxx az asztalon, belépő nélkül (4 ütésért)
 
-Ha 4 ütésből biztosan kell, a **kis lap mindkét kézből** (és kis-felé játszás) **5 helyett 4-et garantál** (akkor is, ha JTxx van velünk szemben).
+Az asztalon ♣ A K x x x, a kézben ♣ x x x, és az asztalnak nincs más belépője.
 
-- A „mohó" játék: ♠A, majd ♠K, majd folytatás. Ha a szín 4-1 áll meg, csak 4 ütést kapunk; 3-2 esetén 5-öt.
-- Safety: ♠ Az első kör kis-kis (mindkét kézből), a másik beüt ♠Q-val vagy ♠J-vel. Ezután ♠A és ♠K kihúzza a maradékot, és garantáltan 4 ütésünk lesz a szín bármilyen 4-1 vagy 3-2 állásánál.
-
-### Példa: AQTx vs xxx (3 ütésért)
-
-Ha 3 ütés kell, a kétszeres fineszt elkerülve **az ásszal indulunk, majd kicsi-felé játszunk a Q felé**. Ha a király bal felől jön, az nem kell — már megvan a 3 (A + Q + T = 3 valószínűleg). Sokkal biztosabb, mint a tiszta kétszeres fineszre menni.
+- **A „mohó" játék:** ♣A, ♣K, majd a harmadik kör. 3-2 elosztásnál a harmadik kört elveszítjük, és ha a védő utána nem hív treffet, a két magas treff az asztalon ragad — csak 2 ütés.
+- **Biztonsági játék:** az első kört **mindkét kézből kicsivel elengedjük**. Később a kézből kicsit hívunk az asztalhoz: ♣A, ♣K, és a két maradék treff is nyer — 3-2 elosztásnál 4 ütés, belépő nélkül is.<sup>✎</sup>
+- 4-1 elosztás ellen egyik játékmód sem ad 4 ütést; a biztonsági játék a **belépő** hiányát hidalja át.
 
 > 💡 **Általános elv:** Minden lehetséges színeloszlást vegyünk számba, és válasszuk azt a sorrendet, ami a LEGROSSZABB esetben is teljesít.
 
@@ -2165,10 +2117,10 @@ Ha 3 ütés kell, a kétszeres fineszt elkerülve **az ásszal indulunk, majd ki
 
 NT-játékban a stopperünket szándékosan visszatartjuk, hogy az ellenfél kommunikációját megszakítsuk.
 
-**Klasszikus „Rule of 7":** Ha az ellenfeleknek (saját + dummy színemen kívül) X lap van egy színből, akkor (X − 7) körig húzzuk a hold-up-ot. Pl. 5 lapos kőrindítás esetén (5-2 nálunk + 11 az ellenfélnél) → 4 körig húzunk, vagy a természetes 2-szeres hold-up.
+**„Rule of 7":** 7 mínusz a két kezünkben lévő lapok száma az indított színben = ennyiszer engedünk át (hold-up). Pl. Axx a kézben + xx az asztalon = 5 lap → 7 − 5 = **2**: kétszer engedünk, a harmadik körben ütünk.<sup>✎</sup>
 
-- Ha az ellenfél 5 lapos színt vezet, és nálunk Axx van: kétszer engedünk át (tartjuk az ász-t), majd a 3. ütésen vesszük be – a partner addigra már nem tud belépőt mutatni.
-- **Veszély:** ha a fineszelési ellenfél a hold-up alatt belépőt nyer, akkor mégis átmehet → az [avoidance play](#avoidance-play)-jel kombinálva érdemes.
+- Ha az ellenfél 5 lapos színt indít, és nálunk Axx + xx van: kétszer engedünk át, majd a 3. körben ütünk — a másik védőnek addigra elfogy ebből a színből, így ha később ő kerül ütésre, nem tudja visszahívni.
+- **Veszély:** ha a hosszú színű védő később ütésre kerül, lehívja a színét → az [avoidance play](#avoidance-play)-jel kombinálva érdemes.
 
 ## Communication play (átmenetek)
 

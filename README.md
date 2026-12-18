@@ -1,6 +1,6 @@
 # **BRIDGE SZABÁLYOK**
 
-*(SAYC nyomán)*
+*(2/1 Game Forcing, SAYC-alapokon)*
 **Szerzők:** Jánoki Imre és Uhrin Ákos
 **Verzió:** r3.1
 **Eredeti:** 2023.07.03. (r1.0)
@@ -49,7 +49,6 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [Általános irányelvek](#általános-irányelvek)
     - [Induló licitek – részletes táblázat](#induló-licitek--részletes-táblázat)
     - [The Rule of 20](#the-rule-of-20)
-    - [The Rule of 44](#the-rule-of-44)
     - [Az induló viszontválasza (miután a partner válaszolt – nem passzal)](#az-induló-viszontválasza-miután-a-partner-válaszolt--nem-passzal)
   - [A Segítő szabályai (miután az Induló megnyitotta a licitet)](#a-segítő-szabályai-miután-az-induló-megnyitotta-a-licitet)
     - [Semi-forcing 1NT (1M – 1NT)](#semi-forcing-1nt-1m--1nt)
@@ -106,7 +105,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [Two-suited Double](#two-suited-double)
     - [Negatív kontra (overcaller partnereként)](#negatív-kontra-overcaller-partnereként)
     - [Rekontra (erős)](#rekontra-erős)
-    - [Gyenge 2-re adott takeout double után – Lebensohl relay](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay)
+    - [A saját gyenge 2-esünket kontrázzák](#gyenge-2-re-adott-takeout-double-után--lebensohl-relay)
     - [Michael's Cue bid + Unusual 2NT vs. Védekezés (Unusual vs Unusual)](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual)
     - [Védekezés 1NT indulás ellen – Cappelletti](#védekezés-1nt-indulás-ellen--cappelletti)
   - [Egyebek – egyéb konvenciók](#egyebek--egyéb-konvenciók)
@@ -121,7 +120,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [Splinter bids](#splinter-bids)
     - [Fourth suit forcing (Negyedik szín forcing)](#fourth-suit-forcing-negyedik-szín-forcing)
   - [Pontozás](#pontozás)
-    - [Sebezhetőség (vulnerability) – licitkezdő szerint](#sebezhetőség-vulnerability--licitkezdő-szerint)
+    - [Sebezhetőség (vulnerability) – Chicago és táblaszám szerint](#sebezhetőség-vulnerability--licitkezdő-szerint)
     - [Ütésenkénti pontok](#ütésenkénti-pontok)
     - [Bónuszok teljesítésért (mans / bell)](#bónuszok-teljesítésért-mans--bell)
     - [Bukás ütésenként](#bukás-ütésenként)
@@ -289,9 +288,9 @@ A két kéz együttes pontja és aduszámának függvényében:
 | :---- | :---- | :---- |
 | Színjáték (1, 2 vagy 3) | 18–23 pont | min. 8 adu (lehet 7, ha nincs fit) |
 | Szan (1NT vagy 2NT) | 20–23 pont | lehetőleg nincs 8 a nemes színekből |
-| Nemes gém (4♥, 4♠) | 24+ pont | min. 8 adu |
-| Nem nemes gém (5♣, 5♦) | 26+ pont | min. 8 adu |
-| Szan gém (3NT) | 24+ pont | lehetőleg nincs 8 egy színből sem |
+| Nemes gém (4♥, 4♠) | 25+ pont (24 jó lappal)<sup>✎</sup> | min. 8 adu |
+| Nem nemes gém (5♣, 5♦) | 28+ pont<sup>✎</sup> | min. 8 adu |
+| Szan gém (3NT) | 25+ pont (24 jó lappal)<sup>✎</sup> | lehetőleg nincs 8 egy színből sem |
 | Kis slem (6 bármiből) | 32–33+ pont (NT: 33+) | min. 4 az 5 kulcslapból* |
 | Nagy slem (7 bármiből) | 35–37+ pont (NT: 37+) | mind 4 ász + adu király + más király/hosszú szín |
 
@@ -355,15 +354,6 @@ Mindig hívj 1-es színt, ha legalább 12 pontod van. Nyithatsz kevesebb pontbó
 
 > ⚠️ A Rule of 20 csak az 1-szintű színes nyitásokat indokolja, gyenge 2-est, gyenge 3-ast, 1NT-t NEM!
 
-### The Rule of 44
-
-Stop 2♣-vel akkor is lehet indulni, ha a [19 HCP-s küszöb](#erős-2-treff-indulás) nincs meg,<sup>✎</sup> de van:
-
-- legalább **4 biztos ütés** (pl. 2 ász + 2 király egy színből), **ÉS**
-- maximum **4 kiadó** ([LTC](#lapérték-finomítás--ltc-és-zar-points) ≤ 4).
-
-Javasolt minimum: 18 HCP. Eszközként szolgál, hogy az „elosztásos, de nem klasszikusan 21 HCP-s erős kéz" se vesszen el.
-
 ### Az induló viszontválasza (miután a partner válaszolt – nem passzal)
 
 | Licit | Jelentés |
@@ -403,7 +393,7 @@ Ezek a válaszok érvényesek tiszta licitsorozatban (Induló licitált, ellenf�
 
 | Licit | Jelentés |
 | :---- | :---- |
-| 1. szinten új szín (1♣ → 1♥) | 4+ lap a színből és 6–16 pont. |
+| 1. szinten új szín (1♣ → 1♥) | 4+ lap a színből és 6–16 pont, forcing (17+ ponttal: jump shift).<sup>✎</sup> |
 | 2. szinten új szín, ugrás nélkül (1♥ → 2♦) | 4+ lap a színből (1♠ → 2♥: 5+ kőr) és 13+ pont, **game forcing**.<sup>✎</sup> *(Lásd: [2/1 Game Forcing](#21-game-forcing-és-reverse-bidding).)* |
 | Ugrás új színben / Jump-shift (1♦ → 2♥) | Nagyon erős: 17+ pont és 4+ lap a színből. |
 | Induló nemes színének emelése 2-es szinten (1♥ → 2♥) | 3+ lap a színből (nem 4!) és 6–9 pont. |
@@ -884,6 +874,7 @@ Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a
 
 - **22+ HCP**, balanced eloszlás (5-3-3-2 vagy lazább) — bár balanced kéznél 22–24 HCP-vel inkább 2♣ → 2NT a tisztább út, mint közvetlen 2NT (ami csak 20–21), VAGY
 - **19+ HCP** + erős eloszlás (5+ lapos szín és/vagy 4-5 színhossz) + **9+ playing tricks** („1 ütés hiányzik a gémhez").
+- **Határeset:** 18 HCP-vel is 2♣, ha megvan a 9 biztos ütés ([LTC](#lapérték-finomítás--ltc-és-zar-points) ≤ 4).<sup>✎</sup>
 - A 2♦/2♥ válasz kivételével minden licit természetes és game forcing.
 
 > 💡 **Mit jelent „1 ütés hiányzik a gémhez"?** Egy 4-major gémhez 10 ütés kell. Ha a saját kezedben (a partner segítsége nélkül!) látsz **9 biztos vagy szinte biztos ütést**, akkor a partnertől már csak **1 ütés** kell — ezt a kezet pedig veszélyes 1-es szinten megnyitni, mert a partner *passzolhatja* a sima 1-es nyitást. A 2♣ erős nyitás **kötelező válaszra szólít fel**, így biztosan nem maradsz 1-es szinten.
@@ -1321,36 +1312,21 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
 - **SOS XX** (alacsony szinten — 1NT-n vagy 2-es szinten — büntető kontra után) = **menekülés** (gyenge, válassz színt!).<sup>✎</sup>
 - **Gémszinten** (pl. 4♠ – X – passz – passz – XX) a rekontra magabiztos: „teljesítjük".<sup>✎</sup>
 
-### Gyenge 2-re adott takeout double után – Lebensohl relay
+<a id="gyenge-2-re-adott-takeout-double-után--lebensohl-relay"></a>
+### A saját gyenge 2-esünket kontrázzák
 
-**Helyzet:** Én 2♥ (saját gyenge 2-es nyitás) – (X takeout) – ?
+**Helyzet:** Partner 2♥ (gyenge 2-es nyitás) – (X takeout) – Én ?
+
+**Alapelv:** minden ugyanúgy, mint [közbeszólás nélkül](#a-válaszok-közbeszólás-nélkül), egy kiegészítéssel: a rekontra büntető szándékú.<sup>✎</sup>
 
 | Válaszadó (partner) licitje | Erő | Forcing? | Jelentés |
 |---|---|---|---|
-| **Passz** | 0–5 | NF | Nincs jó licit, partner kicsi |
-| **2♠** | 0–7 | NF | 5+ pikk, lezáró |
-| **2NT** | 0–7 **vagy** 10+ | F-1 körig | **Lebensohl relay**: → 3♣ → ? |
-| **3♣ / 3♦** (közvetlen) | 8–11 | F | Természetes, konstruktív |
-| **3♥** (sima emelés) | 6–9 | NF | 3+ kőr fit, defenzív vagy konstruktív |
-| **3♠** (ugró) | 10+ | F (GF) | 6+ pikk + kőr-fit (komplex jelentés) |
-| **4♥** | gyenge | NF | Preemptív lezárás |
-| **XX (rekontra)** | 10+ | F | Penalty-irány, nincs fit |
-| **3NT** | 10+, balansz | – | Stoppert ígér, lezárás |
-
-**A 2NT Lebensohl folytatása (kötelező 3♣):**
-
-```
-2♥ – (X) – 2NT – (Passz/3♣) – 3♣ kötelező – (Passz) – ?
-                                              ↓
-                       Most a VÁLASZADÓ folytatja:
-                       ├─ Passz: gyenge, sign-off 3♣-ban
-                       ├─ 3♦/3♠: 6+ lap, sign-off
-                       ├─ 3♥ (cue): GF, fit-érdeklődés
-                       ├─ 3NT: 10+, balansz, stopperrel
-                       └─ 4♥: 4+ kőr fit, slam-irány
-```
-
-> 💡 **Magyarázat:** a saját gyenge 2-esünk ellen X esetén a partner gyakran *vakon* játszik. A 2NT relay megoldása lehetővé teszi, hogy a partner gyenge ÉS erős kézzel is jelezzen, anélkül hogy közvetlenül 3-as szintre menne.
+| **Passz** | – | NF | Nincs fit, nincs jó licit |
+| **3♥** (sima emelés) | 0–14 | NF | 3+ kőr, preempt, nem invitáló (kontra után gyengébb kézzel is érdemes emelni) |
+| **4♥** | 0–5 **vagy** erős | NF | 4+ kőr, preempt — vagy erős kézzel lezáró gém |
+| **Új szín** (2♠, 3♣, 3♦) | 10–14 | F1 | 5+ lap, nincs fit |
+| **2NT** ([Ogust](#ogust--válaszok-az-induló-kérdésére-2--2nt--)) | 15+ | F | A nyitó ugyanúgy válaszol, mint közbeszólás nélkül |
+| **XX (rekontra)** | 10+ | F1 | Büntető szándék, nincs fit: a menekülő ellenfelet kontrázni akarjuk |
 
 ### Michael's Cue bid + Unusual 2NT vs. Védekezés (Unusual vs Unusual)
 
@@ -1385,7 +1361,6 @@ A Cappelletti (1NT nyitás elleni közbeszólás) válaszai és a megfelelő ver
 
 Lásd:
 - [The Rule of 20](#the-rule-of-20)
-- [The Rule of 44](#the-rule-of-44)
 - [LTC és Zar Points](#lapérték-finomítás--ltc-és-zar-points)
 - [Gyakori licitálási hibák](#gyakori-licitálási-hibák--anti-pattern-szekció)
 
@@ -1459,14 +1434,30 @@ Cél: ne kelljen a negyedik szín ismerete nélkül 3NT-t játszani – mondj va
 
 ## Pontozás
 
-### Sebezhetőség (vulnerability) – licitkezdő szerint
+<a id="sebezhetőség-vulnerability--licitkezdő-szerint"></a>
+### Sebezhetőség (vulnerability)
 
-| Licitkezdő | Sebezhetőség |
-| :---- | :---- |
-| North (N) | mindenki mans |
-| East (E) | N/S mans, W/E bell |
-| South (S) | N/S bell, W/E mans |
-| West (W) | mindenki bell |
+**Chicago (baráti asztalnál, 4 leosztásos kör):**<sup>✎</sup> a sebezhetőség a leosztás körön belüli sorszámától függ.
+
+| Leosztás a körben | Osztó (ha Észak kezd) | Sebezhetőség |
+| :---- | :---- | :---- |
+| 1. | North (N) | mindenki mans |
+| 2. | East (E) | az osztó párja (E/W) bell, N/S mans |
+| 3. | South (S) | az osztó párja (N/S) bell, E/W mans |
+| 4. | West (W) | mindenki bell |
+
+**Versenyen és online (BBO, Into Bridge): a tábla sorszáma szerint, 16-os ciklusban.**<sup>✎</sup> Az online felület mindig kiírja; a 17. tábla ugyanaz, mint az 1., és így tovább.
+
+| Tábla | Osztó | Sebezhetőség | | Tábla | Osztó | Sebezhetőség |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 1 | N | senki | | 9 | N | E/W |
+| 2 | E | N/S | | 10 | E | mindenki |
+| 3 | S | E/W | | 11 | S | senki |
+| 4 | W | mindenki | | 12 | W | N/S |
+| 5 | N | N/S | | 13 | N | mindenki |
+| 6 | E | E/W | | 14 | E | senki |
+| 7 | S | mindenki | | 15 | S | N/S |
+| 8 | W | senki | | 16 | W | E/W |
 
 ### Ütésenkénti pontok
 
@@ -2197,7 +2188,6 @@ Az alábbi témák további elmélyítése javasolt; a hivatkozott források min
 
 ### Még kidolgozandó témák a következő iterációhoz
 
-- Forcing 1NT (mint a Semi-forcing alternatívája) — döntés a csapatban
 - Minorwood (a Kickback alternatívája alsóknál) — döntés a csapatban
 - Részletes „2♣ → 2♦ → ?" nyitói viszontválasz táblázat (most csak placeholder)
 - Részletes „2♣ → 2♥ → ?" dupla negatív utáni folytatás (most csak placeholder)

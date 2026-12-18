@@ -62,7 +62,7 @@ Struktúrális változás a Google Docsban, ami alapjául szolgált a jelen mark
     - [B) Első válasz – ha az ellenfél KÖZBESZÓLT](#b-első-válasz--ha-az-ellenfél-közbeszólt)
       - [Az ellenfél kontrázott — ez **is** közbeszólás](#ellenfél-kontrázott--ez-is-közbeszólás)
       - [Negatív kontra – a Standard SAYC (B konvenció)](#negatív-kontra--a-standard-sayc-b-konvenció)
-      - [Kevert emelés (Mixed Raise)](#kevert-emelés-mixed-raise)
+      - [Emelés színes közbeszólás után (cuebid-emelés)](#kevert-emelés-mixed-raise)
       - [Jordan 2NT (4+ fit + 10+ HCP take-out double után)](#jordan-2nt-4-fit--10-hcp-take-out-double-után)
   - [Válaszok az 1NT vagy 2NT indulásra](#válaszok-az-1nt-vagy-2nt-indulásra)
     - [A) Segítő válaszai 1NT indulásra (közbeszólás nélkül)](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül)
@@ -239,7 +239,7 @@ A HCP + elosztási pont rendszer mellett két modern, finomabb értékelési mó
 Színenként megszámoljuk, hány **biztos vesztő ütés** van a kezünkben:
 
 - Hosszúság szerint: max. **3 vesztő** egy 3+ lapos színben, max. **2 vesztő** 2 lapos színben, max. **1 vesztő** szingliben, **0 vesztő** voidban.
-- Az A, K, Q minden hiányzó kártyára *–1 vesztő* (max. a szín hosszáig). Példa: 3 lapos színben Axx = 2 vesztő (a K és Q kiadó); AKx = 1 vesztő; AKQ = 0 vesztő.
+- Egy színben annyi vesztő van, ahány **hiányzik** az A, K, Q közül (de legfeljebb a szín hossza): minden **meglévő** A, K, Q *–1 vesztő*. Példa: 3 lapos színben Axx = 2 vesztő (a K és Q hiányzik); AKx = 1 vesztő; AKQ = 0 vesztő; Kx = 1 vesztő; xx = 2 vesztő.<sup>✎</sup>
 
 **Klasszikus LTC szabály (fit megtalálva):**
 
@@ -247,7 +247,7 @@ Színenként megszámoljuk, hány **biztos vesztő ütés** van a kezünkben:
 | :---- | :---- |
 | 14 | 4-es szint / game |
 | 12 | Kis slem (6-os szint) |
-| 10 | Nagy slem (7-es szint) |
+| 11 | Nagy slem (7-es szint)<sup>✎</sup> |
 
 > 💡 Az LTC kiváló kiegészítője a HCP-nek, mert érzékeny az **eloszlásra**. Egy 12 HCP-s, 1-5-4-3-as nyitókéz erősebb (8 vesztő), mint egy 13 HCP-s 4-3-3-3-as (9 vesztő).
 
@@ -256,13 +256,13 @@ Színenként megszámoljuk, hány **biztos vesztő ütés** van a kezünkben:
 Egy átfogóbb értékelési mechanizmus, ami egyetlen számba sűríti a HCP-t, az elosztást és a kontrollokat:
 
 ```
-Zar Pontok = HCP
-           + Kontroll pontok (Ász=6, K=4, Q=2, J=1 — figyelem, NEM a klasszikus 4-3-2-1!)
+Zar Pontok = Lapérték (Ász=6, K=4, Q=2, J=1 — ez már a HCP és a kontrollok
+                        együtt: 4-3-2-1 + kontroll A=2, K=1; külön HCP-t NEM adunk hozzá!)
            + Két leghosszabb szín hossza (összeadva)
            + (Leghosszabb szín − legrövidebb szín) különbsége
 ```
 
-**Tipikus küszöbök:** Az 1-szintű nyitáshoz **26 Zar pont** kell. Game-hez kb. 52, kis slemhez 62, nagy slemhez 67. Erősen segít „határeseti" lapoknál (pl. „11 HCP, 6-3-3-1 — kell-e nyitni?").
+**Tipikus küszöbök:**<sup>✎</sup> Az 1-szintű nyitáshoz **26 Zar pont** kell. Game-hez kb. 52, kis slemhez 62, nagy slemhez 67. Erősen segít „határeseti" lapoknál (pl. „11 HCP, 6-3-3-1 — kell-e nyitni?").
 
 ### Színek rangsora
 
@@ -303,7 +303,7 @@ A két kéz együttes pontja és aduszámának függvényében:
 
 ## Az Induló szabályai (az első, aki nem passzol)
 
-> 💡 Indulóként, ha 16 pontnál kevesebbed van, ne emelj második szintre, kivéve ha:
+> 💡 Indulóként 12–16 ponttal ne emeld a licitet a második szintre,<sup>✎</sup> kivéve ha:
 > - A partner színét emeled (1♦ → 1♠ → 2♠).
 > - A saját extrahosszú (6+) színedet ismétled magasabb szinten.
 > - Második, alacsonyabb rangú színt mutatsz be (4+ lappal): 1♦ → 1♠ → 2♣.
@@ -328,14 +328,14 @@ Mindig hívj 1-es színt, ha legalább 12 pontod van. Nyithatsz kevesebb pontbó
 | 1♣ vagy 1♦ | 12–20 pont és minimum 3 lap a színben. A hosszabbal nyiss, ha azonosak, lásd fent. |
 | 1♥ vagy 1♠ | 12–20 pont és minimum 5 lap a színben. A hosszabbal nyiss; azonos hossznál pikkel (kizárva az ellenfelet). |
 | 1NT | Pontosan 15–17 pont és egyenletes eloszlás (min. 2 lap minden színből). Eloszlások: 4-3-3-3, 4-4-3-2, 5-3-3-2. |
-| 1 valami → valami → 1NT (újrahívás) | 11–14 HCP. |
+| 1 valami → valami → 1NT (újrahívás) | 12–14 HCP.<sup>✎</sup> |
 | 1 valami → valami → 2NT (ugrás) | 18–19 HCP, balanced. |
 | Stop 2NT | 20–21 HCP, balanced. [Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) + [transfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) érvényben. |
 | Stop 2♣ (!) | **22+ HCP balanced**, *vagy* **19+ HCP + 9+ playing trick** (eloszlásos kéz, „1 ütés hiányzik a gémhez"). A partnernek kötelező válaszolnia! Lásd: [Erős két treff indulás](#erős-2-treff-indulás). |
-| Stop 2♣ → válasz → 2NT | 22–23 HCP, balanced. Stayman + transfer érvényben. |
-| Stop 3NT | Pontosan 24–26 pont és egyenletes eloszlás. |
-| Gyenge 2-es (Stop 2♦, 2♥, 2♠) | Pontosan 6-lapos adu színnel. Sebezhetőségtől függ: **Kedvezőtlen** (mi bellben, ők mansban) = **6–10 pont**, **Kedvező** (mi mansban, ők bellben) = **5–11 pont**, agresszívebb. |
-| Gyenge 3-as (Stop 3♣, 3♦, 3♥, 3♠) | 6–11 pont, erős (min. 2 figura) pontosan 7-lapos adu színnel. |
+| Stop 2♣ → válasz → 2NT | 22–24 HCP, balanced.<sup>✎</sup> Stayman + transfer érvényben. |
+| Stop 3NT | Pontosan 25–27 pont és egyenletes eloszlás.<sup>✎</sup> |
+| Gyenge 2-es (Stop 2♦, 2♥, 2♠) | Pontosan 6-lapos adu színnel. Sebezhetőségtől függ: **Kedvezőtlen** (mi bellben, ők mansban) és **azonos** sebezhetőség = **6–10 pont**, **Kedvező** (mi mansban, ők bellben) = **5–10 pont**, agresszívebb. Ha a [Rule of 20](#the-rule-of-20) teljesül, 1-es szinten nyitunk.<sup>✎</sup> |
+| Gyenge 3-as (Stop 3♣, 3♦, 3♥, 3♠) | 6–10 pont, erős (min. 2 figura) pontosan 7-lapos adu színnel. Ha a [Rule of 20](#the-rule-of-20) teljesül, 1-es szinten nyitunk.<sup>✎</sup> |
 
 **Fontos megjegyzés a gyenge 2-esről és a [Rule of 20](#the-rule-of-20)-ról:** A Rule of 20 (HCP + két leghosszabb szín hossza ≥ 20) kizárólag az **1-es szintű nyitásokra** vonatkozik! A gyenge 2-es tisztán preempt jellegű licit.
 
@@ -349,15 +349,15 @@ Mindig hívj 1-es színt, ha legalább 12 pontod van. Nyithatsz kevesebb pontbó
 
 > **Szabály:** Számold össze a HCP pontjaidat, és add hozzá a két leghosszabb színed hosszát. Ha az összeg legalább 20, **és 1-es szintű nyitásról van szó**, indulj el.
 
-**Példa (Rule of 20 érvényesül):** ♠AQxxx ♥xx ♦KJxx ♣Qx → 11 HCP + 5 (pikk) + 4 (káró) = 20 → **nyiss 1♠-t**.
+**Példa (Rule of 20 érvényesül):** ♠AQxxx ♥xx ♦KJxx ♣Jx → 11 HCP + 5 (pikk) + 4 (káró) = 20 → **nyiss 1♠-t**.
 
-**Példa (NEM elég):** ♠Axxx ♥Qxx ♦KJxx ♣Qx → 11 HCP + 4 + 4 = 19 → **passzolj** (nincs hosszú szín, nincs eloszlás).
+**Példa (NEM elég):** ♠Axxx ♥Qxx ♦KJxx ♣Jx → 11 HCP + 4 + 4 = 19 → **passzolj** (nincs hosszú szín, nincs eloszlás).
 
 > ⚠️ A Rule of 20 csak az 1-szintű színes nyitásokat indokolja, gyenge 2-est, gyenge 3-ast, 1NT-t NEM!
 
 ### The Rule of 44
 
-Stop 2♣-vel akkor is lehet indulni, ha nincs 21 pont, de van:
+Stop 2♣-vel akkor is lehet indulni, ha a [19 HCP-s küszöb](#erős-2-treff-indulás) nincs meg,<sup>✎</sup> de van:
 
 - legalább **4 biztos ütés** (pl. 2 ász + 2 király egy színből), **ÉS**
 - maximum **4 kiadó** ([LTC](#lapérték-finomítás--ltc-és-zar-points) ≤ 4).
@@ -368,14 +368,14 @@ Javasolt minimum: 18 HCP. Eszközként szolgál, hogy az „elosztásos, de nem 
 
 | Licit | Jelentés |
 | :---- | :---- |
-| Új szín (1♣ → 1♥ → 1♠) | Legalább 4 lap és 13–20 pont. |
+| Új szín (1♣ → 1♥ → 1♠) | Legalább 4 lap és 12–20 pont.<sup>✎</sup> |
 | Első szín emelése (1♣ → 1♥ → 2♣) | Hosszabb szín (nemes: 6+, nem nemes: 5+) és 12–16 pont. |
 | Ugrás saját színben (1♣ → 1♥ → 3♣) | Erősebb kéz: 17–20 pont. |
-| Partner színének emelése (1♣ → 1♥ → 2♥) | 4 lap a partner színéből és 13–16 pont. |
+| Partner színének emelése (1♣ → 1♥ → 2♥) | 4 lap a partner színéből és 12–16 pont.<sup>✎</sup> |
 | Ugrás partner színében (1♣ → 1♥ → 3♥) | Erősebb kéz: 17–20 pont. |
 | **Reverse** (1♦ → 1♠ → 2♥) | 17+ HCP, az első szín hosszabb, mint a második; **forcing** egy körig. Lásd: [Reverse Bidding](#21-game-forcing-és-reverse-bidding). |
 | 1NT (1♣ → 1♥ → 1NT) | 12–14 pont, a partner színében nincs 4 lap, és nincs másik 4-lap színed az első szinten. |
-| 2NT (újra) | Itt már tudjuk, hogy megvan a gémre a pont; kérdezzük, hogy a partnernek van-e stoppere (lásd: [Western Cue bid](#western-cue-bid-stopper-kérés)), vagy elkezdünk tapogatózni slem felé. |
+| 2NT ugrással (1♣ → 1♥ → 2NT) | 18–19 HCP, balanced, nincs 4 lap a partner nemesében.<sup>✎</sup> |
 
 ---
 
@@ -404,11 +404,11 @@ Ezek a válaszok érvényesek tiszta licitsorozatban (Induló licitált, ellenf�
 | Licit | Jelentés |
 | :---- | :---- |
 | 1. szinten új szín (1♣ → 1♥) | 4+ lap a színből és 6–16 pont. |
-| 2. szinten új szín, ugrás nélkül (1♥ → 2♦) | 4+ lap a színből és 10–16 pont. *(Lásd: [2/1 Game Forcing](#21-game-forcing-és-reverse-bidding).)* |
+| 2. szinten új szín, ugrás nélkül (1♥ → 2♦) | 4+ lap a színből (1♠ → 2♥: 5+ kőr) és 13+ pont, **game forcing**.<sup>✎</sup> *(Lásd: [2/1 Game Forcing](#21-game-forcing-és-reverse-bidding).)* |
 | Ugrás új színben / Jump-shift (1♦ → 2♥) | Nagyon erős: 17+ pont és 4+ lap a színből. |
 | Induló nemes színének emelése 2-es szinten (1♥ → 2♥) | 3+ lap a színből (nem 4!) és 6–9 pont. |
 | Stop 3 nemes – Induló színének emelése (1♥ → 3♥) | Preemptív zárás! (Lásd: [Bergen Raises](#bergen-raises)). 0–5 pont, 4 lapos adu. |
-| 1NT (1♠ → 1NT) | 6–12 pont (Semi-forcing). Nincs partner színében elég lap. |
+| 1NT (1♠ → 1NT) | 6–12 pont (Semi-forcing). Nincs partner színében elég lap. 10–12 ponttal és hosszú saját színnel is ez a licit, a színt a következő körben mondod be.<sup>✎</sup> |
 
 #### Inverted minor (csak nem nemes nyitásra)
 
@@ -449,29 +449,26 @@ Egy 1♥ vagy 1♠ nyitás után a segítő közvetlen 2NT licitje a **Jacoby 2N
 
 | Induló licitje | Jelentés |
 | :---- | :---- |
-| 3 szinten új szín | 0 vagy 1 a színből (splinter / shortness). |
-| 4 szinten új szín | 4 vagy több lap a színből (erős mellékszín). |
-| 3 a saját nemes színe (1♥ → 2NT → 3♥) | Ha kőrrel indult: 17–20 pont, slem-érdeklődés. Ha pikkel indult: a 3♥ a 3♣/♦-hoz hasonlóan egykét/színhiányt ígér. |
-| 3♠ az induló pikkje (1♠ → 2NT → 3♠) | 17–20 pont, slem-érdeklődés. (Ha kőrrel indult, akkor 3♠ a 3♣/♦-hoz hasonlóan egykét/színhiányt ígér.) |
-| 3NT | Csak 13–16 pont, nincs egyke vagy színhiány. |
-| 4♣ / 4♦ | 5+ lap a jelzett színből. |
-| 4♥ / 4♠ | Ha az indított nemes szín, akkor lezáró licit. (Sign-off, rossz kéz). |
+| 3 szinten új szín | 0 vagy 1 lap a színből (rövidség). Ide tartozik az 1♥ → 2NT → 3♠ (pikk rövidség) és az 1♠ → 2NT → 3♥ (kőr rövidség) is. |
+| 4 szinten új szín | Jó 5+ lapos mellékszín (2 a top 3 honorból).<sup>✎</sup> |
+| 3 a saját nemes (1♥ → 2NT → 3♥, 1♠ → 2NT → 3♠) | 17+ pont, nincs rövidség, slem-érdeklődés.<sup>✎</sup> |
+| 3NT | 15–16 pont, nincs rövidség.<sup>✎</sup> |
+| 4 a saját nemes (4♥ / 4♠) | 12–14 pont, nincs rövidség — lezáró licit (sign-off).<sup>✎</sup> |
 
 **A válaszok prioritása (általánosan):**
 
-1. Először: erős 5+ lapos mellékszín bemondása.
-2. Aztán: egyke vagy színhiány jelzése.
-3. Aztán: ugrás 4 nemesre 12–14 ponttal.
-4. Végül: a megegyezett nemes 3-as szintű ismétlése 16+ ponttal és nincs más megfelelő licit.
+1. Először: erős 5+ lapos mellékszín bemondása (4-es szinten).
+2. Aztán: egyke vagy színhiány jelzése (3-as szinten).
+3. Ha egyik sincs: 4 nemes 12–14 ponttal, 3NT 15–16 ponttal, 3 nemes 17+ ponttal.<sup>✎</sup>
 
 **Példa licitsorozat (Jacoby 2NT + Kickback):**
 
 | Induló | Segítő |
 | :---- | :---- |
 | 1♥ (5+ kőr, 13–20 pont) | 2NT (4+ kőr, 13+ pont) |
-| 3♣ (egyke/színhiány treffből) | 3♦ (ász vagy színhiány káróból) |
-| 4♣ (fixen színhiány treffből) | 4♠ (ász vagy színhiány pikkből) |
-| 4NT ([Kickback 1430](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430), adu: kőr) | ... |
+| 3♣ (egyke/színhiány treffből) | 3♦ (cuebid: káró kontroll, slem-érdeklődés) |
+| 3♠ (cuebid: pikk kontroll) | 4♠ ([Kickback 1430](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430): kőr adunál a 4♠ a kérdés) |
+| 4NT (1. lépcső: 1 vagy 4 kulcslap) | ... |
 
 #### Bergen Raises
 
@@ -500,8 +497,8 @@ Marty Bergen rendszere a **pontosan 4 lapos** nemes-supportot (fittet) fejezi ki
 | Inverted Minor | ✅ aktív | ❌ NEM aktív |
 | Jacoby 2NT | ✅ aktív | ❌ NEM aktív (helyette: [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után)) |
 | Bergen Raises | ✅ aktív | ❌ NEM aktív (helyette: [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) + módosított raise-struktúra) |
-| 2/1 Game Forcing | ✅ aktív | ⚠️ **NEM tisztán GF** — a 2-es szintű új szín 10+ HCP F-1, de nem automatikusan GF |
-| Semi-forcing 1NT | ✅ aktív | ⚠️ 1NT inkább 7–10 HCP, NF |
+| 2/1 Game Forcing | ✅ aktív | ❌ NEM aktív — a 2-es szintű új szín 6–9 HCP, 5+ lap, NF (10+ ponttal előbb XX)<sup>✎</sup> |
+| Semi-forcing 1NT | ✅ aktív | ❌ NEM aktív — az 1NT 6–9 HCP, balanced, NF<sup>✎</sup> |
 | Stayman / Jacoby transfer (1NT után) | ✅ aktív | Lásd: [B) Válaszok 1NT-re, ha az ellenfél közbeszólt](#b-válaszok-1nt-indulásra-ha-az-ellenfél-közbeszólt) |
 
 **A licit-konstrukció ilyenkor (1♥/♠ – (X) – ?):**
@@ -512,15 +509,18 @@ Marty Bergen rendszere a **pontosan 4 lapos** nemes-supportot (fittet) fejezi ki
 | **2 ugyanaz a szín** (2♥) | 6–9 | 3+ adu, **konstruktív** (NEM preemptív, mint közbeszólás nélkül!) |
 | **3 ugyanaz a szín** (3♥) | 0–6 | 4+ adu, **preemptív** (defenzív) — *lényeg: 4+ lapos support, nem invitációs!* |
 | **4 ugyanaz a szín** (4♥) | 0–7 | 5+ adu, shape-es, lezáró |
-| **2NT** | **10+** | **Jordan 2NT** — 4+ adu, limit+, GF-irány. Lásd: [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után). |
-| **XX (rekontra)** | **10+** | **NINCS 4+ adu** — penalty-irány, 1 körig F. Általában *deny*-eli a 4 lapos nemes-fit-et (ha lenne, Jordan 2NT vagy splinter lenne) |
-| **Új szín 1-es szinten** (1♠) | 6+ | 4+ lap, NF |
-| **Új szín 2-es szinten** (2♣) | 10+ | 4+ lap, F-1 (de nem automatikus GF) |
+| **2NT** | **10+** | **Jordan 2NT** — 4+ adu, limit vagy erősebb (NEM GF: a nyitó minimummal 3♥-t mond).<sup>✎</sup> Lásd: [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után). |
+| **XX (rekontra)** | **10+** | **NINCS 4+ adu** — penalty-irány, 1 körig F. Általában *deny*-eli a 4 lapos nemes-fit-et (ha lenne, Jordan 2NT vagy splinter lenne). 3 lapos fittel vagy saját színnel is ez a 10+ pontos licit; a fitet/színt a következő körben mutatod.<sup>✎</sup> |
+| **1NT** | 6–9 | Balanced, nincs fit, NF<sup>✎</sup> |
+| **Új szín 1-es szinten** (1♠) | 6–9 | 4+ lap, NF<sup>✎</sup> |
+| **Új szín 2-es szinten** (2♣) | 6–9 | 5+ lap, NF (10+ ponttal előbb XX)<sup>✎</sup> |
+| **Ugró új szín** (2♠) | 0–6 | 6+ lap, gyenge, preemptív<sup>✎</sup> |
+| **Splinter** (dupla ugrás: 3♠, 4♣, 4♦) | 12–15 | 4+ adu, 0–1 lap a jelzett színben, gémerő<sup>✎</sup> |
 
 > 💡 **Memóriasegítő — a „double a duma":**
 > - **Direct raise = 6-9 HCP** (konstruktív, mint partner-tájékoztatás)
 > - **Jump raise = 0-6 HCP, 4+ adu** (preemptív, ellenfél megnehezítése)
-> - **2NT = Jordan, 10+ HCP, 4+ adu** (slam-irány vagy biztos gém)
+> - **2NT = Jordan, 10+ HCP, 4+ adu** (limit vagy erősebb)<sup>✎</sup>
 > - **XX = 10+ HCP, NINCS fit** (penalty / büntetés keresése)
 >
 > Vagyis a 4 lapos fit **AKÁR gyenge, AKÁR erős** kézzel rögtön kiderül — ami információs előnyt jelent a partnerünknek a kompetitív kontra-átmenetekben.
@@ -536,41 +536,43 @@ A negatív kontra 6+ pontot ígér, és kifejezetten a be nem mondott nemes szí
 
 *Ebből következik a fontos inferencia:* Ha az ellenfél 1♥-t vagy 2♥-t mondott, és a segítő kontrázni tudna (hogy 4 pikket mutasson), de ehelyett mégis licitálja a pikket (pl. 1♠ vagy 2♠), akkor a licitje **kőbe vésetten 5+ lapos** pikket ígér!
 
-#### Kevert emelés (Mixed Raise)
+<a id="kevert-emelés-mixed-raise"></a>
+#### Emelés színes közbeszólás után (cuebid-emelés)
 
-> 💡 **Miért nem Bergen?** A [Bergen Raises](#bergen-raises) (3♣ = 7–9 + 4-es fit, 3♦ = 10–11 + 4-es fit) **csak akkor működik, ha az ellenfél nem szólt közbe**. Amint közbeszóltak, a 3♣ / 3♦ már *cuebid* értelmezést kaphat (ha az volt az ellenfél színe), vagy a licittér más okból lefoglalt. Ezért **contested** helyzetben a **Mixed Raise** veszi át a Bergen szerepét — egyszerűsített, ütésszint-orientált struktúrával.
+> 💡 **Miért nem Bergen?** A [Bergen Raises](#bergen-raises) (3♣ = 6–9 + 4-es fit, 3♦ = 10–12 + 4-es fit) **csak akkor működik, ha az ellenfél nem szólt közbe**. Amint közbeszóltak, a 3♣ / 3♦ már *cuebid* értelmezést kaphat (ha az volt az ellenfél színe), vagy a licittér más okból lefoglalt.
 >
-> **Memorizálási szabály:** *Bergen = uncontested, Mixed Raise = contested overcall, Jordan 2NT = contested by takeout double.*
-
-Ha közbeszóltak az indulásra, a segítő kevert emeléssel válaszol.
+> **Egységes séma (színes közbeszólás és kontra után is ugyanaz):**<sup>✎</sup> a sima emelés 6–9 pont, az ugró emelés gyenge (preemptív), a 10+ pontos fittes kezet mesterséges licit mutatja — **színes közbeszólás után a cuebid**, [kontra után a Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után).
+>
+> **Memorizálási szabály:** *Bergen = közbeszólás nélkül, cuebid = színes közbeszólás után, Jordan 2NT = kontra után.*
 
 **Példa:** Észak 1♥ — Kelet 2♣ — Dél ?
 
 | Dél válasza | Jelentés |
 | :---- | :---- |
-| Passz | 0–5 pont és nincs 4-nél több kőr. |
-| Szín ismétlése 2-es szinten (2♥) | 10–12 pont. |
-| Szín ismétlése 3-as szinten (3♥) | 6–9 pont, preempt. |
-| Szín ismétlése 4-es szinten (4♥) | 0–5 pont, minimum 5-ös szín. |
-| Ellenfél színének licitálása (3♣ cue bid) | 13+ pont, támogatás, forcing. |
+| Passz | 0–5 pont, vagy nincs fit és nincs jó licit. |
+| Szín emelése 2-es szinten (2♥) | 6–9 pont, 3+ kőr.<sup>✎</sup> |
+| Ellenfél színének licitálása (3♣ cuebid) | 10+ pont, 3+ kőr, limit vagy erősebb. A nyitó minimummal 3♥-t mond, többel gémet; ha a segítő ezután is licitál, gémerős.<sup>✎</sup> |
+| Ugró emelés (3♥) | 0–6 pont, 4+ kőr, preemptív.<sup>✎</sup> |
+| Emelés 4-es szintre (4♥) | 0–7 pont, 5+ kőr, preemptív (eloszlásos).<sup>✎</sup> |
 
 #### Jordan 2NT (4+ fit + 10+ HCP take-out double után)
 
 **Helyzet:** Partnered nemest nyitott (1♥ vagy 1♠), és **a jobb ellenfeled take-out kontrázott**.
 
-Eredeti SAYC-ben a 2NT itt 13+ HCP, balanced, nincs fit lett volna — de takeout double után ez a *közbeszólás minősége* miatt szinte sosem releváns (ha balanced 13+-od van, és nincs fit, általában rekontrázol). Ezért a 2NT-t **átfordítjuk** Jordan 2NT-re.
+A SAYC-ben is így van: kontra után a 2NT nem természetes, hanem **limit vagy erősebb emelés** (Jordan / Truscott). A balanced, fit nélküli 10+ pontos kéz rekontrával indul.
 
 | Te válaszod 1♥/♠ – (X) – ? után | Jelentés |
 | :---- | :---- |
 | **Passz** | 0–5 HCP, nincs jó licit |
-| **1NT** | 7–10 HCP, balanced, nincs adu-fit (NF) |
+| **1NT** | 6–9 HCP, balanced, nincs adu-fit (NF)<sup>✎</sup> |
 | **2 ugyanaz a szín** (2♥) | 6–9 HCP, 3+ adu — *konstruktív* sima emelés |
-| **2NT (Jordan)** | **10+ HCP, 4+ adu, limit+** (GF irány) |
+| **2NT (Jordan)** | **10+ HCP, 4+ adu, limit vagy erősebb** — nem GF: a nyitó minimummal 3♥-t mond<sup>✎</sup> |
 | **3 ugyanaz a szín** (3♥) | 4+ adu, 0–6 HCP, **preemptív** (defenzív emelés) |
 | **4 ugyanaz a szín** (4♥) | 5+ adu, 0–7 HCP, shape-es, lezáró/preemptív |
-| **Új szín 1-es szinten** (1♠) | 6+ HCP, 4+ lap, NF (mint közbeszólás nélkül) |
-| **Új szín 2-es szinten** (2♣/2♦) | 10+ HCP, 4+ lap, F (a 2/1 GF nem feltétlenül érvényesül kontra alatt) |
-| **2♠ ugró új szín** (1♥ után) | Splinter (4+ kőr + ♠ rövidség, 10–13) |
+| **Új szín 1-es szinten** (1♠) | 6–9 HCP, 4+ lap, NF<sup>✎</sup> |
+| **Új szín 2-es szinten** (2♣/2♦) | 6–9 HCP, 5+ lap, NF — 10+ ponttal előbb XX<sup>✎</sup> |
+| **Ugró új szín** (1♥ – (X) – 2♠) | 0–6 HCP, 6+ lap, gyenge, preemptív<sup>✎</sup> |
+| **Splinter** (dupla ugrás: 3♠, 4♣, 4♦) | 4+ kőr, 0–1 lap a jelzett színben, 12–15 HCP<sup>✎</sup> |
 | **XX (rekontra)** | **10+ HCP, NINCS 4+ adu** — penalty-irány, forcing 1 körig |
 
 **Példa:**
@@ -582,9 +584,9 @@ Eredeti SAYC-ben a 2NT itt 13+ HCP, balanced, nincs fit lett volna — de takeou
 | ♦ Q J 7 6 | 4 káró |
 | ♣ K 8 5 | 3 treff |
 
-**HCP:** 11. Partner 1♥ nyitott, jobb ellenfél X (takeout).
+**HCP:** 12. Partner 1♥ nyitott, jobb ellenfél X (takeout).
 
-**Helyes licit:** 2NT (Jordan) — 11 HCP, 4 fit kőrben, limit+ raise. A partner most már GF üzemmódban van, és slam felé tovább vihet.
+**Helyes licit:** 2NT (Jordan) — 12 HCP, 4 fit kőrben, limit vagy erősebb emelés. A partner minimummal 3♥-t mond, többel gémet, erős kézzel slem felé is tovább vihet.
 
 > 💡 **Mire való a Jordan 2NT?** Egyszerre teszi nyilvánvalóvá a 4 lapos fit-et ÉS a limit+ erőt. Enélkül a 4 fitet 3♥ vagy 4♥ közvetlenül kellene mutatni — de azok preemptív stílusúak (gyenge). A 2NT az egyetlen „tiszta" konstruktív licit a 4 fittel.
 
@@ -606,12 +608,12 @@ Az 1NT pontosan **15–17 pontot** és balanced eloszlást ígér. A 2NT **20–
 | Licit | Jelentés |
 | :---- | :---- |
 | Passz | 0–7 pont és nincs 5-ös nemes (→ [Jacoby](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre)) vagy 6-os minor szín (→ 2♠). |
-| 2♣ ([Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2)) | 8–9 pont, pontosan négy kőr és/vagy négy pikk (egyébként [Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3)). VAGY [Garbage Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) / [Smolen](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2). |
-| 2♦ (Jacoby transzfer kőrre) | 8+ pont, legalább 5 kőr, partner mondja be a 2♥-t. |
-| 2♥ (Jacoby transzfer pikkre) | 8+ pont, legalább 5 pikk, partner mondja be a 2♠-t. |
-| 2♠ (Minor suit transfer) | 8+ pont, hatos hosszúságú nem nemes (minor) szín. Erre kötelező 3♣-t mondani; gyenge partner 3♦-ra korrigál, ha káró volt. |
+| 2♣ ([Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2)) | 8+ pont (invitáló vagy game forcing), legalább egy 4-es nemes.<sup>✎</sup> Gyenge kézzel is: [Garbage / Crawling Stayman](#crawling-creeping-stayman-konvenció). GF 5-4 nemesekkel: [Smolen](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2). |
+| 2♦ (Jacoby transzfer kőrre) | Bármilyen erő, legalább 5 kőr, partner mondja be a 2♥-t. Gyenge kézzel ezután passz (menekülés).<sup>✎</sup> |
+| 2♥ (Jacoby transzfer pikkre) | Bármilyen erő, legalább 5 pikk, partner mondja be a 2♠-t. Gyenge kézzel ezután passz (menekülés).<sup>✎</sup> |
+| 2♠ (Minor suit transfer) | Bármilyen erő, hatos hosszúságú nem nemes (minor) szín.<sup>✎</sup> A nyitó kötelezően 3♣-t mond; a válaszoló treffel passzol, káróval 3♦-ra javít. |
 | 2NT | 8–9 pont, balanced eloszlás, invitál 3NT-re. |
-| 3♣ ([Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3)) | 10+ pont (game force), legalább egy 3-as hosszúságú nemes. |
+| 3♣ ([Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3)) | 10+ pont (game force), nincs 4-es nemes, de van 3 lapos nemes (5-3 fitet keres).<sup>✎</sup> |
 | 3NT | 10–13 pont, biztos a gém, nincs slem. Lezáró licit. |
 | 4♣ (Gerber) | Ászkérdés. Lásd: [Gerber](#gerber-szanra-adott-ász--és-királykérdés). |
 | 4♦ (Texas transfer kőrre) | 6+ kőr, partner mondja be a 4♥-t. |
@@ -620,14 +622,14 @@ Az 1NT pontosan **15–17 pontot** és balanced eloszlást ígér. A 2NT **20–
 
 #### Stayman, Smolen és Garbage Stayman konvenciók (1NT → 2♣)
 
-A Stayman feltétele általában 8+ pont, célja a 4-4 nemes fit megtalálása. Azonban az 1NT → 2♣ sorozat két speciális elágazással is kiegészül:
+A Stayman feltétele 8+ pont (invitáló vagy game forcing kéz is),<sup>✎</sup> célja a 4-4 nemes fit megtalálása. Azonban az 1NT → 2♣ sorozat két speciális elágazással is kiegészül:
 
 **1. A Garbage Stayman (Szemét Stayman – Menekülés)**
 
-Ha a segítőnek **nagyon gyenge** keze van (0–7 pont), de „rövid" a treffje (pl. 4-4-4-1 vagy 4-4-5-0 eloszlás), az 1NT elbukna. A segítő elindítja a Staymant (2♣):
+Ha a segítőnek **nagyon gyenge** keze van (0–7 pont), de „rövid" a treffje (pl. 4-4-4-1, 4-4-5-0 vagy 5-4-4-0 káróval), az 1NT elbukna. A segítő elindítja a Staymant (2♣), és **a nyitó bármelyik válaszát passzolja** (2♦, 2♥ vagy 2♠ — mindegyik jobb, mint az 1NT).<sup>✎</sup>
 
-- Ha a nyitó nemest talál (2♥ vagy 2♠), a segítő boldogan **passzol**.
-- Ha a nyitó tagadja a nemest (2♦), a segítő **2♥-t vagy 2♠-t** mond. Mivel a Staymant indító már nem lehet erős (különben ugrana), ez a licit **Sign-off**, azaz a nyitónak kötelező passzolnia!
+- Ha mindkét nemesből 4+ lapja van, és a nyitó 2♦-t mondott, nem passzol, hanem **2♥-t** mond: ez a [Crawling Stayman](#crawling-creeping-stayman-konvenció) (a nyitó passzol, vagy 2♠-re javít).<sup>✎</sup>
+- Gyenge kézzel egy 5-ös nemesből nem Staymant, hanem [transzfert](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) mondunk.
 
 **2. A Smolen Konvenció (Game Forcing 5-4 nemesek)**
 
@@ -642,7 +644,9 @@ Ha a segítőnek **Game Forcing** keze van (10+ pont) és **5-4 eloszlása** a n
 
 | Segítő licitje | Jelentés |
 | :---- | :---- |
-| 2♥/2♠ | Garbage Stayman: 0–7 pont, gyenge kéz 5-ös nemessel (vagy menekülés). **Sign-off!** |
+| Passz | Garbage Stayman: 0–7 pont, rövid treff, a 2♦ jó helynek.<sup>✎</sup> |
+| 2♥ | [Crawling Stayman](#crawling-creeping-stayman-konvenció): 0–7 pont, mindkét nemesből 4+. A nyitó passzol, vagy 2♠-re javít.<sup>✎</sup> |
+| 2♠ | 5 pikk + 4 kőr, invitáló (8–9 pont).<sup>✎</sup> |
 | 2NT | Nincs 5-ös nemes (csak egy vagy két 4-es), invitál 3NT-re. |
 | 3♥/3♠ | **Smolen** konvenció: 4 lap a licitált nemesben, 5 lap a másikban. Game Forcing. |
 | 3NT | Lezáró licit, nincs slem. |
@@ -650,22 +654,19 @@ Ha a segítőnek **Game Forcing** keze van (10+ pont) és **5-4 eloszlása** a n
 <a id="crawling-creeping-stayman-konvenció"></a>
 #### Crawling (Creeping) Stayman konvenció
 
-**Mikor használjuk?** Ha 0–7 HCP-d van, és a kezed 4-4 (vagy 5-4 / 4-3) a nemesekben + rövid treff, de a partner 1NT nyitására adott Garbage Stayman válaszodra (2♣) a partner **2♦-ot vagy 2♥-t** mondott. Most „felkúszunk" a 2-es szinten a legjobb fit reményében.
+**Mikor használjuk?**<sup>✎</sup> Ha 0–7 HCP-d van, és **mindkét nemesből legalább 4 lapod** van (4-4, 5-4 vagy 4-5). Elindítod a Staymant (2♣), és a nyitó válaszától függően:
 
 **Crawling Stayman szekvencia:**
 
 | Licit | Jelentés |
 | :---- | :---- |
-| 1NT – 2♣ – **2♦** – **2♥** | 4-4 nemes, gyenge (0–7). Partnernek: passz 4 kőrrel, **2♠** 4 pikkel. (Ez a klasszikus Garbage logika, *kúszás nélkül*.) |
-| 1NT – 2♣ – **2♦** – **2♠** | 4 pikk + 5+ kőr, gyenge. Partner passzol 3-as pikkel, vagy **3♥**-re javít 2-es pikkel + 3-as kőrrel. |
-| 1NT – 2♣ – **2♥** – **2♠** | **Crawling**: 4 pikk + 4-es kőr **vagy** 5+ pikk + 3-as kőr, gyenge. Partner most már **TUDJA**, hogy van 4 köröd, ezért választhat: passz 4 pikkel (4-4 fit pikkben) vagy **3♥** 5+ pikk + 3-as kőrre vissza. |
-| 1NT – 2♣ – **2♠** – **PASSZ** | Garbage, 4 pikk, gyenge — nincs miért tovább kúszni. |
+| 1NT – 2♣ – **2♥** – **PASSZ** | Megvan a 4-4 kőr fit, itt játszunk. |
+| 1NT – 2♣ – **2♠** – **PASSZ** | Megvan a 4-4 pikk fit, itt játszunk. |
+| 1NT – 2♣ – **2♦** – **2♥** | **Crawling**: gyenge (0–7), mindkét nemesből 4+. A nyitó (akinek nincs 4-es nemese) **passzol**, ha legalább annyi köre van, mint pikkje, és **2♠**-re javít, ha több pikkje van. |
 
-> 💡 **A Crawling Stayman kulcsa:** a 2♠ a partner 2♥ rebidje *után* nem 5+ pikket ígér — hanem azt mondja: *„4 pikkem van, és tudom, hogy 4+ köröd van. Te döntesz a 4-4 fit között."*
+> 💡 **A Crawling Stayman kulcsa:** a 2♦ utáni 2♥ nem 5 kőrt ígér, hanem azt mondja: *„Gyenge vagyok, és mindkét nemesből van 4 lapom. Válaszd ki, melyikben van több lapod."* Így a legrosszabb esetben is egy 4-3 vagy 5-3 nemes fitben játszunk, ami jellemzően jobb, mint 1NT 0–7 HCP-vel.
 
-> ⚠️ **Konvenció-megegyezés szükséges!** A natural-Stayman játszók szerint 1NT – 2♣ – 2♥ – 2♠ az invitációs 5+ pikk lenne. A Crawling variánst **előre meg kell beszélni** partnerrel.
-
-**Mire jó valójában?** Olyan helyzetekben, ahol 4-3-3-3 vagy 4-3-4-2 mellett gyenge kézzel mégis a nemes-fit a legjobb játszható szerződés (egy 4-3 fit jellemzően jobb, mint 1NT 0–7 HCP-vel).
+> ⚠️ **Konvenció-megegyezés szükséges!** A natural-Stayman játszók szerint az 1NT – 2♣ – 2♦ – 2♥ invitáló 5 kőrt jelent. Nálunk ez a gyenge Crawling; az 1NT – 2♣ – 2♦ – **2♠** pedig 5 pikk + 4 kőr, invitáló. Gyenge kézzel egy 5-ös nemesből [transzfert](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) mondunk.
 
 **Példa:**
 
@@ -680,15 +681,19 @@ Ha a segítőnek **Game Forcing** keze van (10+ pont) és **5-4 eloszlása** a n
 
 ```
 Partner: 1NT
-Te:      2♣ (Garbage/Crawling Stayman, 0–7)
-Partner: 2♥ (4 kőr van neki)
-Te:      2♠ (Crawling — 4 pikk + 4 kőr, gyenge; te választasz)
-Partner: PASSZ (4-4 pikk fit van, ez jobb mint 3♥)
+Te:      2♣ (Stayman, gyenge kézzel: Crawling)
+Partner: 2♦ (nincs 4-es nemese)
+Te:      2♥ (Crawling — gyenge, mindkét nemesből 4 lap; válassz!)
+Partner: PASSZ (pl. 3 kőr, 2 pikk), vagy 2♠ (pl. 3 pikk, 2 kőr)
+
+Ha a partner 2♥-t vagy 2♠-t mondott volna, passzolsz: megvan a 4-4 fit.
 ```
 
 #### Puppet Stayman konvenció (1NT → 3♣ vagy 2NT → 3♣)
 
-Feltételek: 1NT-re 10+ HCP, 2NT-re 4–5 HCP, és legalább egy 3-as hosszú nemes.
+Feltételek:<sup>✎</sup>
+- **1NT után:** 10+ HCP (game force), nincs 4-es nemes, de van 3 lapos nemes (a nyitó 5-ös nemesét keressük). 4-es nemessel [Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2).
+- **2NT után:** 4+ HCP (gémerő); itt a Puppet a Stayman helyett is szól, mert a 4-4 fitet is megtalálja.
 
 **Konvenció lényege:** A Puppet Stayman *5-ös* és *4-es* nemest is keres a nyitónál (a sima Stayman csak 4-est). Hasznos, amikor 5-3 fit-et szeretnél megtalálni.
 
@@ -707,7 +712,8 @@ Feltételek: 1NT-re 10+ HCP, 2NT-re 4–5 HCP, és legalább egy 3-as hosszú ne
 |---|---|
 | **3♥** | "*Pikkem* van 4 lap (nem kőröm!) — kérdezem, van-e neked 4 pikked." → ha a nyitónak van 4 pikk: **4♠**, ha nincs: **3NT** |
 | **3♠** | "*Köröm* van 4 lap (nem pikkem!) — kérdezem, van-e neked 4 köröd." → ha a nyitónak van 4 kőr: **4♥**, ha nincs: **3NT** |
-| **3NT** | "4-4 nemesem van, vagy nem érdekel a fit." |
+| **4♦** | "Mindkét nemesből 4 lapom van — mondd a 4-es nemesedet (4♥/4♠)."<sup>✎</sup> |
+| **3NT** | "Nincs 4 lapos nemesem (csak 3 lapost kerestem), 3NT-ben játszunk."<sup>✎</sup> |
 
 **Lépés 3 – Ha a nyitó 3♥/3♠-t mondott (5 lapos nemes), a kérdező folytatja:**
 
@@ -715,45 +721,37 @@ Feltételek: 1NT-re 10+ HCP, 2NT-re 4–5 HCP, és legalább egy 3-as hosszú ne
 |---|---|
 | **Egy szinttel emelés** (4♥/4♠) | 3+ lap fit, gémszint, nincs slam-érdeklődés |
 | **3NT** | Nincs 3 lapos fit, NT-ben akarom játszani |
-| **4-es szintű új szín** | Slam-cue (kontroll), fit van |
-| **4NT** | Kickback indul (ha a fit megerősíthető) |
+| **4♣ / 4♦** (pikk adunál a 4♥ is) | Slam-cue (kontroll), fit van |
+| **Kickback** (kőr adunál 4♠, pikk adunál 4NT) | Ászkérdés<sup>✎</sup> |
 
 > 💡 **Mikor használd?** 1NT/2NT nyitásra GF + esetleges 5-3 nemes fit-keresés. **Feltétel:** legalább egy 3+ lapos nemes.
 
 #### Jacoby transzfer I. és II. (1NT → 2♦ kőrre, 1NT → 2♥ pikkre)
 
-Feltétel: 5 vagy több lap a színben. Az erős kéz (nyitó) fogadja a transzfert (2♥/2♠), így ő lesz a felvevő.
+Feltétel: 5 vagy több lap a színben, **bármilyen erővel**<sup>✎</sup> (gyenge kézzel a transzfer után passz: ez a menekülés). Az erős kéz (nyitó) fogadja a transzfert (2♥/2♠), így ő lesz a felvevő.
 
 **Lépés 1 – 1NT → 2♦ (kőr transzfer) után a nyitó válasza:**
 
 | Nyitó licit | Jelentése | Mikor? |
 |---|---|---|
 | **2♥** | Sima elfogadás | Alapeset, bármilyen erő (15–17 HCP) |
-| **2♠** | "Big" elfogadás (ritkán használt) | Max + 4 kőr + 5+ pikk (kétszínű) |
-| **2NT** | Szuper-elfogadás NT-ben | Max (17 HCP), pontosan 2 kőr (doubleton), kiegyensúlyozott — "ne menj tovább, ha gyenge vagy" |
-| **3♣ / 3♦ / 3♠** | "Source of tricks" szuper | Max + 4 kőr + 5-ös ütésforrás a mondott színben (3♠ = vacuum/honor-doubleton-szín) |
-| **3♥** | Klasszikus szuper-elfogadás | Max (17 HCP) + 4 kőr, kiegyensúlyozott |
-| **4♥** | Megelőző / lezáró | Max + 4 kőr + nagyon offenzív (hosszú szín, kevés HCP de sok shape) |
+| **3♥** | Szuper-elfogadás | Max (16–17 HCP) + 4 kőr<sup>✎</sup> |
 
 **Lépés 2 – Ugyanez 1NT → 2♥ (pikk transzfer) után:**
 
 | Nyitó licit | Jelentése |
 |---|---|
 | **2♠** | Sima elfogadás |
-| **2NT** | Max + 2 pikk doubleton, kiegyensúlyozott |
-| **3♣ / 3♦ / 3♥** | Max + 4 pikk + ütésforrás a megnevezett mellékszínben |
-| **3♠** | Klasszikus szuper-elfogadás (max + 4 pikk) |
-| **4♠** | Megelőző max + 4 pikk + nagyon offenzív |
+| **3♠** | Szuper-elfogadás: max (16–17 HCP) + 4 pikk<sup>✎</sup> |
 
 **Lépés 3 – A válaszadó folytatása szuper-elfogadás után:**
 
 | Válaszadó licit | Jelentése |
 |---|---|
-| Passz | "Az 5 lapom + a maxod elég a gémhez? Nem, kihagyom." (csak 3♥/3♠ után) |
-| **3NT** / **4NT** | Kvantitatív választás: NT vagy színben (a partner választ) |
-| **Új szín 4-es szinten** | Cue-bid → slam-érdeklődés |
+| Passz | Gyenge kéz (0–7), a maxod mellett sincs gém. |
 | **4♥/4♠** | Lezáró gémben (signoff) |
-| **4NT** | Kickback (a transzferelt nemes az adu) |
+| **4♣ / 4♦** (pikk adunál a 4♥ is) | Cuebid → slam-érdeklődés |
+| **Kickback** (kőr adunál 4♠, pikk adunál 4NT) | [Ászkérdés](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430), a transzferelt nemes az adu<sup>✎</sup> |
 
 **Szuper-elfogadás:** Ha a nyitónak 4+ lapja van a segítő nemeséből és maximuma (16–17 HCP), nem 2-es, hanem **3-as szinten** fogadja a transzfert. Ez biztat a 4-es szintű gémre.
 
@@ -761,26 +759,16 @@ Feltétel: 5 vagy több lap a színben. Az erős kéz (nyitó) fogadja a transzf
 
 #### Az ellenfél kettes szinten szólt közbe – kontra
 
-A kontra a Staymant jelenti.
+A kontra jelentése attól függ, milyen színnel szóltak közbe:<sup>✎</sup>
 
-**Példa:** 1NT – 2♦ – X (Stayman: 8+ pont, legalább egy 4-es nemes).
-
-**Helyzet:** 1NT – (2X) – ? — ahol a 2X egy 2-szintű természetes közbeszólás (pl. 2♦, 2♥ vagy 2♠).
-
-| A válaszadó licitje | Jelentése |
-|---|---|
-| **Passz** | 0–7 HCP, nincs jó megoldás |
-| **X (kontra)** | **Stayman-kontra**: 8+ HCP, *legalább egy* 4-es nemes (a "Stayman a régi szerepben") — a nyitó a saját 4-eseit licitálja |
-| **2-es szinten új szín** | 0–7 HCP, 5+ lap, lezáró (NF) |
-| **2-es szinten cue** (a közbeszólt szín) | Nincs használatban (kontra van helyette) |
-| **2NT** | Lebensohl relay → 3♣ átkérés (lásd 8. ábra) |
-| **3-as szinten új szín** | 5+ lap, GF (Lebensohl nélkül) |
-| **3-as szinten cue** | "Van stoppered?" — GF |
-| **3NT** azonnal | GF, NINCS stopper a közbeszólt színben |
+| Közbeszólás | A kontra (X) jelentése | Minden más |
+|---|---|---|
+| **(2♣)** | **Stayman** („ellopott licit"): 8+ HCP, legalább egy 4-es nemes — a nyitó úgy válaszol, mint a 2♣-ra | Ugyanúgy él, mint közbeszólás nélkül (transzferek is) |
+| **(2♦), (2♥), (2♠)** | **Büntető**: 8+ HCP, jó lapok a közbeszólt színben | [Lebensohl](#lebensohl-1nt-közbeszólás-ellen); a Stayman szerepét a **cuebid** veszi át |
 
 **Példa:**
 ```
-1NT – (2♦) – X (Stayman, 8+ HCP, van 4-es nemes) – Passz
+1NT – (2♣) – X (Stayman, 8+ HCP, van 4-es nemes) – Passz
 2♥ (nyitó: "van 4 köröm") – Passz – 4♥ (gém)
 ```
 
@@ -792,11 +780,12 @@ Példa licit kiindulás: 1NT – (2♥) – ?
 
 Pont szerint:
 
-- **0–7 pont (gyenge):** 2NT → 3♣/3♦ Lebensohl, lezáró.
-- **Invitálási kéz (8–9 pont):** Lebensohl (2NT) után olyan szín bemondása, amit azonnal is mondhattál volna (pl. 3♠). Ígér 5+ lapot, invitálás.
+- **0–7 pont (gyenge):** 2-es szintű szín (pl. 2♠), vagy 2NT → 3♣ → passz / a közbeszólt színnél alacsonyabb szín (pl. 3♦): lezáró.
+- **Invitálási kéz (8–9 pont):** Lebensohl (2NT) után olyan szín bemondása, amit 2-es szinten is mondhattál volna (a közbeszólt színnél magasabb, pl. 3♠). Ígér 5+ lapot, invitálás.
 - **10+ pont (game force):**
   - 3-as szinten új szín azonnal (Lebensohl nélkül, pl. 3♠): 5 a színből, GF.
-  - **Cue bid (3♥):** „Van stoppered? → 3NT = van, más = nincs."
+  - **Közvetlen cuebid (3♥):** Stayman — 4 lapos másik nemes, **NINCS** stopper.<sup>✎</sup>
+  - **Lebensohl → cuebid:** Stayman — 4 lapos másik nemes, **VAN** stopper.<sup>✎</sup>
   - Lebensohl → 3NT: **VAN** stopper, nincs 4 nemes.
   - Közvetlen 3NT: **NINCS** stopper, nincs 4 nemes.
 
@@ -810,13 +799,14 @@ Pont szerint:
 |---|---|---|---|---|
 | **Passz** | 0–7 | NF | – | Nincs jó megoldás |
 | **2-es új szín** (csak 2♥ után 2♠) | 0–7 | NF | – | 5+ lap, lezáró |
-| **X (kontra)** | 8+ | Forcing 1 körig | – | Penalty-irányultságú / cooperative |
-| **2NT** | 0–7 (gyenge) **vagy** 8–9 (inv) | Forcing 3♣-re | – | Lebensohl relay – a következő licit jelez |
-| **3♣ / 3♦** (közvetlen) | 10+ | GF | – | 5+ lap, GF, **NINCS stopper** |
-| **3♣ / 3♦ Lebensohl után** | 8–9 | NF | – | **Invitálás**, 5+ lap |
-| **3-as cue** (a közbeszólt szín) | 10+ | GF | Kérdez | "Van stoppered? → 3NT igen, más nem" |
-| **3-as cue Lebensohl után** | 10+ | GF | Kérdez | (Ritkábban használt) |
-| **3♥/3♠** (ha másik nemes) | 10+ | GF | – | 5+ lap a másik nemesből, GF |
+| **X (kontra)** | 8+ | – | – | **Büntető**: jó lapok a közbeszólt színben<sup>✎</sup> |
+| **2NT** | 0–7 (gyenge), 8–9 (inv) **vagy** 10+ | Forcing 3♣-re | – | Lebensohl relay – a következő licit jelez |
+| **3♣ / 3♦** (közvetlen) | 10+ | GF | – | 5+ lap, GF |
+| **2NT → 3♣ → a közbeszólt színnél alacsonyabb szín** (pl. 3♦ a 2♥ után) | 0–7 | NF | – | **Lezáró**, 5+ lap (3♣ után passz = treff)<sup>✎</sup> |
+| **2NT → 3♣ → a közbeszólt színnél magasabb szín** (pl. 3♠ a 2♥ után) | 8–9 | NF | – | **Invitálás**, 5+ lap |
+| **3-as cue** (a közbeszólt szín, közvetlenül) | 10+ | GF | **NINCS** | Stayman: 4 lapos másik nemes<sup>✎</sup> |
+| **2NT → 3♣ → cue** | 10+ | GF | **VAN** | Stayman: 4 lapos másik nemes<sup>✎</sup> |
+| **3♥/3♠** (ha másik nemes, közvetlenül) | 10+ | GF | – | 5+ lap a másik nemesből, GF |
 | **3NT közvetlen** | 10+ | – | **NINCS** | GF, nincs stopper, nincs 4-es másik nemes |
 | **3NT Lebensohl után** | 10+ | – | **VAN** | GF, van stopper, nincs 4-es másik nemes |
 | **4♣ / 4♦** | 10+ | GF | – | Texas-jellegű transzfer / két-színű |
@@ -824,34 +814,34 @@ Pont szerint:
 **Memóriasegítő:**
 
 ```
-                    1NT – (2♥) – ?
-                         │
-   ┌─────────────────────┼─────────────────────┐
-  0–7                   8–9                    10+
-   │                     │                       │
-  Passz                 2NT → 3♣ → ?           Közvetlen
-  vagy 2♠               (Lebensohl)               │
-                         │                  ┌─────┴─────┐
-                       3♣/3♦                Cue        3NT
-                       (inv)              (Stoppert    (NINCS
-                       3NT                 kérdez)      stopper)
-                       (VAN stopper)        
+                       1NT – (2♥) – ?
+                            │
+   ┌────────────────────────┼─────────────────────────┐
+  0–7                      8–9                       10+
+   │                        │                         │
+  Passz, 2♠,           2NT → 3♣ → 3♠        ┌─────────┴──────────┐
+  vagy 2NT → 3♣ →      (invit, 5+ pikk)     Közvetlen          2NT → 3♣ → …
+  passz / 3♦                                (gyors = NINCS     (lassú = VAN
+  (lezáró)                                   kőr stopper)       kőr stopper)
+                                            3♥ = Stayman       3♥ = Stayman
+                                            3NT                3NT
+                                            3♠ = 5+ pikk, GF
 ```
 
 ---
 
 ## Válasz a gyenge 2-esre
 
-A gyenge 2-es 6–10 pontot és pontosan 6-lapos erős színt mutat. (Lásd a [pontos tartományokat](#induló-licitek--részletes-táblázat) sebezhetőség szerint.)
+A gyenge 2-es 5–10 pontot (sebezhetőségtől függően)<sup>✎</sup> és pontosan 6-lapos erős színt mutat. (Lásd a [pontos tartományokat](#induló-licitek--részletes-táblázat) sebezhetőség szerint.)
 
 ### A) Válaszok közbeszólás nélkül
 
 | Licit | Jelentés |
 | :---- | :---- |
 | Emelés ugrással (2♥ → 4♥) | 4-es support és 0–5 pont. Preempt. |
-| Szín sima emelése (2♥ → 3♥) | 3-as vagy 4-es support, kb. 6–13 pont. Preempt. |
-| Új szín (2♥ → 2♠) | 10–15 pont. Nincs supportod, legalább 5-ös hosszúság, egy körig forcing. |
-| 2NT ([OGUST](#ogust--válaszok-az-induló-kérdésére-2--2nt--)) | 15+ pont, mesterséges királykérdés a partner színében. |
+| Szín sima emelése (2♥ → 3♥) | 3+ support, 6–14 pont. Preempt, nem invitáló.<sup>✎</sup> |
+| Új szín (2♥ → 2♠) | 10–14 pont.<sup>✎</sup> Nincs supportod, legalább 5-ös hosszúság, egy körig forcing. |
+| 2NT ([OGUST](#ogust--válaszok-az-induló-kérdésére-2--2nt--)) | 15+ pont, mesterséges kérdés: a nyitó kezének erejét és színének minőségét kérdezi. |
 
 #### OGUST – válaszok az induló kérdésére (2♥ → 2NT → ?)
 
@@ -900,9 +890,9 @@ Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a
 
 **Mi NEM erős 2♣ (gyakori tévedés):**
 
-- ♠ AKQ54 ♥ AQ32 ♦ KQ ♣ 84 — **20 HCP, balanced**, de balanced kéznél 2NT (20–21) a helyes! Ez **2NT (Stop)**.
-- ♠ AQ8543 ♥ AKQ ♦ Q72 ♣ 4 — **17 HCP, 6-os pikk, ~7 playing trick**. Ez **1♠** + reverse rebid (mert a kifelé 7 ütés *nem* 9). NEM 2♣.
-- ♠ AKQ7654 ♥ AKJ ♦ 7 ♣ Q5 — **18 HCP, 7-es pikk, ~9 playing trick**. **EZ 2♣!** (A kéz önmagában szinte gémet játszik.)
+- ♠ AKQ54 ♥ AQ3 ♦ KQ2 ♣ 84 — **20 HCP, balanced (5-3-3-2)**, de balanced kéznél 2NT (20–21) a helyes! Ez **2NT (Stop)**.
+- ♠ AQ8543 ♥ AKQ ♦ Q72 ♣ 4 — **17 HCP, 6-os pikk, ~7 playing trick**. Ez **1♠**, majd ugró 3♠ (17–20) a második körben (mert a kifelé 7 ütés *nem* 9). NEM 2♣.
+- ♠ AKQ7654 ♥ AKJ ♦ 7 ♣ Q5 — **19 HCP, 7-es pikk, ~9 playing trick**. **EZ 2♣!** (A kéz önmagában szinte gémet játszik.)
 
 ### Válaszok a 2♣ indulásra (2♣ → ?)
 
@@ -922,9 +912,9 @@ Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a
 
 | Nyitó viszontválasz | Jelentés | Forcing? |
 |---|---|---|
-| **2♥** | 5+ kőr, 22+ HCP **vagy** ütésszám-nyitás | F-1 körig |
-| **2♠** | 5+ pikk, 22+ HCP | F-1 körig |
-| **2NT** | **22–24 HCP**, kiegyensúlyozott | NF (de a válaszadó folytathat) |
+| **2♥** | 5+ kőr, 22+ HCP **vagy** ütésszám-nyitás | GF<sup>✎</sup> |
+| **2♠** | 5+ pikk, 22+ HCP | GF<sup>✎</sup> |
+| **2NT** | **22–24 HCP**, kiegyensúlyozott | Gyakorlatilag gémig: a 2♦ 4–7 pontot ígér<sup>✎</sup> |
 | **3♣** | 5+ treff, 22+ HCP | GF |
 | **3♦** | 5+ káró, 22+ HCP | GF |
 | **3♥ / 3♠** | Ugró nemes — 8+ lapos szín / nagyon erős színes kéz (ritkábban: solid suit) | GF |
@@ -932,7 +922,7 @@ Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a
 | **4♣ / 4♦** | Splinter / kétszínű (ritkán; gyakran 5-5-ös) | GF |
 | **4♥ / 4♠** | Lezáró gém — solid 8-9 lapos szín | NF |
 
-**Folytatás 2NT (22–24 bal) után:** Pontosan úgy, mint egy 2NT nyitás után — Stayman (3♣), Jacoby transzfer (3♦/3♥), Puppet (?), stb. A 22–24-es tartomány gémszintet kényszerít, ha a válaszadónak 4+ HCP-je van.
+**Folytatás 2NT (22–24 bal) után:** Pontosan úgy, mint egy 2NT nyitás után — [Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3) (3♣), Jacoby transzfer (3♦/3♥), stb. Mivel a 2♦ 4–7 pontot ígér, a válaszadó mindig gémre megy.
 
 **Folytatás 3NT (25–27 bal) után:** Hasonló rendszer, de még magasabb szintről. A válaszadó kvantitatív 4NT-vel slam-érdeklődést jelez (26+ kombinált).
 
@@ -944,11 +934,13 @@ Ha az ellenfelek közbeszóltak a gyenge 2-esre adott takeout double-re, akkor a
 
 | Nyitó viszontválasz | Jelentés |
 |---|---|
-| **2♠** | 5+ pikk, GF (de slam már valószínűtlen) |
+| **2♠** | 5+ pikk, egy körig forcing (F1)<sup>✎</sup> |
 | **2NT** | 22–24 HCP balansz — a partner gyakorlatilag passzolja, hacsak nem nagyon shape-es |
-| **3♣ / 3♦** | 6+ lap mellékszín, GF — partner egyszínű választ adhat |
-| **3♥** | 6+ kőr, GF (kőr az adu — de óvatosan a slammal) |
-| **3♠** | 6+ pikk, GF |
+| **3♣ / 3♦** | 6+ lap, F1<sup>✎</sup> |
+| **3♥** | 6+ kőr, F1 (a 2♥ válasz mesterséges volt, ez a nyitó saját kőrje)<sup>✎</sup> |
+| **3♠** | 6+ pikk, F1<sup>✎</sup> |
+
+> 💡 **F1 (egy körig forcing):**<sup>✎</sup> a 0–3 pontos válaszadó még egyszer licitál (pl. a nyitó színének emelése vagy a legolcsóbb licit), utána megállhattok gém alatt. A 2♦ (4–7) válasz után viszont minden színes viszontválasz GF.
 | **3NT** | 25–27 HCP balansz — passzolható |
 | **4♣ / 4♦** | Splinter / kontroll-cue (ritkábban) |
 | **4♥ / 4♠** | Lezáró gém — solid 8+ lapos szín, slam nem reális |
@@ -971,10 +963,10 @@ Ezek a modern standard versenybridge alapvető rendszerei.
 Ha a partner 1-es szinten nyit (1♦, 1♥, 1♠), és te **ugrás nélkül, 2-es szinten egy alacsonyabb rangú új színt** mondasz be, az azonnali **Game Forcing (GF)**.
 
 - **Példák:** 1♠ → 2♣, 1♥ → 2♦, 1♠ → 2♥.
-- **Ígér:** Minimum 13+ HCP (Game érték).
+- **Ígér:** Minimum 13+ HCP (Game érték), 4+ lap a színben; az 1♠ → 2♥ 5+ kőrt ígér.<sup>✎</sup>
 - **Előnye:** Mivel már a 2-es szinten kiderült, hogy biztosan gémig (vagy slemig) fogtok licitálni, onnantól kezdve egyetlen licit sem passzolható el gém alatt! Lassan, kapkodás nélkül mutathatjátok be a színeket, egykéket, fogásokat.
 
-> 💡 **Speciális kivétel:** Az 1♠ → 2♥ NEM 2/1 GF, mert a 2♥ a pikkre nézve magasabb rangú (reverse). Sok pár ezt mégis 2/1 GF-ként játssza – csapaton belül megegyezés kérdése.
+> 💡 Az 1♠ → 2♥ is 2/1 GF (a kőr alacsonyabb rangú a pikknél), de **5+ kőrt** ígér.<sup>✎</sup> 10–12 pontos kézzel, hosszú színnel nem 2/1-et mondunk, hanem [1NT-t (semi-forcing)](#semi-forcing-1nt-1m--1nt), és a színt a következő körben.
 
 ### Reverse Bidding (Fordított licit)
 
@@ -985,7 +977,7 @@ Mikor a nyitó a második licitjével **magasabb rangú színt mond be, mint az 
 - **Eloszlás:** Az első szín (treff) MINDIG hosszabb, mint a második (káró), tehát 5+ treff és pontosan 4 káró.
 - **Szabály:** A Reverse licit a segítő számára legalább 1 körig **forcing, tilos elpasszolni!**
 
-> 💡 **Tipp:** Ha 16–17 HCP-d van és reverse-ed lenne, gyakran jobb 1NT-vel rebid-elni (11–14 tartományba). 17+ HCP-vel viszont KÖTELEZŐ reverse-elni, hogy a partner ne álljon meg gém alatt.
+> 💡 **Tipp:** 12–16 HCP-vel ne reverse-elj: ismételd az első színed, vagy balanced kézzel mondj 1NT-t (12–14).<sup>✎</sup> 17+ HCP-vel viszont KÖTELEZŐ reverse-elni (vagy 18–19 balanced kézzel 2NT-t ugrani), hogy a partner ne álljon meg gém alatt.
 
 ---
 
@@ -1003,7 +995,8 @@ Mi **Kickback**-et játszunk (a Minorwood helyett is ezt alkalmazzuk egységesen
   - Ha ♥ az adu → **4♠** az ászkérdés.
   - Ha ♦ az adu → **4♥** az ászkérdés.
   - Ha ♣ az adu → **4♦** az ászkérdés.
-- Ha még nem egyeztünk meg, akkor 4-es szintű ugrás → megegyezés ÉS ászkérdés egyben.
+- Kickback-kérdés csak **megegyezett adu** után van.<sup>✎</sup> Megegyezés nélkül a 4NT természetes (szan után kvantitatív), a 4-es szintű dupla ugrás új színben pedig [splinter](#splinter-bids).
+- **Cuebid a Kickback mellett:**<sup>✎</sup> a Kickback-licit alatti 4-es szintű színek cuebidek. A Kickback-licitre lefoglalt szín kontrollját a **4NT** mutatja (pl. kőr adunál a 4♠ a kérdés, ezért a pikk-kontroll = 4NT). Pikk adunál a 4NT maga a kérdés.
 
 **Válaszok a Kickback ászkérdésre (1430 lépcsők):** A kérdő licittől számoljuk a „lépcsőket" felfelé.
 
@@ -1019,8 +1012,8 @@ Mi **Kickback**-et játszunk (a Minorwood helyett is ezt alkalmazzuk egységesen
 **Mikor használjuk?** Ha a partnerség megegyezett az aduban, de az egyik játékosnak **színhiánya (void)** van egy oldalszínben. Ilyenkor azt akarja megtudni: *„Hány kulcslapod van, NEM SZÁMÍTVA az én színhiányos színem ászát?"*
 
 - **Hogyan licitáljuk:** Az adu megegyezése után egy **szokatlan, 5-ös szintű ugrás** egy új színben.
-- **Példa (Egyszerű):** 1♠ – 3♠ (Limit emelés) – **5♣!** (Exclusion: „Pikk lesz az adu. Treff voidom van, mondd a kulcslapjaid a treff ász kivételével.")
-- **Példa (Összetett):** 1♥ – 2NT (Jacoby) – 3♦ (Káró egyke/hiány) – 4♥ (Rossz, sign-off) – **5♣!** (Az erős nyitó treff Exclusiont mond; a 3♦ csak puhatolózás volt.)
+- **Példa (Egyszerű):** 1♠ – 3♦ ([Bergen](#bergen-raises) limit emelés, 4 pikk) – **5♣!** (Exclusion: „Pikk lesz az adu. Treff voidom van, mondd a kulcslapjaid a treff ász kivételével.")
+- **Példa (Összetett):** 1♥ – 2NT (Jacoby) – 3♣ (treff rövidség) – 4♥ (minimum, sign-off) – **5♣!** (Az erős nyitó treff Exclusiont mond: a 3♣-mal jelzett rövidség valójában void.)
 - **Válaszok:** A válaszoló a sima [1430 lépcsőket](#kickback-helyett-4nt-kickback-roman-key-card-blackwood-rkc-ászkérdés--1430) használja, de úgy tesz, mintha az Exclusion szín ásza nem létezne a pakliban (ha mégis nála van, azt zérónak értékeli).
 
 ### Void válaszok 1430-ban
@@ -1048,7 +1041,7 @@ Az RKC-t licitáló megkérdezheti az adu dámát is a legolcsóbb új színnel.
 
 ### Gerber (szanra adott) ász- és királykérdés
 
-> 💡 **EZ GYAKORLATILAG KICKBACK SZAN UTÁN!**
+> 💡 A Gerber a szan utáni ászkérdés. Itt **4 ászt** számolunk, nem 1430-as kulcslapot (nincs megegyezett adu).<sup>✎</sup>
 
 Csak **1NT / 2NT nyitásra** lehet mondani. Cél: meg lehessen állni 4 vagy 5 szanon, ha nincs slem.
 
@@ -1060,10 +1053,12 @@ Csak **1NT / 2NT nyitásra** lehet mondani. Cél: meg lehessen állni 4 vagy 5 s
 
 ### Ha közbeszóltak az ászkérdésre – DEPO
 
-**DEPO = Double = Even, Pass = Odd.**
+**DEPO = Double = Even, Pass = Odd.** Ha az ellenfél színnel szól közbe a kérdésre, a **kulcslapokat** (1430) számoljuk:<sup>✎</sup>
 
-- **Kontra (X):** 0, 2 vagy 4 ász (Páros – Even).
-- **Passz:** 1 vagy 3 ász (Páratlan – Odd).
+- **Kontra (X):** 0, 2 vagy 4 kulcslap (Páros – Even).
+- **Passz:** 1, 3 vagy 5 kulcslap (Páratlan – Odd).
+
+**ROPI – ha a kérdést kontrázzák:**<sup>✎</sup> Rekontra = 1. lépcső (1 vagy 4 kulcslap), passz = 2. lépcső (0 vagy 3), a következő licit = 3. lépcső, és így tovább.
 
 ### Cuebid – első- és másodkörös kontrollok
 
@@ -1078,7 +1073,7 @@ A slamkeresés gyakran nem csak ászról és királyról szól, hanem szinkroniz
 
 | Induló | Segítő | Megjegyzés |
 | :---- | :---- | :---- |
-| 1♠ | 3♠ (limit raise) | 10–12 HCP, 4 lapos pikk fit |
+| 1♠ | 3♦ ([Bergen](#bergen-raises) limit emelés) | 10–12 HCP, 4 lapos pikk fit |
 | 4♣ | | „Treff kontrollom van (ász vagy egyke)." |
 | | 4♦ | „Káró kontrollom van; treffem nincs, vagy később mutatom." |
 | 4♥ | | „Kőr kontrollom is van!" |
@@ -1097,42 +1092,51 @@ A cél, hogy kompetitív licit alakuljon ki: vagy nekünk érje meg játszani, v
 ![Áttekintő pont-diagram: overcall / takeout double / 1NT overcall / cue bid mátrix.](https://github.com/imre-nicowl/Bridge/blob/main/Pics/overcall.png)
 <!-- IMAGE PLACEHOLDER: 13. ábra – Áttekintő pont-diagram: overcall / takeout double / 1NT overcall / cue bid mátrix. -->
 
+> ℹ️ Az ábra áttekintő jellegű; ahol eltér, a lenti táblázatok az irányadók (pl. 1-es szintű overcall: 8–15 HCP).
+
 ### Szín bemondása (overcall)
 
 | Helyzet | Pont | Hossz | Szín-minőség | Megjegyzés |
 |---|---|---|---|---|
-| **1-es szintű overcall** (pl. 1♣ – 1♠) | 8–17 HCP | 5+ lap | 2 honor: KQxxx, AJxxx, KJTxx | Legszélesebb tartomány |
-| **2-es szintű overcall** (pl. 1♠ – 2♣) | 11–17 HCP | 5+ lap (általában 6) | 3 honor vagy 6+ lap: KQJxx(x), AKxxxx | Diszciplináltabb |
+| **1-es szintű overcall** (pl. 1♣ – 1♠) | 8–15 HCP<sup>✎</sup> | 5+ lap | 2 honor: KQxxx, AJxxx, KJTxx | Legszélesebb tartomány |
+| **2-es szintű overcall** (pl. 1♠ – 2♣) | 11–15 HCP<sup>✎</sup> | 5+ lap (általában 6) | 3 honor vagy 6+ lap: KQJxx(x), AKxxxx | Diszciplináltabb |
 | **Ugró overcall** (1♣ – 2♠) **gyenge** | 6–10 HCP | 6+ lap | Jó szín (2 honor) | Modern stílus: **gyenge ugrás** = preemptív |
 | **Ugró overcall (klasszikus erős)** | 16+ HCP | 6+ lap | – | Csak speciálisan megállapodva |
 | **1NT overcall** (1♣ – 1NT) | **15–18 HCP** | balansz | Stopper a közbeszólt színben | A felső sáv ≈ erős 1NT nyitás |
 | **2NT overcall** (1♣ – 2NT) | – | – | – | **Unusual NT**: kétszínű (a 2 alsó / 2 alsó nem-licitált) |
-| **Cue-bid overcall** (1♣ – 2♣) | 16+ HCP | – | – | **Michaels**: kétszínű, lásd Michaels szakasz |
-| **Take-out X** | 12+ HCP | rövid közbeszólt szín | – | A három másik szín támogatása |
+| **Cue-bid overcall** (1♣ – 2♣) | 10+ HCP<sup>✎</sup> | 5-5 | – | **Michaels**: kétszínű, lásd [Michaels szakasz](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) |
+| **Take-out X** | 12–15 HCP | rövid a nyitott szín | – | A három másik szín támogatása |
+| **Power double** (X, majd saját licit) | 16+ HCP | – | – | Túl erős az overcallhoz: [Power Double](#power-double-erős-kontra-16-hcp)<sup>✎</sup> |
 
 **Példák:**
 
 ```
-LHO: 1♣
-Te: KQ954 / 73 / KQT2 / 94  → 1♠ overcall (✓ 5 lap, 2 honor, 11 HCP)
-Te: AQ7 / KJ7 / KJ87 / Q97  → 1NT overcall (✓ 15 HCP, balansz, stopper)
-Te: KQJT98 / 7 / Q3 / K842  → 2♠ ugró overcall, ha gyenge-ugrást játszotok (6 lap, 9 HCP)
+Jobb oldali ellenfél (RHO): 1♣
+Te: KQ954 / 73 / KQT2 / 94  → 1♠ overcall (✓ 5 lap, 2 honor, 10 HCP)
+Te: AQ7 / KJ7 / KJ87 / KQ9  → 1NT overcall (✓ 16 HCP, balansz, treff stopper)
+Te: KQJT98 / 7 / Q3 / J842  → 2♠ ugró overcall, ha gyenge-ugrást játszotok (6 lap, 9 HCP)
 ```
 
 **Általános feltételek:**
 
-- **1-es szinten:** 8–17 HCP, jó 5+ lapos szín (általában 2 honor: pl. KQxxx vagy AJxxx).
-- **2-es szinten:** 11–17 HCP, kiváló 5+ lapos szín (általában 3 honor vagy 6+ lap).
+- **1-es szinten:** 8–15 HCP,<sup>✎</sup> jó 5+ lapos szín (általában 2 honor: pl. KQxxx vagy AJxxx).
+- **2-es szinten:** 11–15 HCP,<sup>✎</sup> kiváló 5+ lapos szín (általában 3 honor vagy 6+ lap).
+- **16+ HCP-vel** egyszínű kézzel is előbb kontra, majd a saját szín ([Power Double](#power-double-erős-kontra-16-hcp)).<sup>✎</sup>
 - **Ugró overcall (1♣ – 2♠):** „Erős, 1-szintű nyitást megelőző gyenge 2-es" — 6 lapos szín, 6–10 HCP (gyenge ugró overcall, ami a leggyakoribb modern stílus).
 
 ### Take-out Double
 
-12–15 (11+) pont, 3-3 minden be nem mondott színből. A partnernek kötelező válaszolnia:
+12–15 (11+) pont, rövidség a nyitott színben, 3+ lap minden be nem mondott színből (16+ ponttal: [Power Double](#power-double-erős-kontra-16-hcp)). Ha a jobb oldali ellenfél passzolt, a partnernek **kötelező válaszolnia**, akár 0 ponttal is:<sup>✎</sup>
 
-- **Passz:** 0–6 pont, az ellenfél színe nálunk hosszú, büntető szándék.
-- **Alacsony szín:** 0–9 pont.
+- **Legolcsóbb szín (ugrás nélkül):** 0–9 pont.
+- **1NT:** 7–9 pont, balanced, fogás az ellenfél színében.<sup>✎</sup>
 - **Ugrás színben:** 10–12 pont, invitáló.
+- **2NT:** 10–12 pont, balanced, fogás az ellenfél színében.<sup>✎</sup>
+- **3NT:** 13–15 pont, balanced, fogás az ellenfél színében.<sup>✎</sup>
 - **Cue bid:** 13+ pont, Game Forcing.
+- **Passz (büntető passz):** csak hosszú, erős lapokkal az ellenfél színében (pl. KQJ10x), amikor kontrázva akarjuk megbuktatni. Gyengeség miatt **nem** szabad passzolni!<sup>✎</sup>
+
+**Ha a jobb oldali ellenfél közbeszól a kontra után,** a válasz már nem kötelező: 0–6 pont passz, 7–9 szín ugrás nélkül, 10–12 ugrás színben, 13+ cuebid.<sup>✎</sup>
 
 ### 1NT és 2NT overcall
 
@@ -1140,7 +1144,7 @@ Te: KQJT98 / 7 / Q3 / K842  → 2♠ ugró overcall, ha gyenge-ugrást játszoto
 | :---- | :---- |
 | 1NT overcall (1♥ – 1NT) | 15–18 HCP, balanced, **biztos stopper** az ellenfél színében. Stayman + transfer érvényben (mint sima 1NT nyitás után). |
 | 2NT overcall (1♥ – 2NT) | NEM természetes! [Unusual 2NT](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual) – két alsó szín. |
-| Ugró 2NT direkt nyitás után (passz után) | Természetes, 19–20 HCP. |
+| Újranyitó (4.) helyzetben ugró 2NT (1♥ – passz – passz – 2NT) | Természetes, 19–21 HCP, fogás az ellenfél színében.<sup>✎</sup> |
 
 ### Power Double (Erős Kontra, 16+ HCP)
 
@@ -1157,17 +1161,17 @@ A standard 12–15 pontos Take-out Double mellett létezik a „Power Double" (1
 
 ### Take-out Double 4-es magasan
 
-Ha az ellenfél 4 nemest nyit közvetlenül (pl. 4♥), a kontra **általában takeout** (12+ HCP, 0–2 a kontrázott színben, 3+ a többi színben).
+Ha az ellenfél 4♥-t (vagy 4♣-t, 4♦-t) nyit, a kontra **takeout** (12+ HCP, 0–2 a kontrázott színben, 3+ a többi színben).
 
-> ⚠️ Ez NEM tisztán büntető — a partnernek el kell tudni dönteni passz / 4♠ / 5♣ / 5♦ között. 4♠ közbeszólás esetén már jellemzően penalty doubleról beszélünk, mert a saját 4♠ licit túl drága lenne.
+> ⚠️ Ez NEM tisztán büntető — a partnernek el kell tudni dönteni passz / 4♠ / 5♣ / 5♦ között. **4♠ nyitás** ellen a kontra már büntető jellegű,<sup>✎</sup> mert a válaszhoz az 5-ös szintre kellene menni.
 
-**Helyzet:** (4♥) – X – ? **vagy** (4♠) – X – ?
+**Helyzet:** (4♥) – X – ?
 
 | A kontra jellemzői (kontrázó) | Érték |
 |---|---|
 | HCP | **12+** (általában 14+) |
 | Hossz a kontrázott színben | 0–2 lap |
-| Hossz a többi 3 színben | **3+ minden színben** (ideális: 4-3-3-3 vagy 4-4-3-2) |
+| Hossz a többi 3 színben | **3+ minden színben** (ideális: 4-4-4-1, vagy 4-4-3-2 a doubletonnal az ő színükben) |
 | Erő | Cooperative — *nem* tisztán büntető |
 
 | Partner válasza (X-er partnere) | Mikor? |
@@ -1178,7 +1182,7 @@ Ha az ellenfél 4 nemest nyit közvetlenül (pl. 4♥), a kontra **általában t
 | **4NT** | Kétszínű mutatás vagy "válassz a két alsóból" |
 | **5♥** (4♥ X után, cue) | Kérdez slam felé / két-színű kéz |
 
-> ⚠️ **4♠ közbeszólás esetén** (vagyis (4♥) felett 4♠ overcall) a kontra már **penalty** — mert 4♠-t licitálni költséges lenne, így a kontra inkább büntető szándékú.
+> ⚠️ **4♠ nyitás esetén** a kontra már **penalty** — a partner 5-ös szinten tudna csak színt mondani, így a kontra inkább büntető szándékú, és a partner általában passzol.
 
 | Helyzet | A kontra értelme |
 |---|---|
@@ -1206,25 +1210,25 @@ Ha az ellenfél 4 nemest nyit közvetlenül (pl. 4♥), a kontra **általában t
 
 Akkor jön szóba, ha:
 
-1. Te nyitottál nemest (pl. 1♠).
-2. A partner új színt válaszolt (pl. 1NT → ez nem releváns; viszont egy 1♥ – 1♠ – 2♦ után a 2♦ szintén nem; ez a sorozat: 1♣ – Passz – 1♥ – 1♠ – ?)
-3. Az ellenfél közbeszólt a saját partnered színe FÖLÉ.
+1. Te nyitottál 1-es szinten, **bármilyen** színt.<sup>✎</sup>
+2. A partner 1-es szinten új színt válaszolt (pl. 1♣ – Passz – 1♥).
+3. Az ellenfél közbeszólt, de legfeljebb a partner színének 2-es szintjéig (pl. 1♠, 2♣, 2♦ vagy 2♥).<sup>✎</sup>
 4. **A te X kontrád ekkor pontosan 3 lapos fittet ígér** a partner színében (a 4 lapos fit ugyanis 2♥-re emelést jelent).
 
 **Példa:** 1♣ (Én) – Passz – 1♥ (Partner) – 1♠ (Ellenfél) – **X** = pontosan 3 kőröm van.
 
-**Helyzet:** Te nyitottál nemest / alsót → partner 1-szintű új színt válaszolt → ellenfél *közbeszólt a partner színe felé* → te döntesz.
+**Helyzet:** Te nyitottál → partner 1-szintű új színt válaszolt → ellenfél *közbeszólt a partner színe felé* → te döntesz.
 
 **Példa-szekvencia:** 1♣ (én) – Passz – 1♥ (partner) – 1♠ (ellenfél) – **?**
 
 | Lapok száma a partner színében | Helyes licit | Jelentés |
 |---|---|---|
-| **3 lap** | **X** (Support Double) | "Pontosan 3 köröm van" — semleges erő (12–17 HCP) |
+| **3 lap** | **X** (Support Double) | "Pontosan 3 köröm van" — bármilyen erő (12–20 HCP); extra erőt a következő körben mutatsz<sup>✎</sup> |
 | **4 lap** | **2♥** | "4 kőr fit, minimum (12–14 HCP)" |
 | **4 lap, erős** | **3♥** (ugró raise) | "4 kőr fit + max (15–17), invitációs" |
 | **4 lap, GF** | **4♥** | Lezáró gém |
 | **4 lap, slam-érdeklődés** | **Splinter** (3♠ pl.) | Rövidség + 4 kőr |
-| **Nincs 3+ kőr** | Természetes licit (1NT, 2♣, 2♦, X penalty, stb.) | Nincs fit |
+| **Nincs 3+ kőr** | Természetes licit (passz, 1NT, 2♣, 2♦ stb.) | Nincs fit<sup>✎</sup> |
 
 > 📌 **Magyarázat:** Mivel a 2♥ emelés *garantáltan* 4 lapos fitet ígér (Support Double rendszerben), a X-kontra az egyetlen módja a 3 lapos fit közlésére. Enélkül a partner nem tudná megkülönböztetni a 3 és 4 lapos fit-et.
 
@@ -1243,17 +1247,14 @@ Olyan kontra, ami **két konkrét színt** ígér. Általában csak speciálisan
 | **(1NT) – (2♣ Cappelletti, egyszínű) – X** | **Penalty** (ők egyszínűt jeleznek, te 4+ trefföt jelzel) |
 | **(1NT) – (2♣ DONT, 5+ treff vagy 4-4 alsó-nemes) – X** | **Stayman/kártyák** (8+ HCP, 4-es nemes vagy büntetés) |
 | **(1NT) – (2♦ Cappelletti, nemesek) – X** | **Penalty** (4+ káró) |
-| **(1NT) – (2♥ Cappelletti, kőr+alsó) – X** | **Penalty kőrre** (4+ kőr — náluk valószínűleg shortness) |
+| **(1NT) – (2♥ Cappelletti, kőr+alsó) – X** | **Penalty kőrre** (4+ jó kőr: a közbeszólónak 5 kőre van, de mi is tartjuk a színt) |
 | **(1NT) – (2♠ Cappelletti, pikk+alsó) – X** | **Penalty pikkre** (4+ pikk) |
-| **1♥ – (2♥ Michaels, pikk+alsó) – X** | **Penalty** (4+ kőr, vagy ász-király az ellen-színekben) |
+| **1♥ – (2♥ Michaels, pikk+alsó) – X** | **Erőt mutat** (10+ HCP): büntetni szeretnék legalább az egyik színükben (pikk vagy az alsó)<sup>✎</sup> |
 | **1♣ – (2♣ Michaels, nemesek) – X** | **"Karták"**, általában a kőr+pikk *ellen* |
 | **1♥ – (X takeout) – XX** | Saját **erős XX**: 10+, nincs fit |
 | **(1♥) – 1♠ – (2♥) – X** | **Cooperative / responsive** (8+, nem tudja mit, kérdezi a partnert) |
 
-**A Two-suited double általános elve:** ha az ellenfél *kétszínű* konvenciót használ (Cappelletti, Michaels, DONT, Unusual NT), akkor a saját **X** és **cue-bid** specifikus üzeneteket kap:
-- **X**: kártyák / penalty az egyik konkrét színre
-- **Cue (alsó)**: gémforce, nincs stopper
-- **Cue (felső)**: gémforce, van stopper
+**A Two-suited double általános elve:** ha az ellenfél *kétszínű* konvenciót használ (Cappelletti, Michaels, DONT, Unusual NT), akkor a saját **X** kártyákat / büntetési szándékot mutat legalább az egyik színükre. A cuebidek jelentését Unusual 2NT ellen lásd: [Unusual vs Unusual](#michaels-cue-bid--unusual-2nt-vs-védekezés-unusual-vs-unusual).<sup>✎</sup>
 
 ### Negatív kontra (overcaller partnereként)
 
@@ -1266,21 +1267,21 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
 - **Rekontra (XX):** 10+ HCP, *nincs* támogatás a partner színéből. Egy körig forcing; a következő licit pozitívan jellemző (büntető szándék, ha még egy alacsony lapot ki tudsz adni).
 - Egy körig kötelező, hogy a partner megszólaljon — a partner *nem* mondhat passzot, hacsak nem kontrázni akarja a hamarosan rákövetkező ellenfél licitet.
 
-**A) Azonnali XX – partner takeout double-jét követően**
+**A) Azonnali XX – az ellenfél kontrázta a partner nyitását**
 
-**Helyzet:** Én 1♥ – (X takeout) – ?
+**Helyzet:** Partner 1♥ – (X takeout) – Én ?
 
 | Válaszadó licit | Erő | Jelentés |
 |---|---|---|
 | **Passz** | 0–5 | Nincs jó licit |
-| **1♠ / 1NT / 2♣ / 2♦** | 0–8 | Természetes, NF (a kontra "letörli" a megszokott jelentést) |
+| **1♠ / 1NT / 2♣ / 2♦** | 6–9 | Természetes, NF; az 1NT balanced, a 2-es szintű szín 5+ lap<sup>✎</sup> |
 | **2♥** (sima emelés) | 6–9 | 3+ kőr fit, konstruktív |
-| **3♥** (ugró emelés) | gyenge | 4+ kőr, preemptív (defenzív) |
-| **2NT** (Jordan / Truscott) | 10+ | 4+ kőr fit, GF |
-| **XX (rekontra)** | **10+ HCP** | **Nincs fit**, forcing 1 körig — büntető szándékkal "védjük meg" |
+| **3♥** (ugró emelés) | 0–6 | 4+ kőr, preemptív (defenzív) |
+| **2NT** (Jordan / Truscott) | 10+ | 4+ kőr fit, limit vagy erősebb (nem GF)<sup>✎</sup> |
+| **XX (rekontra)** | **10+ HCP** | **Nincs 4 lapos fit**, forcing 1 körig — büntető szándékkal "védjük meg" |
+| **2♠** (ugró új szín) | 0–6 | 6+ lap, gyenge, preemptív<sup>✎</sup> |
 | **4♥** | gyenge, shape-es | 5+ kőr, preemptív |
-| **Splinter (3♠, 4♣, 4♦)** | 10–13 | Rövidség + 4+ fit, GF |
-| **Cuebid (2♣?? vagy közvetlen 3♣ stb.)** | – | Speciális megállapodás |
+| **Splinter (3♠, 4♣, 4♦)** | 12–15 | Rövidség + 4+ fit, gémerő<sup>✎</sup> |
 
 **Az XX (rekontra) utáni folytatás:**
 
@@ -1293,16 +1294,16 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
                    └─ Saját szín ismétlése: 6+ lap
 ```
 
-**B) Második körös XX – ellenfél közbeszólta a partnered színét**
+**B) Második kör – az ellenfél a partner válasza után szólt közbe**
 
 **Helyzet:** 1♥ – Passz – 1♠ – (2♥ közbeszólás) – ?
 
 | Nyitó (én) licitje | Jelentés |
 |---|---|
-| **Passz** | Minimum, nincs leírnivaló |
-| **X** | **Penalty** (4+ kőr a nyitónál — ritka, de erős) |
-| **2♠** | 3 lapos pikk-fit, konstruktív |
-| **3♠** | 4 lapos pikk-fit + max |
+| **Passz** | Minimum, kevesebb mint 3 pikk, nincs leírnivaló |
+| **X** | **[Support Double](#support-double)**: pontosan 3 pikk<sup>✎</sup> |
+| **2♠** | 4 lapos pikk-fit, minimum<sup>✎</sup> |
+| **3♠** | 4 lapos pikk-fit + extra erő (invitáló)<sup>✎</sup> |
 | **3♣ / 3♦** | Új szín, 4+ lap, F |
 
 **C) Rekontra mint "kihívás" (SOS XX)**
@@ -1317,7 +1318,8 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
 **Memóriasegítő:**
 
 - **Azonnali XX** (saját nyitásom után) = **10+ HCP, nincs fit, forcing 1 körig**.
-- **Késleltetett XX / SOS XX** (3-as szint felett, vagy büntető-kontra után) = **menekülés** (gyenge, válassz színt!).
+- **SOS XX** (alacsony szinten — 1NT-n vagy 2-es szinten — büntető kontra után) = **menekülés** (gyenge, válassz színt!).<sup>✎</sup>
+- **Gémszinten** (pl. 4♠ – X – passz – passz – XX) a rekontra magabiztos: „teljesítjük".<sup>✎</sup>
 
 ### Gyenge 2-re adott takeout double után – Lebensohl relay
 
@@ -1358,11 +1360,13 @@ Ha az ellenfél takeout double-t mondott a te nyitásodra, és te a partnered he
 
 **Védekezés az Unusual 2NT ellen (Ha ők mondják ránk):**
 
-**Példa:** Mi nyitunk 1♠-t, erre az ellenfél bemondja a 2NT-t (két alsó). A segítő válaszai:
+**Példa:** Mi nyitunk 1♠-t, erre az ellenfél bemondja a 2NT-t (két alsó). A segítő válaszai:<sup>✎</sup>
 
-- **Kontra (X):** Büntető szándék. 10+ HCP-je van, és meg tudja fogni az ellenfél alsóit. Az ellenfelek nagy zűrbe kerültek.
-- **Alsó Cue-bid (3♣):** Invitáló emelés a mi nemesünkben (Limit raise in Spades). Ha a nyitónak nem tetszik, egyszerűen mond egy 3♠-t (Sign-off).
-- **Magasabb alsó Cue-bid (3♦):** Game Forcing (GF) emelés a mi nemesünkben.
+- **Kontra (X):** Büntető szándék. 10+ HCP-je van, és legalább az egyik alsójukat meg tudja fogni. Az ellenfelek nagy zűrbe kerültek.
+- **Alsó cuebid (3♣):** Limit vagy erősebb emelés a mi nemesünkben (3+ pikk, 10+). Ha a nyitónak nem tetszik, egyszerűen mond egy 3♠-t (Sign-off).
+- **Felső cuebid (3♦):** Limit vagy erősebb kéz **5+ kőrrel** (a negyedik színnel), forcing.
+- **3♥:** Természetes, 5+ kőr, versenyző (NF).
+- **3♠:** Gyenge, versenyző emelés.
 
 ### Védekezés 1NT indulás ellen – Cappelletti
 
@@ -1416,7 +1420,7 @@ Mi az **upside-down** konvenciókat használjuk.
 
 Kompetitív licitnél az aduszám határozza meg a biztonságos szintet (8 adu = 2-es szint, 9 adu = 3-as szint, stb.). Segít a gyors preempt kizárásoknál és a [Bergen Raises](#bergen-raises) rendszerben.
 
-> **Total Tricks ≈ Total Trumps** (mi + ők együtt). Pl. ha nálunk 9 pikk + náluk 8 kőr van, akkor összesen ~17 ütés lehet a két felvételen együtt. Ha mi viszünk 9-et, ők visznek 8-at; ha mi viszünk 8-at, ők 9-et — ennek megfelelően nem érdemes 3♠-nál fennebb védekezni 3♥ ellen, ha 9-9 a fit-eloszlás.
+> **Total Tricks ≈ Total Trumps** (mi + ők együtt). Pl. ha nálunk 9 pikk + náluk 9 kőr van, akkor összesen ~18 ütés lehet a két felvételen együtt. Ha ők 9-et visznek kőrben, mi is kb. 9-et pikkben — ennek megfelelően 3♥ ellen 3♠-ig érdemes versenyezni, 4♠-ig nem.
 
 <a id="drury-konvenció-passzolt-segítő"></a>
 ### Drury Konvenció (Passzolt segítővel)
@@ -1441,9 +1445,9 @@ Mikor a licit során egyértelmű, hogy **3NT** a célunk, de van egy „veszél
 
 ### Splinter bids
 
-**Dupla ugrás új színben:** egy van a licitált színből (singleton vagy void) és 12+ pontot ígér. Slem kutatás.
+**Dupla ugrás új színben:** egy van a licitált színből (singleton vagy void), 4+ lap a partner színéből és 12–15 HCP.<sup>✎</sup> Gémerő, slem kutatás. Erősebb kézzel: [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra).
 
-**Példa:** 1♠ → 4♦ = „4 pikkem van, 12+ HCP, és káróból egykém vagy színhiányom van."
+**Példa:** 1♠ → 4♦ = „4 pikkem van, 12–15 HCP, és káróból egykém vagy színhiányom van."
 
 > ⚠️ **Vigyázat:** A splinter ász szingli (pl. ♦A egyedül) gyakran *rossz* hír, nem jó: a duplikálódik az értékkel (az ász már a HCP-ben szerepel, a shortness pedig még +2 pont). Ilyen kéznél splinter HELYETT inkább szín bemondás, vagy direkt [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra) érdemes.
 
@@ -1498,12 +1502,12 @@ Cél: ne kelljen a negyedik szín ismerete nélkül 3NT-t játszani – mondj va
 
 ### Kontra hatása
 
-- Megduplázza az alap ütések és a bukások értékét. Teljesítéséért 50/100 pont jár (**insult bonus**).
+- Megduplázza az alap ütések és a bukások értékét. Teljesítéséért 50 pont jár (**insult bonus**), sebezhetőségtől függetlenül.<sup>✎</sup>
 - **Nem** duplázza a gém-, kis- és nagyszlem-prémiumokat.
 
 ### Rekontra hatása
 
-- Négyszerezi az alap ütések és a bukások értékét. Teljesítésért 100/200 pont jár.
+- Négyszerezi az alap ütések értékét, a bukásokét a kontrázott érték kétszeresére emeli. Teljesítésért 100 pont jár, sebezhetőségtől függetlenül.<sup>✎</sup>
 - **Nem** négyszerezi a gém-, kis- és nagyszlem-prémiumokat.
 
 ---
@@ -1931,15 +1935,15 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 | :---- | :---- | :---- |
 | 15–17 HCP, balanced (4-3-3-3 / 4-4-3-2 / 5-3-3-2) | **1NT** | [Induló licitek](#induló-licitek--részletes-táblázat) |
 | 20–21 HCP, balanced | **2NT (Stop)** | [Induló licitek](#induló-licitek--részletes-táblázat) |
-| 24–26 HCP, balanced | **3NT (Stop)** | [Induló licitek](#induló-licitek--részletes-táblázat) |
-| 22–23 HCP, balanced | **2♣** → válasz → **2NT** | [2♣ + rebid](#egyéb-megfontolások-az-erős-2-treff-után) |
+| 25–27 HCP, balanced<sup>✎</sup> | **3NT (Stop)** | [Induló licitek](#induló-licitek--részletes-táblázat) |
+| 22–24 HCP, balanced<sup>✎</sup> | **2♣** → válasz → **2NT** | [2♣ + rebid](#egyéb-megfontolások-az-erős-2-treff-után) |
 | 22+ HCP balanced, *vagy* 19+ HCP + 9+ playing trick (eloszlásos) | **2♣ (Stop!)** | [Erős 2 treff](#erős-2-treff-indulás) |
 | 12+ HCP + 5-ös nemes | **1♥** vagy **1♠** | [Általános irányelvek](#általános-irányelvek) |
 | 12+ HCP, nincs 5-ös nemes, 4+ káró | **1♦** | [Általános irányelvek](#általános-irányelvek) |
 | 12+ HCP, nincs 5-ös nemes, 3-3 nemnemes | **1♣** (convenient minor) | [Általános irányelvek](#általános-irányelvek) |
 | Rule of 20 igazolja (≥ 20), 10–11 HCP, hosszú szín | **1 szín** (légy bátor!) | [Rule of 20](#the-rule-of-20) |
-| 6–10 HCP (kedvezőtlen) / 5–11 (kedvező), 6-os szín, nincs „2 bare ace" | **Stop 2♦/♥/♠** | [Gyenge 2-es](#induló-licitek--részletes-táblázat) |
-| 6–11 HCP, 7-os szín, 2+ honor | **Stop 3♣/♦/♥/♠** | [Gyenge 3-as](#induló-licitek--részletes-táblázat) |
+| 6–10 HCP (kedvezőben 5–10), 6-os szín, nincs „2 bare ace", a Rule of 20 nem teljesül<sup>✎</sup> | **Stop 2♦/♥/♠** | [Gyenge 2-es](#induló-licitek--részletes-táblázat) |
+| 6–10 HCP, 7-os szín, 2+ honor<sup>✎</sup> | **Stop 3♣/♦/♥/♠** | [Gyenge 3-as](#induló-licitek--részletes-táblázat) |
 | Nincs Rule of 20, nincs hosszú szín | **PASSZ** | — |
 
 ## Segítőként – Partner 1-szintű színes nyitására (közbeszólás nélkül)
@@ -1951,10 +1955,10 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 | 10–12 HCP, **4 lapos** fit | **3♦** (Bergen mass) | [Bergen Raises](#bergen-raises) |
 | 0–5 HCP, 4 lapos adu (preempt) | **3 ugyanaz** | [Bergen Raises](#bergen-raises) |
 | 13+ HCP, 4+ lapos fit, slem-érdeklődés | **2NT** (Jacoby 2NT) | [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra) |
-| 12+ HCP, 4+ pikk, partner kőrt nyitott | **1♠** (új szín, GF lehet) | [A) Első válasz](#áttekintő-táblázat) |
-| 13+ HCP, splinter értékelhető (egyke + 4 fit) | **Splinter** (dupla ugrás új színben) | [Splinter](#splinter-bids) |
+| 6–16 HCP, 4+ pikk, partner kőrt nyitott<sup>✎</sup> | **1♠** (új szín, forcing) | [A) Első válasz](#áttekintő-táblázat) |
+| 12–15 HCP, egyke/void + 4+ fit<sup>✎</sup> | **Splinter** (dupla ugrás új színben) | [Splinter](#splinter-bids) |
 | 6–12 HCP, nincs fit, nincs új színem | **1NT** (semi-forcing) | [Semi-forcing 1NT](#semi-forcing-1nt-1m--1nt) |
-| Új szín, 2-es szinten, 13+ HCP | **2♣ / 2♦ / 2♥** (2/1 GF) | [2/1 Game Forcing](#21-game-forcing-és-reverse-bidding) |
+| Új szín, 2-es szinten, 13+ HCP (1♠ után a 2♥: 5+ kőr) | **2♣ / 2♦ / 2♥** (2/1 GF) | [2/1 Game Forcing](#21-game-forcing-és-reverse-bidding) |
 | **Passzolt segítőként**, 10–11 HCP, 3+ adu | **2♣** (Reverse Drury) | [Drury](#drury-konvenció-passzolt-segítő) |
 
 ## Segítőként – Partner 1♣ / 1♦ nyitására (közbeszólás nélkül)
@@ -1971,15 +1975,15 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 | Lapom | Licit | Hivatkozás |
 | :---- | :---- | :---- |
 | 0–7, nincs 5-ös nemes, nincs 6-os alsó | **PASSZ** | [A) Segítő válaszai](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül) |
-| 8+ HCP, pontosan 4-4 nemes | **2♣** (Stayman) | [Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) |
-| 0–7 HCP, 4-4-4-1 vagy hasonló rövid treffel | **2♣** (Garbage Stayman) | [Garbage Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) |
-| 0–7 HCP, 4-4 nemes + rövid treff, partner 2♥/2♠-t mondott | **Crawling**: új nemes a 2-es szinten | [Crawling Stayman](#crawling-creeping-stayman-konvenció) |
+| 8+ HCP, legalább egy 4-es nemes<sup>✎</sup> | **2♣** (Stayman) | [Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) |
+| 0–7 HCP, 4-4-4-1 vagy hasonló rövid treffel | **2♣** (Garbage Stayman), a partner bármelyik válaszát passzolod<sup>✎</sup> | [Garbage Stayman](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) |
+| 0–7 HCP, mindkét nemesből 4+<sup>✎</sup> | **2♣**, majd 2♦ után **2♥** (Crawling: a partner passzol vagy 2♠-re javít) | [Crawling Stayman](#crawling-creeping-stayman-konvenció) |
 | 10+ HCP, 5-4 nemes | **2♣** → ha 2♦, akkor **3♥/♠** (Smolen) | [Smolen](#stayman-smolen-és-garbage-stayman-konvenciók-1nt--2) |
-| 5+ kőr | **2♦** (Jacoby transfer) | [Jacoby transzfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) |
-| 5+ pikk | **2♥** (Jacoby transfer) | [Jacoby transzfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) |
-| 6+ alsó szín, gyenge | **2♠** (minor transfer) | [A) Segítő válaszai](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül) |
+| 5+ kőr, bármilyen erő<sup>✎</sup> | **2♦** (Jacoby transfer) | [Jacoby transzfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) |
+| 5+ pikk, bármilyen erő<sup>✎</sup> | **2♥** (Jacoby transfer) | [Jacoby transzfer](#jacoby-transzfer-i-és-ii-1nt--2-kőrre-1nt--2-pikkre) |
+| 6+ alsó szín, bármilyen erő (gyengével menekülés)<sup>✎</sup> | **2♠** (minor transfer) | [A) Segítő válaszai](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül) |
 | 8–9 HCP, balanced | **2NT** | [A) Segítő válaszai](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül) |
-| 10+ HCP, 3-as nemes garantálva | **3♣** (Puppet Stayman) | [Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3) |
+| 10+ HCP, nincs 4-es nemes, van 3-as nemes<sup>✎</sup> | **3♣** (Puppet Stayman) | [Puppet Stayman](#puppet-stayman-konvenció-1nt--3-vagy-2nt--3) |
 | 16–17 HCP, balanced, slem-meghívás | **4NT** (kvantitatív, NEM ászkérdés!) | [A) Segítő válaszai](#a-segítő-válaszai-1nt-indulásra-közbeszólás-nélkül) |
 | Ászkérdés (slem-kontextus) | **4♣** (Gerber!) | [Gerber](#gerber-szanra-adott-ász--és-királykérdés) |
 
@@ -1989,25 +1993,26 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 | :---- | :---- | :---- |
 | 0–5 HCP, nincs jó licit | **PASSZ** | — |
 | 6–9 HCP, 3+ adu | **2 ugyanaz a szín** (konstruktív) | [Ellenfél kontrázott — közbeszólás](#ellenfél-kontrázott--ez-is-közbeszólás) |
-| **10+ HCP, 4+ adu** | **2NT (Jordan)** | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
+| **10+ HCP, 4+ adu** | **2NT (Jordan)**, limit vagy erősebb<sup>✎</sup> | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
 | 0–6 HCP, 4+ adu, preempt | **3 ugyanaz a szín** | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
 | 0–7 HCP, 5+ adu, shape-es | **4 ugyanaz a szín** | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
 | 10+ HCP, **nincs** 4+ adu | **XX (rekontra)** | [Rekontra](#rekontra-erős) |
-| Splinter értékelhető (4+ adu + egyke) | **Dupla ugrás új színben** | [Splinter](#splinter-bids) |
-| 7–10 HCP, balanced, nincs fit | **1NT** | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
+| 12–15 HCP, 4+ adu + egyke/void<sup>✎</sup> | **Dupla ugrás új színben** (splinter) | [Splinter](#splinter-bids) |
+| 6–9 HCP, saját szín<sup>✎</sup> | **Új szín** (NF; 2-es szinten 5+ lap) | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
+| 6–9 HCP, balanced, nincs fit<sup>✎</sup> | **1NT** | [Jordan 2NT](#jordan-2nt-4-fit--10-hcp-take-out-double-után) |
 
 ## Ellenfél közbeszólt – mit jelent a kontrám?
 
 | Szekvencia | Kontra jelentése | Hivatkozás |
 | :---- | :---- | :---- |
 | Mi nyitottunk → ellenfél közbeszólt → partner kontra | **Negatív double**, 6+ HCP, pontosan 4 lapos nem-közbeszólt nemes | [Negatív kontra](#negatív-kontra-a-standard-sayc-b-konvenció) |
-| Mi nyitottunk nemest → partner új színt válaszolt → ellenfél közbeszólt → mi kontra | **Support Double**, pontosan 3 lapos partner-fit | [Support Double](#support-double) |
+| Mi nyitottunk (bármit) → partner 1-es szinten új színt válaszolt → ellenfél közbeszólt (legfeljebb a partner színének 2-es szintjéig) → mi kontra<sup>✎</sup> | **Support Double**, pontosan 3 lapos partner-fit | [Support Double](#support-double) |
 | Ellenfél nyitott → kontra (közvetlen) | **Take-out double**, 12–15 HCP | [Take-out Double](#take-out-double) |
 | Ellenfél nyitott → passz → passz → kontra | **Reopening double**, 8–14 HCP, rövidség | [Reopening Double](#újranyitó-kontra-reopening-double) |
 | Mi nyitottunk → ellenfél kontra → mi rekontra | **Erős rekontra**, 10+ HCP, nincs fit | [Rekontra](#rekontra-erős) |
-| Ellenfél nyitott → kontra → partner új szín → mi rebid → kontra második körben | **Power double**, 16+ HCP | [Power Double](#power-double-erős-kontra-16-hcp) |
-| 1NT-re ellenfél közbeszólt (2-es szinten) → mi kontra | **Stayman** | [B) Válaszok 1NT-re](#az-ellenfél-kettes-szinten-szólt-közbe--kontra) |
-| Ellenfél ászkérdésünkbe közbeszólt → kontra | **Páros** ász (DEPO) | [DEPO](#ha-közbeszóltak-az-ászkérdésre--depo) |
+| Ellenfél nyitott → kontra → partner válaszolt → én új színt / NT-t / emelést mondok | Az első kontra **Power double** volt, 16+ HCP<sup>✎</sup> | [Power Double](#power-double-erős-kontra-16-hcp) |
+| 1NT-re ellenfél 2♣-vel szólt közbe → mi kontra / 2♦, 2♥, 2♠ után kontra | **Stayman** / **büntető** (Lebensohl)<sup>✎</sup> | [B) Válaszok 1NT-re](#az-ellenfél-kettes-szinten-szólt-közbe--kontra) |
+| Ellenfél ászkérdésünkbe közbeszólt → kontra | **Páros** számú kulcslap (DEPO)<sup>✎</sup> | [DEPO](#ha-közbeszóltak-az-ászkérdésre--depo) |
 
 ## Slamkereső szekvenciák – gyorsmenü
 
@@ -2020,7 +2025,7 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 | NT nyitás után, slem-kontextus, ász kell | **4♣** (Gerber) | [Gerber](#gerber-szanra-adott-ász--és-királykérdés) |
 | Adu OK, kulcslapok OK, király is kell | **5NT** (Specific King Ask) | [5NT](#5nt-specific-king-ask-királykérdés-kickback-után) |
 | Adu OK, void van mellékszínben | **5 új szín** (Exclusion) | [Exclusion](#exclusion-blackwood) |
-| Adu OK, kontroll-mutogatás | **4♣ / 4♦ / 4♥** (Cuebid) | [Cuebid](#cuebid--első--és-másodkörös-kontrollok) |
+| Adu OK, kontroll-mutogatás | **A Kickback-licit alatti 4-es szintű színek** (Cuebid); a Kickback-szín kontrollja = **4NT**<sup>✎</sup> | [Cuebid](#cuebid--első--és-másodkörös-kontrollok) |
 
 ## Védekezés – jelzések
 
@@ -2038,10 +2043,10 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 
 ### Stayman + 4-3 nemes felderítés
 
-| Nyitó (15–17 NT) | Segítő (8 HCP, 4-3-3-3, 4 kőr) |
+| Nyitó (15–17 NT) | Segítő (10 HCP, 4-3-3-3, 4 kőr) |
 | :---- | :---- |
 | 1NT | 2♣ (Stayman) |
-| 2♥ („van 4 kőröm") | 4♥ (megvan a fit, 8+8+8=24) |
+| 2♥ („van 4 kőröm") | 4♥ (megvan a fit, 15–17 + 10 = 25–27 pont) |
 
 ### Jacoby transfer + szuper-elfogadás
 
@@ -2052,7 +2057,7 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 
 ### Negative double + folytatás
 
-| Nyitó (1♦) | Ellenfél (1♥) | Segítő (4 pikk, 8 HCP) | Ellenfél (passz) |
+| Nyitó (1♦) | Ellenfél (1♥) | Segítő (4 pikk, 11 HCP) | Ellenfél (passz) |
 | :---- | :---- | :---- | :---- |
 | 1♦ | 1♥ | **X** (negative: 4 pikk + 6+ HCP) | Passz |
 | 1♠ (4 pikkem van) | passz | 3♠ (10–12 limit) | passz |
@@ -2060,42 +2065,42 @@ Az endplay-ek és squeeze-ek 90%-ban azon múlnak, hogy a felvevő pontosan isme
 
 ### Splinter + Kickback slem
 
-| Nyitó (1♥) | Segítő (♥ KQxx, ♠ Axx, ♦ Axxx, ♣ x) |
+| Nyitó (♠ Kx, ♥ AJTxxx, ♦ KQx, ♣ xx) | Segítő (♠ Axx, ♥ KQxx, ♦ Axxxx, ♣ x) |
 | :---- | :---- |
-| 1♥ | **4♣** (Splinter: 4+ kőr, 12+ HCP, ♣ egyke vagy void) |
-| 4♠ (cue, ♠ kontroll) | 4NT (Kickback: ♥ az adu, hányad kulcslapod van?) |
-| 5♥ (2 lépcső = 2 kulcslap, dáma nélkül) | 6♥ (van min. 4+2=6 kulcslap az 5-ből) |
+| 1♥ | **4♣** (Splinter: 4+ kőr, 12–15 HCP, ♣ egyke vagy void) |
+| **4♠** (Kickback: ♥ az adu, hány kulcslapod van?) | 5♣ (2. lépcső: 0 vagy 3 kulcslap — itt 3: ♠A, ♦A, ♥K) |
+| 6♥ (4 kulcslap megvan, a ♣A hiányzik → kis slem) | passz |
 
 ### Lebensohl 1NT ellen + különböző folytatások
 
-**Gyenge kéz (5 HCP, ♠ JTxxx):**
+**Gyenge kéz (5 HCP, ♦ QJxxxx):**
 
 | Nyitó | Ellenfél | Segítő | |
 | :---- | :---- | :---- | :---- |
 | 1NT | 2♥ (overcall) | **2NT** (Lebensohl) | |
-| 3♣ (kötelezően) | passz | 3♠ (sign-off, lezáró: gyenge!) | |
+| 3♣ (kötelezően) | passz | 3♦ (lezáró: gyenge, a kőrnél alacsonyabb szín) | |
 
-**Game force (12 HCP, ♠ AQxxx, stopper nélkül kőrben):**
-
-| Nyitó | Ellenfél | Segítő | |
-| :---- | :---- | :---- | :---- |
-| 1NT | 2♥ | **3♥** (cue bid: GF, „van-e kőr stoppered?") | |
-| 3♠ („van fit") | | 4♠ (game!) | |
-
-**Game force (12 HCP, ♠ KQJxx, kőr stopper meg van):**
+**Game force (12 HCP, ♠ AQxx, kőr stopper nélkül):**
 
 | Nyitó | Ellenfél | Segítő | |
 | :---- | :---- | :---- | :---- |
-| 1NT | 2♥ | **3♠** (közvetlen, nem Lebensohl: 5+ pikk, GF) | |
-| 4♠ (fit + pontok) | | | |
+| 1NT | 2♥ | **3♥** (közvetlen cuebid: Stayman, 4 pikk, NINCS kőr stopper) | |
+| 3♠ („van 4 pikkem") | | 4♠ (game!) | |
+
+**Game force (12 HCP, ♠ KQJxx):**
+
+| Nyitó | Ellenfél | Segítő | |
+| :---- | :---- | :---- | :---- |
+| 1NT | 2♥ | **3♠** (közvetlen: 5+ pikk, GF) | |
+| 4♠ (3+ pikk, megvan a fit) | | | |
 
 ### 2/1 Game Forcing + lassú szerkezet-feltárás
 
-| Nyitó (♠ AKxxx, ♥ Kx, ♦ AQx, ♣ xxx) | Segítő (♠ xx, ♥ Axxx, ♦ Kxx, ♣ AKxx) |
+| Nyitó (♠ AKxxx, ♥ Kx, ♦ AJxx, ♣ xx) | Segítő (♠ xx, ♥ Axxx, ♦ Kxx, ♣ AKxx) |
 | :---- | :---- |
 | 1♠ | 2♣ (2/1 GF — már gémig megyünk) |
-| 2♦ (új szín, kényelmesen) | 2♥ (4 lapos kőr) |
-| 2NT (balanced rebid, 12–14) | 3NT (lezáró, megvan a 3NT-pont) |
+| 2♦ (4 káró, kényelmesen) | 2♥ (4 lapos kőr) |
+| 2NT (nincs kőr fit, a kőrben Kx fogás; a 2/1 után a 2NT nem korlátoz) | 3NT (lezáró, megvan a 3NT-pont) |
 
 ### Bergen mass-emelés példa
 
@@ -2130,7 +2135,7 @@ Ez **forcing**! Ha valódi káród van és sign-off-ot akarsz, először Stayman
 
 ### 4. Splinter ász-szingli/színhiány esetén
 
-**Hiba:** 1♥ → 4♦, amikor a segítőnél ♦A egyedül van (és 4 kőre + 11 HCP-je).
+**Hiba:** 1♥ → 4♦, amikor a segítőnél ♦A egyedül van (és 4 kőre + 13 HCP-je).
 
 A splinter „extra rövid színt" jelez (a 0–1 hossz „bónusz", mert nyitónak nem kell káró-üt elvesztenie). Ha az egyetlen káró épp az ász, akkor **nem nyertünk semmit** — ezt a felvevő nem tudja kihasználni (az ász akkor is ütött volna). Helyette: használj [Jacoby 2NT](#jacoby-2nt-segítőként-csak-nemes-nyitásra)-t.
 
